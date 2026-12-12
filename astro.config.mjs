@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { satteri } from '@astrojs/markdown-satteri';
-import { baseLinks, typoFr } from './src/plugins/satteri-fr.mjs';
+import { baseLinks, typoFr, notesNl } from './src/plugins/satteri-fr.mjs';
 
 // Adresse de publication (GitHub Pages). Si le site passe un jour sur un nom de
 // domaine propre, il suffit de changer SITE et BASE ici : les liens internes du
@@ -27,7 +27,7 @@ export default defineConfig({
         },
         smartPunctuation: { quotes: true, dashes: false, ellipses: true },
       },
-      hastPlugins: [baseLinks(BASE), typoFr()],
+      hastPlugins: [baseLinks(BASE), typoFr(), notesNl()],
     }),
   },
   integrations: [
@@ -35,28 +35,37 @@ export default defineConfig({
       title: 'Particratie',
       description:
         'Site de référence sur la particratie en Belgique : comprendre le pouvoir des partis, évaluer ce qu’il fait à la citoyenneté et à la démocratie, et agir.',
+      // Les pages néerlandaises vivent sous /nl/ avec les mêmes chemins que les
+      // pages françaises : Starlight relie ainsi chaque page à sa traduction
+      // (sélecteur de langue et balises hreflang).
       logo: { src: './src/assets/logo.svg', alt: 'Particratie' },
       favicon: '/favicon.svg',
-      locales: { root: { label: 'Français', lang: 'fr' } },
+      defaultLocale: 'root',
+      locales: {
+        root: { label: 'Français', lang: 'fr-BE' },
+        nl: { label: 'Nederlands', lang: 'nl-BE' },
+      },
+      routeMiddleware: './src/route-middleware.ts',
       social: [{ icon: 'github', label: 'Code source sur GitHub', href: REPO }],
       editLink: { baseUrl: `${REPO}/edit/main/` },
       lastUpdated: true,
       customCss: ['./src/styles/custom.css', './src/styles/viz.css'],
       head: [
-        { tag: 'meta', attrs: { property: 'og:locale', content: 'fr_BE' } },
         { tag: 'meta', attrs: { property: 'og:image', content: `${SITE}${BASE}/og.png` } },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
       ],
       sidebar: [
-        { label: 'Accueil', link: '/' },
+        { label: 'Accueil', translations: { nl: 'Home' }, link: '/' },
         {
           label: 'Comprendre',
+          translations: { nl: 'Begrijpen' },
           items: [
             'comprendre/definition',
             'comprendre/histoire',
             'comprendre/acteurs',
             {
               label: 'Les mécanismes',
+              translations: { nl: 'De mechanismen' },
               items: [
                 'comprendre/mecanismes/listes-et-vote',
                 'comprendre/mecanismes/formation-des-gouvernements',
@@ -69,6 +78,7 @@ export default defineConfig({
         },
         {
           label: 'Évaluer',
+          translations: { nl: 'Evalueren' },
           items: [
             'evaluer/these',
             'evaluer/citoyennete',
@@ -82,10 +92,12 @@ export default defineConfig({
         },
         {
           label: 'Agir',
+          translations: { nl: 'Handelen' },
           items: ['agir/reformes', 'agir/democratie-deliberative', 'agir/citoyen'],
         },
         {
           label: 'Outils',
+          translations: { nl: 'Hulpmiddelen' },
           items: [
             'outils/chiffres',
             'outils/partis',
@@ -95,7 +107,7 @@ export default defineConfig({
             'outils/bibliographie',
           ],
         },
-        { label: 'À propos et méthode', link: '/a-propos/' },
+        { label: 'À propos et méthode', translations: { nl: 'Over en methode' }, link: '/a-propos/' },
       ],
     }),
   ],

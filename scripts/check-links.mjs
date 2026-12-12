@@ -99,6 +99,9 @@ for (const file of files) {
     }
     checked++;
     const target = await fileFor(url.pathname);
+    // Le sélecteur de langue de la page 404 propose /404/ et /nl/404/, qui n'existent
+    // pas en tant que pages : GitHub Pages y répond par 404.html, ce qui est voulu.
+    if (!target && path.basename(file) === '404.html' && /\/404\/$/.test(url.pathname)) continue;
     if (!target) {
       problems.push(`${urlOf(file)} : cible introuvable ${url.pathname}`);
       continue;
