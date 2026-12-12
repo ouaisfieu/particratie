@@ -245,3 +245,80 @@ export const votePreference = {
     { label: '2019', value: 53.7, highlight: true },
   ] satisfies Bar[],
 };
+
+// Coût de la particratie : comparaisons par habitant. Calculs du site :
+// montant annuel divisé par la population (Belgique : 11 867 634 habitants au
+// 1er janvier 2026, Statbel ; Pays-Bas : 18 130 208 au 1er janvier 2026, CBS ;
+// France : 69,1 millions au 1er janvier 2026, Insee ; Allemagne : 83,6 millions
+// au 1er janvier 2025, Eurostat).
+const POPULATIONS: Source[] = [
+  {
+    label: 'Populations : Statbel (Belga News Agency), CBS, Insee Première n° 2087, Eurostat',
+    href: 'https://www.belganewsagency.eu/belgiums-population-tops-118-million-driven-by-migration',
+  },
+];
+
+export const parlementsParHabitant = {
+  title: 'Ce que coûtent les parlements, par habitant',
+  subtitle: 'Budgets 2026 des assemblées, en euros par habitant et par an',
+  unit: ' €',
+  sources: [
+    {
+      label: 'La Libre, 12 mars 2026 (dotations des parlements belges)',
+      href: 'https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/',
+    },
+    {
+      label: 'Rijksoverheid, budget 2026 des États généraux (chapitre IIA)',
+      href: 'https://www.rijksfinancien.nl/index%2Ephp/memorie-van-toelichting/2026/OWB/IIA',
+    },
+    {
+      label: 'Bundestag, hib 610/2025 (budget 2026 du Bundestag)',
+      href: 'https://www.bundestag.de/presse/hib/kurzmeldungen-1126500',
+    },
+    {
+      label: 'Sénat français, commission des lois, PLF 2026, mission « Pouvoirs publics »',
+      href: 'https://www.senat.fr/rap/a25-145-10/a25-145-10-syn.pdf',
+    },
+    ...POPULATIONS,
+  ],
+  note: 'Périmètres différents : le chiffre belge comprend la dotation fédérale des partis (37,6 millions d’euros) ; le chiffre allemand ne compte que le Bundestag, sans les seize parlements des Länder ; le chiffre néerlandais comprend les moyens des groupes politiques.',
+  data: [
+    { label: 'Belgique, toutes assemblées (584,6 M€)', value: 49.3, display: '49', highlight: true, note: '584,6 millions d’euros pour 11,87 millions d’habitants' },
+    { label: 'Belgique, Parlement fédéral seul (271,9 M€)', value: 22.9, display: '23', note: 'Chambre, Sénat et dotation fédérale des partis' },
+    { label: 'Pays-Bas, Tweede et Eerste Kamer (288,2 M€)', value: 15.9, display: '16', note: '288,2 millions d’euros pour 18,13 millions d’habitants' },
+    { label: 'Allemagne, Bundestag seul (1,28 Md€)', value: 15.3, display: '15', note: 'Sans les parlements des Länder' },
+    { label: 'France, Assemblée nationale et Sénat (961,1 M€)', value: 13.9, display: '14', note: '607,65 et 353,47 millions d’euros pour 69,1 millions d’habitants' },
+  ] satisfies Bar[],
+};
+
+export const partisParHabitant = {
+  title: 'Ce que coûte le financement public des partis, par habitant',
+  subtitle: 'Argent public versé aux partis, en euros par habitant et par an',
+  unit: ' €',
+  sources: [
+    {
+      label: 'The Brussels Times, 18 juillet 2026, d’après Het Nieuwsblad (Belgique, 2025)',
+      href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025',
+    },
+    {
+      label: 'Bundestag, hib 184/2025 (Allemagne, plafond 2025)',
+      href: 'https://www.bundestag.de/presse/hib/kurzmeldungen-1077396',
+    },
+    {
+      label: 'Rijksoverheid, « Giften en subsidies politieke partijen » (Pays-Bas, 2024)',
+      href: 'https://www.rijksoverheid.nl/onderwerpen/democratie/rol-politieke-partijen/giften-en-subsidies-politieke-partijen',
+    },
+    {
+      label: 'Décret n° 2025-893 du 4 septembre 2025, montants relevés par le blog Landot & associés (France, 2025)',
+      href: 'https://blog.landot-avocats.net/2025/09/08/financement-des-partis-et-groupements-politiques-voici-les-montants-2025-64-me-et-la-ventilation-correspondante/',
+    },
+    ...POPULATIONS,
+  ],
+  note: 'Périmètres différents : l’Allemagne finance à part les fondations proches des partis (environ 697 millions d’euros en 2023) ; en les comptant, elle dépasserait la Belgique. Le chiffre belge ne compte pas les collaborateurs parlementaires mis au service des partis.',
+  data: [
+    { label: 'Belgique (86,5 M€, 2025)', value: 7.29, display: '7,3', highlight: true },
+    { label: 'Allemagne (225,4 M€, plafond 2025)', value: 2.7, display: '2,7' },
+    { label: 'Pays-Bas (environ 32 M€, 2024)', value: 1.77, display: '1,8' },
+    { label: 'France (64,1 M€, 2025)', value: 0.93, display: '0,9' },
+  ] satisfies Bar[],
+};
