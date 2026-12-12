@@ -1,0 +1,81 @@
+---
+title: What partitocracy does to citizens
+description: "A vote that counts for little in choosing representatives and governments, access to public life that runs through the parties, trust at rock bottom and turnout that drops as soon as voting is no longer compulsory: the assessment, criterion by criterion."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import { participationFlandre, confianceFlandre } from '../../../../data/donnees-en';
+
+:::note[In brief]
+Belgian citizens vote, but their vote counts for little in choosing the people and the government at the levels that make the laws. To gain access to positions of responsibility, they must go through parties that have fewer and fewer members. The result: trust in parties at rock bottom and turnout that falls, above all among the youngest and the least educated, as soon as voting is no longer compulsory.
+:::
+
+Here we return to the four criteria for exercising citizenship defined in [The argument](/en/evaluer/these/): choosing, taking part, gaining access, scrutinising.
+
+## 1. Choosing: a vote whose effect is filtered
+
+**Choosing people.** More than one voter in two votes for candidates rather than for the whole list: 53.7% in the 2019 parliamentary elections, after a peak of 66% in 2003[^dewinter]. This behaviour reflects a clear wish to choose individuals. But at regional, federal and European level, only 4 to 7% of those elected from 2009 to 2014 got ahead of the order set by their party[^rapport]. Citizens express a preference that the system, most of the time, does not follow. See [Lists and voting](/en/comprendre/mecanismes/listes-et-vote/).
+
+**Choosing the government.** No ballot paper allows voters to choose a coalition. It is decided after the election, between party presidents, sometimes after more than a year and a half of negotiations[^chambre] [^crisp-bxl]. Voters may see their party enter government on a programme negotiated without them, or stay out of it despite having gained ground. See [How governments are formed](/en/comprendre/mecanismes/formation-des-gouvernements/).
+
+**Choosing beyond one’s own community.** Since the national parties split between 1968 and 1978, voters cannot vote for a party of the other language community, with the exception of PTB-PVDA, and the Prime Minister is accountable to only part of the electorate[^pilet-circ].
+
+**Where choice works: the municipality.** In municipal elections, 42 to 49% of those elected moved up from their list position between 2012 and 2024[^rapport]. In Wallonia, the transfer effect of the list vote was abolished there in 2017, and the mayor is designated according to preference votes[^rapport] [^uvcw]. This proves that preference votes can count when the rules allow it.
+
+## 2. Taking part: citizens who are rarely consulted
+
+Between elections, the opportunities for participation remain modest. Belgium scores 5 out of 10 for political participation in the EIU Democracy Index, its worst score, while it comes close to the maximum for the electoral process (9.58)[^eiu]. Citizens feel it: according to a survey carried out for the G1000 in 2024, only 24% of Belgians feel they have enough say in politics, and 79% say they are willing to take part in a citizens’ panel[^g1000].
+
+Yet the tools exist: petitions, municipal referendums (*consultations populaires*, which are consultative), citizens’ questions to councils, panels drawn by lot. But they remain advisory, and the parties alone decide what to do with them. The deliberative committee organised in Wallonia in 2023-2024 was not followed up after the change of majority, and the federal laws of 2023 and 2024 allowing citizens’ panels to be organised have never been used[^aerts]. See [Deliberative democracy](/en/agir/democratie-deliberative/) and [What you can do](/en/agir/citoyen/).
+
+## 3. Gaining access: public life runs through the parties
+
+To be elected to a winnable position, to be appointed to the board of a public body or to become a member of a minister’s staff, one almost always has to go through a party. Yet parties have shrunk: 654,762 paying members in 1987, 388,573 in 2012[^dh-membres], and falls of 44 to 67% in the parties born of the pillars since their peak[^legein]. Their presidents are usually elected unopposed. See [Who holds power?](/en/comprendre/acteurs/).
+
+The result is a paradox: the gateway to public life is held by organisations that only a very small minority of citizens belong to, and whose internal democracy is limited.
+
+## 4. Scrutinising: trust at rock bottom
+
+Citizens have little leverage over the real holders of power. A minister can be questioned in Parliament; a party president cannot. Citizens draw their own conclusions:
+
+<BarChart {...confianceFlandre} max={100} />
+
+This is not specific to Flanders. Nationally, 69% of Belgians said in 2024 that they had little or no trust in parties and their elected representatives[^g1000]. The *Noir Jaune Blues* survey found in 2017 that trust in Parliament had fallen to 12%, compared with 26% some twenty years earlier[^njb].
+
+## When voting is no longer compulsory
+
+Flanders abolished compulsory voting for the 2024 local elections. Turnout fell to 63.5%, ranging from 53.7% in Eeklo to 81.7% in Mesen[^abb]. Above all, abstention is not randomly distributed:
+
+<BarChart {...participationFlandre} max={100} />
+
+When voting becomes optional, it is the young, the less educated and citizens of foreign origin who drop out most. If distrust of parties feeds abstention, partitocracy does not affect all citizens in the same way: it first drives away those who were already the least represented.
+
+## Our assessment
+
+On all four criteria, partitocracy weighs heavily on the exercise of citizenship at federal and regional level: choice is filtered, participation remains advisory, access is locked by ever narrower organisations, and scrutiny of the real actors is weak. The municipal level shows that things can be done differently. The assessment continues in [What partitocracy does to democracy](/en/evaluer/democratie/).
+
+[^dewinter]: L. De Winter, “Partitocracy (Anatomy and pathologies)”, in P. Baudewyns et al. (eds), *The Winter of Democracy: Partitocracy in Belgium*, Presses universitaires de Louvain, 2022, pp. 45-51. [Open-access excerpt](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^rapport]: J. Dodeigne et al., *Analyse longitudinale des effets des réformes électorales en Wallonie (2012-2024)*, university report no. 2, October 2025, pp. 21-22, [unamur.be](https://unamur.be/media/4886).
+
+[^chambre]: Chamber of Representatives, fact sheet “Les gouvernements belges”, 5 February 2025, [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf).
+
+[^crisp-bxl]: J.-P. Nassaux, “Un gouvernement bruxellois après 613 jours ? Non, peut-être !”, *Les @nalyses du CRISP en ligne*, 6 March 2026, [crisp.be](https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf).
+
+[^pilet-circ]: J.-B. Pilet, “Changer la logique du système électoral belge ?”, Université libre de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/43762/1/16PiletLabsencedepartisnationaux.pdf).
+
+[^uvcw]: Union des Villes et Communes de Wallonie, fact sheet on the appointment of the mayor (article L1123-4 of the Code of Local Democracy and Decentralisation), [uvcw.be](https://www.uvcw.be/fonctionnement/focus/art-2436).
+
+[^eiu]: Economist Intelligence Unit, *Democracy Index 2025*, data as reported by [Wikipedia](https://en.wikipedia.org/wiki/Democracy_Index).
+
+[^g1000]: “Is politics too distant from the people? Belgians want more citizen participation”, *The Brussels Times*, 29 October 2024 (Indiville survey for the G1000), [brusselstimes.com](https://brusselstimes.com/1290472/is-politics-too-distant-from-the-people-belgians-want-more-citizen-participation).
+
+[^aerts]: D. Aerts and G. Grandjean, “L’institutionnalisation (in)achevée du tirage au sort en Belgique”, paper presented at the Autumn School in Parliamentary Studies, ULiège, 20-21 November 2025, [orbi.uliege.be](https://orbi.uliege.be/bitstream/2268/337770/1/L%e2%80%99institutionnalisation%20%28in%29achev%c3%a9e%20du%20tirage%20au%20sort%20en%20Belgique.pdf).
+
+[^dh-membres]: “Les vrais chiffres des adhésions aux partis politiques”, *La DH*, 2 March 2016, based on Cevipol (ULB), [dhnet.be](https://www.dhnet.be/actu/belgique/les-vrais-chiffres-des-adhesions-aux-partis-politiques-le-ptb-au-top-le-ps-fait-flop-infographies-56d744253570ebb7a8e7ee04).
+
+[^legein]: T. Legein and É. van Haute, “Les partis politiques au prisme de l’organisation”, in *Les partis politiques en Belgique*, Éditions de l’Université de Bruxelles, pp. 44-45, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/322290/3/LegeinvanHaute.pdf).
+
+[^njb]: “Noir Jaune Blues : en 20 ans, la confiance envers les institutions s’est totalement effondrée”, RTBF, 9 January 2017, [rtbf.be](https://www.rtbf.be/article/noir-jaune-blues-en-20-ans-la-confiance-envers-les-institutions-s-est-totalement-effondree-9497705).
+
+[^abb]: Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, April 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).
