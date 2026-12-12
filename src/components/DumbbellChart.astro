@@ -32,7 +32,7 @@ const grid = ticks(scaleMax);
 const pct = (v: number) => `${Math.min(100, (v / scaleMax) * 100).toFixed(3)}%`;
 const change = (d: Dumbbell) => {
   const c = ((d.to - d.from) / d.from) * 100;
-  return `${c > 0 ? '+' : '−'}${fmt(Math.abs(Math.round(c)))}${lang === 'nl' ? '' : ' '}%`;
+  return `${c > 0 ? '+' : '−'}${fmt(Math.abs(Math.round(c)))}${lang === 'fr' ? ' ' : ''}%`;
 };
 const describe = (d: Dumbbell) =>
   `${fromLabel}${txt.deux}${fmt(d.from)}${unit}${d.fromNote ? ` (${d.fromNote})` : ''}. ` +

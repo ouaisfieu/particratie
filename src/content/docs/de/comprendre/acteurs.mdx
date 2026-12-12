@@ -1,0 +1,88 @@
+---
+title: Wer hat die Macht?
+description: "Parteivorsitzende, Parteigremien, Studienzentren, Fraktionen, lokale Mandatare, Mitglieder: die Karte der Akteure der belgischen Partikratie und ihres tatsächlichen Gewichts."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import DumbbellChart from '../../../../components/DumbbellChart.astro';
+import { presidents, adherents } from '../../../../data/donnees-de';
+
+:::note[In Kürze]
+Die zentrale Figur der belgischen Partikratie ist der **Parteivorsitzende**. Er handelt die Koalitionen aus, entscheidet die strittigen Punkte, wählt die Minister aus und schlichtet die Krisen, ohne vor irgendeinem Parlament verantwortlich zu sein. Um ihn herum kontrolliert der Parteiapparat die Listen, die Kabinette und einen Großteil der Ernennungen. Am anderen Ende der Kette werden die Mitglieder immer weniger.
+:::
+
+## Der Parteivorsitzende
+
+In der Verfassung gibt es den Parteivorsitzenden nicht. In der Wirklichkeit ist er der Dreh- und Angelpunkt des Systems. Die maßgebliche Studie über die Regierungsbildung in Belgien beschreibt seine Rolle ohne Umschweife: Die Parteivorsitzenden sitzen am Verhandlungstisch, entscheiden über die Koalitionsformel, den Inhalt des Regierungsabkommens und die Verteilung der Ressorts, und unabhängig vom gewählten Verfahren „werden die wichtigsten Punkte immer von den Parteivorsitzenden entschieden“[^dandoy-105]. Auf föderaler Ebene benennt jeder Vorsitzende anschließend „seine“ Minister und berücksichtigt dabei interne Gleichgewichte: Herkunftsregion, Erfahrung, Geschlecht[^dandoy-108]. Lieven De Winter kommt zum selben Befund: Die Minister werden von den Parteivorsitzenden ausgewählt[^dewinter-47].
+
+Diese Macht ist mitunter schwarz auf weiß in den Satzungen festgeschrieben. Im Juni 2026 hat die PS ihre Satzung überarbeitet: Der Vorsitzende behält allein die Befugnis, die Minister, die Kommissare, die Präsidenten der Versammlungen und die Fraktionsvorsitzenden zu benennen. Sozialistische Föderationen hatten Änderungsanträge eingebracht, um diese Macht zu teilen oder die Mandate zu begrenzen; sie wurden abgelehnt[^ps-statuts].
+
+Der Vorsitzende greift auch während der Amtszeit der Regierung ein. Wenn eine Krise ausbricht, wird sie oft zwischen den Vorsitzenden geregelt. Im Dezember 2026 wird die föderale Haushaltskrise im Schloss Lambermont zwischen dem Premierminister und den Vorsitzenden der fünf Mehrheitsparteien verhandelt[^conclave]. Siehe [Fallstudien](/de/evaluer/etudes-de-cas/).
+
+Doch der Vorsitzende ist vor keiner Versammlung verantwortlich. Ein Minister kann interpelliert, gerügt, gestürzt werden; ein Parteivorsitzender ist nur den Mitgliedern seiner Partei Rechenschaft schuldig. Und diese Mitglieder wählen ihn selten zwischen mehreren Kandidaten:
+
+<BarChart {...presidents} max={100} />
+
+Diese Ergebnisse sind mit Vorsicht zu lesen: Ein einziger Kandidat kann auch einen echten Konsens widerspiegeln. Aber ein System, in dem der mächtigste Akteur meist ohne Gegenkandidaten bestimmt wird, bei mitunter geringer Beteiligung (33,8 % der PS-Mitglieder bei der Wiederwahl von Paul Magnette 2023)[^magnette], bietet nur eine begrenzte demokratische Kontrolle.
+
+## Der Apparat: Gremien, Listen und Kandidatenauswahl
+
+Die Wahllisten werden von den Gremien der Parteien zusammengestellt. Das Kapitel, das *The Winter of Democracy* der Auswahl der Kandidaten und der Parteiführungen widmet, stellt die Frage schon im Titel: Bleiben die belgischen Parteien trotz interner Reformen „Gefangene der Partitokratie“?[^winter-ch3] Da die Listenreihenfolge auf regionaler und föderaler Ebene den Großteil der Gewählten bestimmt, übt das Gremium, das sie festlegt, eine Macht aus, die der Wähler nur am Rande korrigieren kann. Siehe [Die Listen und die Stimmabgabe](/de/comprendre/mecanismes/listes-et-vote/).
+
+## Die Studienzentren und die Kabinette
+
+Die Parteien verfügen über Studienzentren, die ihre Programme vorbereiten; das Centre Jean Gol zum Beispiel ist das der MR[^cjg]. Wenn die Partei in die Regierung eintritt, speist dieses Reservoir die Ministerkabinette: Der Kabinettschef stammt oft aus dem Studienzentrum der Partei[^dewinter-50]. Die zahlreichen und mächtigen Kabinette verlängern so den Parteiapparat bis ins Herz der Exekutive. Siehe [Die Kabinette und die Ernennungen](/de/comprendre/mecanismes/cabinets-et-nominations/).
+
+## Die Fraktionen
+
+Im Parlament sitzen die Gewählten in Fraktionen, die nahezu vollkommen diszipliniert abstimmen: 99,06 % der Stimmen entsprachen in der Kammer während der Legislaturperiode 1991-1995 der Fraktionslinie, einer der höchsten bekannten Werte[^dewinter-49]. Der Abgeordnete ist zuerst Mitglied einer Mannschaft, deren Linie anderswo festgelegt wird. Siehe [Das Parlament](/de/comprendre/mecanismes/parlement/).
+
+## Die lokalen Mandatare
+
+Die Parteien stützen sich auf ein dichtes Netz lokaler Mandatare: Bürgermeister, Schöffen, Ratsmitglieder, Verwaltungsratsmitglieder von Interkommunalen. Dieses Netz ist mit den höheren Ebenen verflochten. Laut einer Ende der 2000er Jahre veröffentlichten Studie übten 74,1 % der föderalen Abgeordneten auch ein Gemeindemandat aus, und etwa ein Viertel der 2003 gewählten Kammerabgeordneten waren Bürgermeister[^pilet-cumul]. Das lokale Mandat dient zugleich als Wahlbasis und als Tauschwährung. Siehe [Die Machtebenen](/de/evaluer/niveaux-de-pouvoir/).
+
+## Die Mitglieder
+
+Am anderen Ende ist die Basis geschrumpft. Die Parteien zählten 1987 654.762 beitragszahlende Mitglieder und 2012 388.573, also etwa einen von zwanzig Wählern[^dh-membres]. Der Rückgang ist bei den Parteien am stärksten, die historisch mit den Säulen verbunden sind:
+
+<DumbbellChart {...adherents} />
+
+Nicht alle Parteien folgen diesem Trend. Die N-VA hat seit Mitte der 2010er Jahre mehr als 40.000 Mitglieder und hat 2019 die CD&V überholt; die PTB ist von weniger als 5.000 Mitgliedern bis 2012 auf mehr als 20.000 im Jahr 2019 gewachsen[^legein]. Der Vlaams Belang und die MR weigern sich, ihre Zahlen mitzuteilen[^rtbf-membres].
+
+Diese doppelte Bewegung steht im Mittelpunkt der Diagnose: Parteien, die **im Staat immer mächtiger** und **in der Gesellschaft immer weniger verankert** sind. Das nennt die Politikwissenschaft seit den Arbeiten von Richard Katz und Peter Mair die Logik der „Kartellpartei“: Parteien, die von öffentlichen Mitteln leben und immer weniger von ihren Mitgliedern abhängen[^katz-mair].
+
+## Und der König?
+
+Formal ernennt und entlässt der König die Minister und bestimmt nach den Wahlen Informatoren und Regierungsbildner. In der Praxis werden ihm die Namen der Minister vom Regierungsbildner und den Parteivorsitzenden vorgeschlagen: Seine Rolle ist eine des Einflusses, nicht der Entscheidung[^dandoy-93].
+
+[^dandoy-105]: R. Dandoy und R. Lebrun, „La formation des gouvernements en Belgique“, in *Les partis politiques en Belgique*, Éditions de l'Université de Bruxelles, S. 104-105, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/342674/3/La_formation_des_gouvernements_en_Belgique.pdf).
+
+[^dandoy-108]: R. Dandoy und R. Lebrun, a. a. O., S. 108.
+
+[^dandoy-93]: R. Dandoy und R. Lebrun, a. a. O., S. 93 und 99-101.
+
+[^dewinter-47]: L. De Winter, „Partitocracy (Anatomy and pathologies)“, in P. Baudewyns u. a. (Hrsg.), *The Winter of Democracy: Partitocracy in Belgium*, Presses universitaires de Louvain, 2022, S. 47. [Auszug frei zugänglich](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^dewinter-49]: L. De Winter, a. a. O., S. 49: „Belgian MPs were about the most disciplined (99.06% in the 1991-1995 term)“.
+
+[^dewinter-50]: L. De Winter, a. a. O., S. 50.
+
+[^cjg]: Siehe zum Beispiel H. Vleminckx, „Le ‚spoil system‘ pour renforcer l'efficacité de l'action gouvernementale en Belgique“, *Les analyses du CJG*, Centre Jean Gol, 2021, [cjg.be](https://www.cjg.be/wp-content/uploads/2022/10/CJG-ANALYSE-Spoil.pdf).
+
+[^ps-statuts]: „Des fédérations socialistes tentent sans succès d'encadrer les pleins pouvoirs du président du PS“, *La Libre Belgique*, 12. Juni 2026, [lalibre.be](https://www.lalibre.be/belgique/societe/2026/06/12/des-federations-socialistes-tentent-sans-succes-dencadrer-les-pleins-pouvoirs-du-president-du-ps-37KPT2QHEFFBRM6ZJ33KGFCYOQ/).
+
+[^conclave]: „Où en sont les négociations entre les partenaires de l'Arizona ? Il reste un gros problème“, *La Libre Belgique*, 10. Dezember 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/12/10/ou-en-sont-les-negociations-entre-les-partenaires-de-larizona-il-reste-un-gros-probleme-DVESVF5CGJCCNOOFNGSDPMNVYY/).
+
+[^magnette]: „Le PS a renouvelé ses instances et réélu Paul Magnette à la présidence avec 93,5 %“, RTBF, 11. März 2023, [rtbf.be](https://www.rtbf.be/article/le-ps-a-renouvele-ses-instances-et-reelu-paul-magnette-a-la-presidence-avec-935-11165921).
+
+[^winter-ch3]: J.-B. Pilet, A. Vandeleene und B. Wauters, „Candidate selection and leadership selection in Belgium (Despite intraparty reforms, still prisoners of partitocracy?)“, in *The Winter of Democracy*, a. a. O., S. 97 ff.
+
+[^pilet-cumul]: J.-B. Pilet, „Le cumul des mandats dans un système politique multi-niveaux : le cas de la Belgique“, Université libre de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/149695/1/PILET_CUMUL_DES_MANDATS.pdf). Zahlen der Legislaturperiode 2003-2007 (25,3 % Abgeordnete, die zugleich Bürgermeister waren, in der Kammer 2003).
+
+[^dh-membres]: „Les vrais chiffres des adhésions aux partis politiques“, *La DH*, 2. März 2016, nach dem Cevipol (ULB), [dhnet.be](https://www.dhnet.be/actu/belgique/les-vrais-chiffres-des-adhesions-aux-partis-politiques-le-ptb-au-top-le-ps-fait-flop-infographies-56d744253570ebb7a8e7ee04).
+
+[^legein]: T. Legein und É. van Haute, „Les partis politiques au prisme de l'organisation“, in *Les partis politiques en Belgique*, Éditions de l'Université de Bruxelles, S. 44-45, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/322290/3/LegeinvanHaute.pdf).
+
+[^rtbf-membres]: „Partis politiques : combien de membres ont-ils et comment se passe leur recrutement ?“, RTBF, 20. September 2023, [rtbf.be](https://www.rtbf.be/article/partis-politiques-combien-de-membres-ont-ils-et-comment-se-passe-leur-recrutement-11258620).
+
+[^katz-mair]: R. S. Katz und P. Mair, „Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party“, *Party Politics*, Bd. 1, Nr. 1, 1995, S. 5-28, [cadmus.eui.eu](https://cadmus.eui.eu/handle/1814/8513).
