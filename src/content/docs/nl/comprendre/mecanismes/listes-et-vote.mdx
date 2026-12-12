@@ -1,0 +1,92 @@
+---
+title: De lijsten en de stemming
+description: "Hoe de partijen beslissen wie verkozen wordt: lijstvolgorde, lijststem, devolutieve kracht, opvolgers en lokvogels. Wat de voorkeurstem echt waard is, en de lopende hervormingen."
+---
+
+import BarChart from '../../../../../components/BarChart.astro';
+import { votePreference } from '../../../../../data/donnees-nl';
+
+:::note[In het kort]
+De Belgische kiezer kan op kandidaten stemmen, en doet dat steeds vaker. Maar op regionaal, federaal en Europees niveau bepaalt de door de partij vastgelegde lijstvolgorde bijna altijd wie verkozen wordt: tussen 2009 en 2014 doorbrak slechts 4 tot 7% van de verkozenen die volgorde. Het systeem van de opvolgers laat de partijen bovendien toe mensen in het parlement te brengen die de kiezers niet als eerste hebben gekozen.
+:::
+
+## Hoe de zetels worden toegewezen
+
+Neem de verkiezing van de Kamer. Het land is opgedeeld in elf kieskringen (de provincies en Brussel-Hoofdstad). In elke kieskring nemen alleen de lijsten die minstens 5% van de geldige stemmen behalen deel aan de verdeling, en de zetels worden tussen de lijsten verdeeld volgens de methode-D'Hondt. Er geldt opkomstplicht[^chambre-fiche].
+
+De kiezer kan op twee manieren geldig voor een lijst stemmen[^jeminforme]:
+
+- met een **lijststem** (het vakje bovenaan de lijst) keurt hij de lijst goed zoals de partij ze heeft samengesteld, in de volgorde die de partij heeft gekozen;
+- door **op een of meer kandidaten** van diezelfde lijst te stemmen (effectieve kandidaten, opvolgers of beide) brengt hij voorkeurstemmen uit.
+
+Een stembiljet dat stemmen over meerdere lijsten verdeelt, is ongeldig. Een kiezer die zowel de lijststem als kandidaten van dezelfde lijst aankruist, ziet zijn lijststem genegeerd: alleen zijn voorkeurstemmen tellen[^jeminforme].
+
+## De devolutieve kracht: wanneer de lijststem de verkozenen kiest
+
+Zodra het aantal zetels van een lijst bekend is, moeten de verkozen kandidaten worden aangewezen. Elke lijst heeft een “verkiesbaarheidscijfer”: haar aantal stemmen gedeeld door het aantal behaalde zetels plus één. Een kandidaat is verkozen als hij dat cijfer haalt. Daarvoor telt hij zijn eigen voorkeurstemmen, plus een deel van de lijststemmen: **de helft van die lijststemmen** wordt **in de volgorde van de lijst** over de kandidaten verdeeld, eerst aan de eerste tot die het verkiesbaarheidscijfer haalt, daarna het overschot aan de volgende, enzovoort[^chambre-fiche]. Dat noemt men de **devolutieve kracht van de lijststem**.
+
+Vóór 2000 werden alle lijststemmen zo verdeeld; de federale wetgever heeft dat aandeel dat jaar gehalveerd[^rapport-wallon]. Maar het effect blijft groot: de kandidaten die de partij bovenaan plaatst, genieten een reservoir aan stemmen dat hun lager geplaatste concurrenten niet hebben.
+
+## Wat de voorkeurstem echt waard is
+
+De kiezers zijn gewoon geraakt op personen te stemmen:
+
+<BarChart {...votePreference} max={100} />
+
+Toch veranderen die stemmen op regionaal, federaal en Europees niveau zelden de uitslag. Een rapport dat vijf universiteiten voor Wallonië opstelden, berekende dat bij de verkiezingen van 2009 tot 2014 slechts **4 tot 7% van de verkozen kandidaten** verkozen raakte door de lijstvolgorde te doorbreken. Bij de gemeenteraadsverkiezingen van 2012 tot 2024 ligt dat aandeel in een totaal andere orde van grootte: 42 tot 49% naargelang het gewest en de verkiezing[^rapport-wallon-22].
+
+| Verkiezingen | Aandeel verkozenen dat de lijstvolgorde doorbrak |
+| --- | --- |
+| Regionaal, federaal en Europees (2009-2014) | 4 tot 7% |
+| Gemeenteraad in Wallonië (2012, 2018, 2024) | 43,2%, 48,7%, 49,1% |
+| Gemeenteraad in Vlaanderen (2012, 2018, 2024) | 44,3%, 42,2%, 45,1% |
+| Gemeenteraad in Brussel (2012, 2018, 2024) | 42,0%, 45,3%, 43,1% |
+
+*Bron: universitair rapport van oktober 2025, p. 21-22[^rapport-wallon-22].*
+
+Met andere woorden: daar waar over wetten en begrotingen wordt beslist, is het in de eerste plaats de partij die de verkozenen kiest. De kiezer kan die keuze in de marge bijsturen, maar slaagt daar zelden in.
+
+## Opvolgers en verzakingen
+
+Voor de verkiezing van de Kamer en voor verschillende regionale parlementen bevatten de lijsten effectieve kandidaten en opvolgers[^jeminforme]. De opvolgers vervangen verkozenen die van hun zetel afzien, bijvoorbeeld omdat ze minister worden of een ander mandaat verkiezen. Hun rangorde hangt ook hier af van de voorkeurstemmen en van een deel van de lijststemmen dat volgens de door de partij bepaalde volgorde wordt verdeeld: dat was bijvoorbeeld de regel die in 2018 in Brussel werd gekozen om de opvolgers onder de niet-verkozen kandidaten aan te wijzen[^bx1-suppleants].
+
+Dat mechanisme opent de deur voor **lokvogels**: bekende figuren die opkomen om stemmen naar de lijst te trekken, zonder de bedoeling te zetelen. In 2009 merkte *La Libre Belgique* op dat Joëlle Milquet en Filip Dewinter elk vijf keer verkozen waren in assemblees waar ze nooit hadden gezeteld, en dat tussen 2003 en 2007 219 verschillende volksvertegenwoordigers de eed hadden afgelegd in de Kamer voor 150 zetels; in sommige assemblees was meer dan 30% van de leden opvolger[^lalibre-2009]. Voor de verkiezingen van 2024 telde het CRISP dat ongeveer één op vijf uittredende parlementsleden of ministers kandidaat was op een ander niveau dan waar hij of zij zetelde, en wees het op lokvogels die zouden verzaken, zoals Guy Verhofstadt, als laatste opvolger op een Europese lijst geplaatst[^crisp-2024].
+
+Het resultaat is eenvoudig: een deel van de parlementsleden is niet wie de kiezers bovenaan hebben geplaatst, maar wie de partij er net achter heeft gezet.
+
+## De hervormingen: wat veranderd is, wat vastzit
+
+Het systeem beweegt, per bestuursniveau en per gewest:
+
+- **Waalse gemeenten en provincies.** Een decreet van 9 maart 2017 heeft de devolutieve kracht volledig afgeschaft vanaf de verkiezingen van 2018. De Duitstalige Gemeenschap heeft het oude systeem behouden voor haar negen gemeenten[^rapport-wallon].
+- **Vlaamse gemeenten.** Sinds 2024 heeft de lijststem geen enkele invloed meer op de aanwijzing van de verkozenen, en is de burgemeester in principe de kandidaat met de meeste voorkeurstemmen in de grootste fractie van de meerderheid. De opkomstplicht werd voor die verkiezingen afgeschaft[^vlaanderen].
+- **Brussels Parlement.** In maart 2018 keurde de bevoegde commissie de afschaffing van de aparte opvolgerslijsten voor de regionale verkiezingen goed, maar verwierp ze de voorstellen om de devolutieve kracht af te schaffen[^bx1-suppleants].
+- **Waals Parlement.** De afschaffing van de opvolgers, aangekondigd voor de legislatuur 2019-2024, was in 2023 nog altijd niet gerealiseerd. Een regionale kieshervorming vereist een tweederdemeerderheid. *La Libre Belgique* merkte in 2023 op dat de afschaffing van de opvolgers “de partijen de controle ontneemt over wie een zetel krijgt”[^dh-2022] [^lalibre-2023].
+- **Kamer.** In november 2025 dienden Open Vld-Kamerleden een wetsvoorstel in om de devolutieve kracht van de lijststem bij de federale verkiezingen af te schaffen[^56k1169].
+
+Die hervormingen hebben hun critici. Toen de Waalse meerderheid in 2018 overwoog de devolutieve kracht bij de regionale verkiezingen af te schaffen, waarschuwde het CRISP voor een risico van “vedettisering”: lijsten die herleid worden tot enkele bekende namen, ten koste van minder mediagenieke kandidaten[^dh-2018]. Het debat wordt uitvoerig besproken in [De hervormingen](/nl/agir/reformes/).
+
+[^rapport-wallon-22]: J. Dodeigne e.a., op. cit., p. 21-22 (tabel 6). Voor de regionale, federale en Europese verkiezingen gaat het om berekeningen van de auteurs op basis van de officiële gegevens.
+
+[^vlaanderen]: Vlaamse overheid, “Lokale verkiezingen 2024: wat is er nieuw?”, [vlaanderen.be](https://www.vlaanderen.be/vlaanderen-kiest/lokale-verkiezingen-2024-wat-is-er-nieuw).
+
+[^56k1169]: Kamer van volksvertegenwoordigers, wetsvoorstel 56K1169, ingediend op 14 november 2025, [dekamer.be](https://www.dekamer.be/FLWB/html/56/F/56K1169.html).
+
+[^chambre-fiche]: Kamer van volksvertegenwoordigers, infofiche “Élection”, versie van 1 juni 2024, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_09_00.pdf).
+
+[^jeminforme]: Infor Jeunes, “Élections législatives : vote valable”, *Je m'informe*, 2024, [jeminforme.be](https://www.jeminforme.be/elections-legislatives-vote-valable).
+
+[^rapport-wallon]: J. Dodeigne e.a., *Analyse longitudinale des effets des réformes électorales en Wallonie (2012-2024)*, universitair rapport nr. 2 (UNamur, ULB, UCLouvain, UMons, ULiège), oktober 2025, [unamur.be](https://unamur.be/media/4886).
+
+[^bx1-suppleants]: “Le Parlement bruxellois approuve la suppression de la liste des suppléants aux élections régionales”, BX1, 5 maart 2018, [bx1.be](https://bx1.be/news/parlement-bruxellois-approuve-suppression-de-liste-suppleants-aux-elections-regionales/).
+
+[^lalibre-2009]: “Siéger comme élu ? Non merci”, *La Libre Belgique*, 4 juli 2009, [lalibre.be](https://www.lalibre.be/belgique/2009/07/04/sieger-comme-elu-non-merci-WCCCW4GTAJFENESVYPEPTGPAOM/).
+
+[^crisp-2024]: C. Istasse, “9 juin 2024 : à quel scrutin se présentent les parlementaires et ministres sortants ?”, *Les @nalyses du CRISP en ligne*, 7 juni 2024, [crisp.be](https://crisp.be/crisp/wp-content/uploads/analyses/AL2024-15.pdf).
+
+[^dh-2022]: M. Bechet, “Des élections régionales plus transparentes et sans suppléants”, *La DH*, 10 februari 2022, [dhnet.be](https://www.dhnet.be/actu/belgique/2022/02/10/des-elections-regionales-plus-transparentes-et-sans-suppleants-2MTJ3T6TBJEJDA7IQNJ5EJ6LZA/).
+
+[^lalibre-2023]: “Le gouvernement wallon patine sur son projet de réforme électorale”, *La Libre Belgique*, 22 maart 2023, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2023/03/22/le-gouvernement-wallon-patine-sur-son-projet-de-reforme-electorale-GDRJ4L6NTVE4JLFBE7MM5PSSLA/).
+
+[^dh-2018]: “Voici les nouvelles règles du scrutin électoral wallon”, *La DH*, 8 februari 2018, [dhnet.be](https://www.dhnet.be/actu/belgique/2018/02/08/voici-les-nouvelles-regles-du-scrutin-electoral-wallon-PSLCH6QDWNCWBOL65E4CUOPL5Q/).
+

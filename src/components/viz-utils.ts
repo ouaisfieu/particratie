@@ -21,15 +21,14 @@ export function ticks(max: number): number[] {
   return out;
 }
 
-const nf = new Intl.NumberFormat('fr-BE', { maximumFractionDigits: 2 });
-export function fmt(v: number, digits?: number): string {
-  if (digits !== undefined) {
-    return new Intl.NumberFormat('fr-BE', {
-      minimumFractionDigits: digits,
-      maximumFractionDigits: digits,
-    }).format(v);
-  }
-  return nf.format(v);
+/** Formate un nombre à la belge (« 1 234,5 » en français, « 1.234,5 » en néerlandais). */
+export function fmt(v: number, digits?: number, lang: 'fr' | 'nl' = 'fr'): string {
+  const locale = lang === 'nl' ? 'nl-BE' : 'fr-BE';
+  const opts: Intl.NumberFormatOptions =
+    digits !== undefined
+      ? { minimumFractionDigits: digits, maximumFractionDigits: digits }
+      : { maximumFractionDigits: 2 };
+  return new Intl.NumberFormat(locale, opts).format(v);
 }
 
 let counter = 0;

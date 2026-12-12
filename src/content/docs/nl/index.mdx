@@ -1,0 +1,110 @@
+---
+title: Particratie in België
+description: Naslagsite over de particratie in België. Hoe partijen op elk niveau de macht naar zich toe trekken, wat dat kost aan burgerschap en democratie, en wat er kan veranderen.
+template: splash
+hero:
+  title: Particratie in België
+  tagline: De partijen bepalen grotendeels wie verkozen wordt, wie regeert en wat het parlement goedkeurt. Deze site legt uit hoe, meet wat dat kost aan burgerschap en democratie, van het federale niveau tot de gemeente, en toont wat er kan veranderen.
+  image:
+    file: ../../../assets/hero.svg
+    alt: Een halfrond met 150 zetels en in het midden vijf partijvoorzitters.
+  actions:
+    - text: De stelling lezen
+      link: /particratie/nl/evaluer/these/
+      icon: right-arrow
+    - text: De mechanismen begrijpen
+      link: /particratie/nl/comprendre/definition/
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Stats from '../../../components/Stats.astro';
+import { lien } from '../../../lib/url';
+
+## Het korte antwoord
+
+“Het is in dit land dat de partitocratie misschien haar hoogste graad van uitwerking heeft bereikt.” Die vaststelling komt niet uit een pamflet: ze opent een verzamelwerk dat in 2022 verscheen bij gezaghebbende politicologen, de meesten verbonden aan Belgische universiteiten[^1].
+
+**Particratie** is volgens de definitie van politicoloog Lieven De Winter de buitensporige heerschappij van partijen, die een onevenredige macht uitoefenen[^2]. Onevenredig ten opzichte van de instellingen waar de representatieve democratie de beslissing in principe legt: de kiezers, het parlement, de regering, de administratie. In België is die macht in elke fase zichtbaar: bij de samenstelling van de lijsten, de toewijzing van de zetels, de regeringsvorming, het werk van de parlementen, de benoemingen in de administratie en de financiering van het politieke leven.
+
+**Onze conclusie**: de particratie belemmert de uitoefening van het burgerschap en de werking van de democratie werkelijk. Ze vermindert het gewicht van de individuele stem, sluit de toegang tot verantwoordelijkheden af voor wie niet via een partijapparaat is gepasseerd en verplaatst beslissingen weg van de plaatsen waar men ze kan controleren. Die belemmering is sterk op federaal en regionaal niveau, en nog sterker in de structuren die de burger niet ziet (intercommunales, overheidsinstellingen). In de gemeenten is ze zwakker. Ze is geen samenzwering en geen noodlot: ze vervult reële functies, ze is op verschillende punten al teruggedrongen en ze kan hervormd worden. Het volledige betoog staat in het deel [Evalueren](/nl/evaluer/these/).
+
+## Enkele cijfers om te situeren
+
+<Stats
+  items={[
+    {
+      value: '541 dagen',
+      label: 'om de federale regering te vormen na de verkiezingen van juni 2010, een vaak aangehaald record',
+      source: { label: 'Kamer, lijst van de regeringen', href: 'https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf' },
+    },
+    {
+      value: '613 dagen',
+      label: 'onderhandelen om de Brusselse regering te vormen (2024-2026), de langste formatie uit de Belgische geschiedenis',
+      source: { label: 'CRISP, maart 2026', href: 'https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf' },
+    },
+    {
+      value: '4 tot 7%',
+      label: 'van de regionale, federale en Europese verkozenen doorbrak van 2009 tot 2014 de door hun partij vastgelegde lijstvolgorde, niet meer',
+      source: { label: 'Universitair rapport, oktober 2025', href: 'https://unamur.be/media/4886' },
+    },
+    {
+      value: '99%',
+      label: 'van de stemmen van de federale volksvertegenwoordigers volgde de lijn van hun fractie (legislatuur 1991-1995), een van de hoogste bekende percentages',
+      source: { label: 'L. De Winter, 2022', href: 'https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download' },
+    },
+    {
+      value: '86,5 milj. €',
+      label: 'aan overheidssubsidies voor de partijen in 2025, tegenover 83,7 miljoen in 2024',
+      source: { label: 'The Brussels Times, juli 2026', href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025' },
+    },
+    {
+      value: '7%',
+      label: 'van de inwoners van Vlaanderen heeft (zeer) veel vertrouwen in de partijen, het laagste van 23 bevraagde instellingen',
+      source: { label: 'Statistiek Vlaanderen, 2025', href: 'https://www.vlaanderen.be/statistiek-vlaanderen/relatie-overheid-en-burger/vertrouwen-in-instellingen' },
+    },
+  ]}
+/>
+
+Meer gegevens, met grafieken en tabellen, staan in [De cijfers](/nl/outils/chiffres/).
+
+## Drie trajecten
+
+<CardGrid>
+  <LinkCard
+    title="Begrijpen"
+    description="Wat “particratie” betekent, waar ze vandaan komt, wie de spelers zijn, en de vijf mechanismen waarmee partijen de macht naar zich toe trekken."
+    href={lien('/nl/comprendre/definition/')}
+  />
+  <LinkCard
+    title="Evalueren"
+    description="De stelling van de site en de bewijzen: wat de particratie doet met de burger en de democratie, wat ze kost, bestuursniveau per bestuursniveau, met de sterkste tegenargumenten."
+    href={lien('/nl/evaluer/these/')}
+  />
+  <LinkCard
+    title="Handelen"
+    description="De hervormingen die op tafel liggen, wat deliberatieve democratie kan bijdragen en wat iedereen nu al kan doen."
+    href={lien('/nl/agir/reformes/')}
+  />
+</CardGrid>
+
+## Hulpmiddelen
+
+<CardGrid>
+  <LinkCard title="De cijfers" description="Formaties, kabinetten, partijgeld, vertrouwen, opkomst." href={lien('/nl/outils/chiffres/')} />
+  <LinkCard title="De partijen" description="Uitslagen van 2024, voorzitters en hoe ze worden aangeduid." href={lien('/nl/outils/partis/')} />
+  <LinkCard title="Tijdlijn" description="Van de evenredige vertegenwoordiging van 1899 tot het begrotingsconclaaf van december 2026." href={lien('/nl/outils/chronologie/')} />
+  <LinkCard title="Woordenlijst" description="Lijststem, devolutieve kracht, kern, cordon sanitaire…" href={lien('/nl/outils/glossaire/')} />
+  <LinkCard title="Veelgestelde vragen" description="Korte antwoorden op de vragen die steeds terugkomen." href={lien('/nl/outils/faq/')} />
+  <LinkCard title="Bibliografie" description="Alle bronnen die op de site worden aangehaald, gerangschikt per soort." href={lien('/nl/outils/bibliographie/')} />
+</CardGrid>
+
+## Hoe deze site gemaakt is
+
+Deze site verdedigt een stelling, maar toont ze ook aan: elk feit is gekoppeld aan een controleerbare bron (universitaire werken, wetteksten, officiële rapporten, kwaliteitspers), en de sterkste bezwaren hebben [een eigen pagina](/nl/evaluer/contre-arguments/). De bronnen zijn gecontroleerd in december 2026. De site vertolkt het standpunt van geen enkele partij. Methode, beperkingen en hoe u een correctie kunt voorstellen: zie [Over en methode](/nl/a-propos/).
+
+De oorspronkelijke versie van deze site is in het Frans geschreven. Citaten uit Franstalige bronnen zijn door de site vertaald; de verwijzingen in de voetnoten blijven in de oorspronkelijke taal.
+
+[^1]: M. Vandeleene en M. Reuchamps, inleiding bij *The Winter of Democracy: Partitocracy in Belgium*, onder redactie van P. Baudewyns, M. Brans, M. Reuchamps, B. Rihoux en V. Van Ingelgom, Presses universitaires de Louvain, 2022, p. 21 (vertaling van de site). [Uittreksel in open toegang](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^2]: L. De Winter, “Partitocracy (Anatomy and pathologies)”, in *The Winter of Democracy*, op. cit., p. 40-41: “Partitocracy implies the excessive rule by parties, that exercise disproportionate power”.

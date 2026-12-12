@@ -4,7 +4,8 @@
 // l'inverse en mode sombre), légende explicite, variation en clair à droite,
 // infobulle au survol et au clavier, tableau des données toujours accessible.
 import type { Dumbbell, Source } from '../data/donnees';
-import { fmt, niceCeil, ticks, uid } from './viz-utils';
+import { fmt as fmtLang, niceCeil, ticks, uid } from './viz-utils';
+import { langueDe, libelles } from '../lib/langue';
 import VizTooltip from './VizTooltip.astro';
 
 interface Props {
@@ -21,6 +22,9 @@ interface Props {
 
 const { title, subtitle, data, fromLabel, toLabel, unit = '', sources = [], note, max } =
   Astro.props;
+const lang = langueDe(Astro.url);
+const txt = libelles[lang];
+const fmt = (v: number) => fmtLang(v, undefined, lang);
 const id = uid('haltere');
 const dataMax = Math.max(...data.flatMap((d) => [d.from, d.to]));
 const scaleMax = max ?? niceCeil(dataMax);
@@ -28,11 +32,11 @@ const grid = ticks(scaleMax);
 const pct = (v: number) => `${Math.min(100, (v / scaleMax) * 100).toFixed(3)}%`;
 const change = (d: Dumbbell) => {
   const c = ((d.to - d.from) / d.from) * 100;
-  return `${c > 0 ? '+' : '−'}${fmt(Math.abs(Math.round(c)))} %`;
+  return `${c > 0 ? '+' : '−'}${fmt(Math.abs(Math.round(c)))}${lang === 'nl' ? '' : ' '}%`;
 };
 const describe = (d: Dumbbell) =>
-  `${fromLabel} : ${fmt(d.from)}${unit}${d.fromNote ? ` (${d.fromNote})` : ''}. ` +
-  `${toLabel} : ${fmt(d.to)}${unit}${d.toNote ? ` (${d.toNote})` : ''}.`;
+  `${fromLabel}${txt.deux}${fmt(d.from)}${unit}${d.fromNote ? ` (${d.fromNote})` : ''}. ` +
+  `${toLabel}${txt.deux}${fmt(d.to)}${unit}${d.toNote ? ` (${d.toNote})` : ''}.`;
 ---
 
 <figure class="viz not-content" aria-labelledby={`${id}-titre`}>
@@ -56,7 +60,7 @@ const describe = (d: Dumbbell) =>
             class="viz-row viz-row--db"
             role="listitem"
             tabindex="0"
-            aria-label={`${d.label}. ${describe(d)} Variation : ${change(d)}.`}
+            aria-label={`${d.label}. ${describe(d)} ${txt.variation}${txt.deux}${change(d)}.`}
             data-viz-tip
             data-tip-value={`${fmt(d.from)} → ${fmt(d.to)}${unit} (${change(d)})`}
             data-tip-label={d.label}
@@ -90,14 +94,14 @@ const describe = (d: Dumbbell) =>
   </div>
 
   <details class="viz-table">
-    <summary>Voir les données sous forme de tableau</summary>
+    <summary>{txt.tableau}</summary>
     <table>
       <thead>
         <tr>
-          <th scope="col">Élément</th>
+          <th scope="col">{txt.element}</th>
           <th scope="col">{fromLabel}</th>
           <th scope="col">{toLabel}</th>
-          <th scope="col">Variation</th>
+          <th scope="col">{txt.variation}</th>
         </tr>
       </thead>
       <tbody>
@@ -129,13 +133,13 @@ const describe = (d: Dumbbell) =>
         {note && <span>{note} </span>}
         {sources.length > 0 && (
           <span>
-            {sources.length > 1 ? 'Sources : ' : 'Source : '}
+            {sources.length > 1 ? txt.sources : txt.source}
             {sources.map((s, i) => (
               <>
                 <a href={s.href} rel="noopener">
                   {s.label}
                 </a>
-                {i < sources.length - 1 ? ' ; ' : '.'}
+                {i < sources.length - 1 ? txt.sep : '.'}
               </>
             ))}
           </span>

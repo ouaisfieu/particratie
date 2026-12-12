@@ -22,7 +22,8 @@ src/content/docs/   pages du site (Markdown et MDX)
 src/data/           données des graphiques, avec leurs sources
 src/components/     graphiques (barres, haltères), chiffres clés, info-bulles
 src/styles/         styles du site et des graphiques
-src/plugins/        typographie française (espaces insécables) et liens
+src/plugins/        typographie française (espaces insécables), notes en néerlandais et liens
+src/lib/            liens et langue de la page (fr/nl)
 scripts/            vérification des liens, bibliographie, images
 public/             favicon et image de partage
 ```
@@ -51,6 +52,17 @@ python3 scripts/bibliographie.py
 - Chaque fait est accompagné d'une note de bas de page (`[^cle]`) avec la référence complète et un lien.
 - Utilisez les guillemets français « » : les guillemets droits sont transformés automatiquement.
 - Les liens internes s'écrivent depuis la racine du site, sans le préfixe : `/evaluer/these/`. Dans les composants MDX, utilisez la fonction `lien()` de `src/lib/url.ts`.
+
+## Version néerlandaise
+
+Le site existe aussi en néerlandais, sous `/nl/` (sélecteur de langue et balises hreflang gérés par Starlight).
+
+- Les pages néerlandaises sont dans `src/content/docs/nl/`, avec **les mêmes noms de fichiers** que les pages françaises : c'est ce qui permet au sélecteur de langue de passer d'une version à l'autre. Une page absente en néerlandais est remplacée par la page française.
+- Les liens internes néerlandais commencent par `/nl/` : `/nl/evaluer/these/`.
+- Les textes des graphiques sont dans `src/data/donnees-nl.ts`, qui reprend les chiffres de `src/data/donnees.ts` : une donnée ne se modifie donc qu'à un seul endroit.
+- Les références des notes gardent leur titre d'origine ; les citations françaises sont traduites dans le texte.
+- La bibliographie néerlandaise (`nl/outils/bibliographie.md`) n'est pas générée par le script : après l'ajout d'une source, reportez-la à la main.
+- Le menu latéral est traduit dans `astro.config.mjs` (`translations`).
 
 ## Déploiement
 

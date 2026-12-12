@@ -12,7 +12,9 @@ interface Props {
   label?: string;
 }
 
-const { items, label = 'Chiffres clés' } = Astro.props;
+import { langueDe, libelles } from '../lib/langue';
+
+const { items, label = libelles[langueDe(Astro.url)].chiffresCles } = Astro.props;
 ---
 
 <ul class="stats not-content" aria-label={label} data-count={items.length}>
