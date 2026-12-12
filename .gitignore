@@ -1,0 +1,10 @@
+# Dépendances et fichiers générés
+node_modules/
+dist/
+.astro/
+
+# Journaux et fichiers locaux
+npm-debug.log*
+.DS_Store
+.env
+.env.*
