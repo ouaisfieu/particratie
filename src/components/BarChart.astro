@@ -1,0 +1,122 @@
+---
+// Graphique en barres horizontales, une seule série.
+// Règles : barres fines à extrémité arrondie, grille discrète, valeur au bout de
+// chaque barre, mise en évidence possible (les autres barres passent en gris),
+// infobulle au survol et au clavier, et tableau des données toujours accessible.
+import type { Bar, Source } from '../data/donnees';
+import { fmt, niceCeil, ticks, uid } from './viz-utils';
+import VizTooltip from './VizTooltip.astro';
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  data: Bar[];
+  unit?: string;
+  sources?: Source[];
+  note?: string;
+  max?: number;
+}
+
+const { title, subtitle, data, unit = '', sources = [], note, max } = Astro.props;
+const id = uid('barres');
+const dataMax = Math.max(...data.map((d) => d.value));
+const scaleMax = max ?? niceCeil(dataMax);
+const grid = ticks(scaleMax);
+const anyHighlight = data.some((d) => d.highlight);
+const shown = (d: Bar) => (d.display ?? fmt(d.value)) + unit;
+const pct = (v: number) => `${Math.min(100, (v / scaleMax) * 100).toFixed(3)}%`;
+---
+
+<figure class="viz not-content" aria-labelledby={`${id}-titre`}>
+  <figcaption class="viz-head">
+    <p class="viz-title" id={`${id}-titre`}>{title}</p>
+    {subtitle && <p class="viz-sub">{subtitle}</p>}
+  </figcaption>
+
+  <div class="viz-plot" role="list" aria-label={title}>
+    {
+      data.map((d) => (
+        <div
+          class="viz-row"
+          role="listitem"
+          tabindex="0"
+          aria-label={`${d.label} : ${shown(d)}${d.note ? `. ${d.note}` : ''}`}
+          data-viz-tip
+          data-tip-value={shown(d)}
+          data-tip-label={d.label}
+          data-tip-note={d.note ?? ''}
+        >
+          <span class="viz-label" aria-hidden="true">{d.label}</span>
+          <span class="viz-track" aria-hidden="true">
+            {grid.slice(1).map((t) => (
+              <span class="viz-grid" style={`--x:${pct(t)}`} />
+            ))}
+            <span
+              class:list={['viz-bar', { 'is-dim': anyHighlight && !d.highlight }]}
+              style={`--w:${pct(d.value)}`}
+            />
+            <span class="viz-value" style={`--w:${pct(d.value)}`}>
+              {shown(d)}
+            </span>
+          </span>
+        </div>
+      ))
+    }
+    <div class="viz-axis" aria-hidden="true">
+      <span class="viz-label" />
+      <span class="viz-track viz-track--axis">
+        {grid.map((t) => (
+          <span class="viz-tick" style={`--x:${pct(t)}`}>
+            {fmt(t)}
+          </span>
+        ))}
+      </span>
+    </div>
+  </div>
+
+  <details class="viz-table">
+    <summary>Voir les données sous forme de tableau</summary>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Élément</th>
+          <th scope="col">Valeur</th>
+          <th scope="col">Précision</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          data.map((d) => (
+            <tr>
+              <th scope="row">{d.label}</th>
+              <td class="num">{shown(d)}</td>
+              <td>{d.note ?? ''}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </details>
+
+  {
+    (sources.length > 0 || note) && (
+      <p class="viz-source">
+        {note && <span>{note} </span>}
+        {sources.length > 0 && (
+          <span>
+            {sources.length > 1 ? 'Sources : ' : 'Source : '}
+            {sources.map((s, i) => (
+              <>
+                <a href={s.href} rel="noopener">
+                  {s.label}
+                </a>
+                {i < sources.length - 1 ? ' ; ' : '.'}
+              </>
+            ))}
+          </span>
+        )}
+      </p>
+    )
+  }
+</figure>
+<VizTooltip />

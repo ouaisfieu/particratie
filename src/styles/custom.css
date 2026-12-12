@@ -1,0 +1,121 @@
+/* Couleurs d'accent : un bleu sobre, lisible dans les deux modes. */
+:root {
+  --sl-color-accent-low: #12253f;
+  --sl-color-accent: #6aa3e8;
+  --sl-color-accent-high: #cfe1f7;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dbe7f5;
+  --sl-color-accent: #1f5aa6;
+  --sl-color-accent-high: #12325c;
+}
+
+/* Notes et sources : rendre visible le titre de la section des notes. */
+.sl-markdown-content section.footnotes {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--sl-color-hairline);
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-2);
+}
+
+.sl-markdown-content section.footnotes h2.sr-only {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  font-size: var(--sl-text-h4);
+  color: var(--sl-color-white);
+}
+
+.sl-markdown-content section.footnotes ol {
+  padding-inline-start: 1.5rem;
+}
+
+.sl-markdown-content section.footnotes li + li {
+  margin-top: 0.4rem;
+}
+
+.sl-markdown-content section.footnotes li {
+  overflow-wrap: anywhere;
+}
+
+.sl-markdown-content sup a[data-footnote-ref] {
+  text-decoration: none;
+  padding-inline: 0.1em;
+}
+
+/* Encadré « En bref » en tête de page. */
+.sl-markdown-content .en-bref {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--sl-color-accent);
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-white);
+}
+
+/* Tableaux de contenu : chiffres alignés. */
+.sl-markdown-content td.num,
+.sl-markdown-content th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Grille d'évaluation (page Bilan). */
+.sl-markdown-content .niveau {
+  display: inline-block;
+  min-width: 5.5em;
+  padding: 0.1em 0.5em;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-size: var(--sl-text-xs);
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Chronologie. */
+.sl-markdown-content .chrono dt {
+  font-weight: 700;
+  color: var(--sl-color-white);
+  margin-top: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.sl-markdown-content .chrono dd {
+  margin-inline-start: 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--sl-color-hairline);
+}
+
+/* Glossaire : ancres visibles au survol, cible mise en évidence. */
+.sl-markdown-content .glossaire dt {
+  margin-top: 1.5rem;
+  font-weight: 700;
+  font-size: var(--sl-text-lg);
+  color: var(--sl-color-white);
+  scroll-margin-top: calc(var(--sl-nav-height) + 1.5rem);
+}
+
+.sl-markdown-content .glossaire dt:target {
+  color: var(--sl-color-text-accent);
+}
+
+.sl-markdown-content .glossaire dd {
+  margin-inline-start: 0;
+}
+
+/* Page d'accueil : un peu d'air sous le héros. */
+[data-has-hero] .hero {
+  padding-bottom: 1.5rem;
+}
+
+[data-has-hero] .hero .tagline {
+  max-width: 44rem;
+}

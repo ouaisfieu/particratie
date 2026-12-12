@@ -1,0 +1,195 @@
+---
+title: Bibliographie
+description: "Toutes les sources citées sur le site : l'ouvrage de référence The Winter of Democracy, les travaux scientifiques, les textes officiels, les rapports du GRECO et les articles de presse, avec leurs liens."
+---
+
+:::note[En bref]
+Cette page rassemble les sources citées en note dans les pages du site et dans les graphiques. Elle est générée à partir des notes par le script `scripts/bibliographie.py` : pour ajouter une source, ajoutez-la en note dans la page concernée, puis relancez le script. Les liens ont été vérifiés en décembre 2026.
+:::
+
+## L'ouvrage de référence
+
+P. Baudewyns, M. Brans, M. Reuchamps, B. Rihoux et V. Van Ingelgom (dir.), *The Winter of Democracy: Partitocracy in Belgium*, Presses universitaires de Louvain, 2022, ISBN 978-2-39061-246-9. [Extrait en libre accès](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la somme la plus complète sur la particratie belge. Chapitres cités sur le site :
+
+- M. Vandeleene et M. Reuchamps, introduction, p. 21 et suivantes.
+- L. De Winter, « Partitocracy (Anatomy and pathologies) », p. 37 et suivantes.
+- Wolfs et Vande Walle, « The decline of the Belgian Parliament », p. 77 et suivantes, [dial.uclouvain.be](https://research.dial.uclouvain.be/handle/2078.5/243472).
+- J.-B. Pilet, A. Vandeleene et B. Wauters, « Candidate selection and leadership selection in Belgium (Despite intraparty reforms, still prisoners of partitocracy?) », p. 97 et suivantes.
+- M. Brans, D. Aubin, C. de Visscher, E. Fobé, M. Meert et P. Squevin, « The end of the party politicisation of public administration (A fata morgana?) », p. 137 et suivantes.
+- S. Devillers, B. Biard, P.-É. Vandamme, V. Jacquet et M. Reuchamps, « Direct and deliberative democracy as potential remedies for partitocracy in Belgium », p. 251-271, [dial.uclouvain.be](https://research.dial.uclouvain.be/handle/2078.5/243479).
+
+
+## Travaux scientifiques
+
+- D. Aerts et G. Grandjean, « L'institutionnalisation (in)achevée du tirage au sort en Belgique », communication à l'École d'automne en études parlementaires, ULiège, 20-21 novembre 2025, [orbi.uliege.be](https://orbi.uliege.be/bitstream/2268/337770/1/L%e2%80%99institutionnalisation%20%28in%29achev%c3%a9e%20du%20tirage%20au%20sort%20en%20Belgique.pdf).
+- P. Baudewyns, A. Vandeleene, L. De Winter et S. Deruette, « Belgium: Political Developments and Data in 2024 », *European Journal of Political Research Political Data Yearbook*, vol. 64, 2025, [orbi.umons.ac.be](https://orbi.umons.ac.be/bitstream/20.500.12907/54946/1/PDY%20-%202025,%20Belgium%20%20Political%20Developments%20and%20Data%20in%202024.pdf).
+- R. Dandoy et R. Lebrun, « La formation des gouvernements en Belgique », dans *Les partis politiques en Belgique*, Éditions de l'Université de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/342674/3/La_formation_des_gouvernements_en_Belgique.pdf).
+- J. Dodeigne et al., *Analyse longitudinale des effets des réformes électorales en Wallonie (2012-2024)*, rapport universitaire n° 2 (UNamur, ULB, UCLouvain, UMons, ULiège), octobre 2025, [unamur.be](https://unamur.be/media/4886).
+- R. S. Katz et P. Mair, « Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party », *Party Politics*, vol. 1, n° 1, 1995, [cadmus.eui.eu](https://cadmus.eui.eu/handle/1814/8513).
+- T. Legein et É. van Haute, « Les partis politiques au prisme de l'organisation », dans *Les partis politiques en Belgique*, Éditions de l'Université de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/322290/3/LegeinvanHaute.pdf).
+- A. Lijphart, *Democracy in Plural Societies: A Comparative Exploration*, Yale University Press, 1977, [yalebooks.yale.edu](https://yalebooks.yale.edu/9780300024944/democracy-in-plural-societies).
+- J.-B. Pilet, « Changer la logique du système électoral belge ? », Université libre de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/43762/1/16PiletLabsencedepartisnationaux.pdf).
+- J.-B. Pilet, « Le cumul des mandats dans un système politique multi-niveaux : le cas de la Belgique », Université libre de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/149695/1/PILET_CUMUL_DES_MANDATS.pdf).
+- B. Rihoux, A. Vandeleene, L. De Winter, P. Baudewyns et S. Deruette, « Belgium: Political Developments and Data in 2020 », *European Journal of Political Research Political Data Yearbook*, vol. 60, 2021, [orbi.umons.ac.be](https://orbi.umons.ac.be/bitstream/20.500.12907/42484/2/PDY_2021_Belgium_2020_PUBLISHED.pdf).
+- É. van Haute et J.-B. Pilet, « La consociation belge entre résistances et ajustements », Université libre de Bruxelles, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/43763/1/15VANHAUTEPILETPOLITIQUEetRELIGION.pdf).
+- J. Vrydagh, S. Devillers, D. Talukder, V. Jacquet et J. Bottin, « Les mini-publics en Belgique (2001-2018) », *Courrier hebdomadaire du CRISP*, 2021, [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/318893/3/Minipublics_en_Belgique_version_auteur.pdf).
+
+## Analyses de centres de recherche et d'études
+
+- C. Istasse, « 9 juin 2024 : à quel scrutin se présentent les parlementaires et ministres sortants ? », *Les @nalyses du CRISP en ligne*, 7 juin 2024, [crisp.be](https://crisp.be/crisp/wp-content/uploads/analyses/AL2024-15.pdf).
+- J.-P. Nassaux, « Un gouvernement bruxellois après 613 jours ? Non, peut-être ! », *Les @nalyses du CRISP en ligne*, 6 mars 2026, [crisp.be](https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf).
+- H. Vleminckx, « Le “spoil system” pour renforcer l'efficacité de l'action gouvernementale en Belgique », *Les analyses du CJG*, Centre Jean Gol, 2021, [cjg.be](https://www.cjg.be/wp-content/uploads/2022/10/CJG-ANALYSE-Spoil.pdf).
+
+## Textes officiels, documents parlementaires et administrations
+
+- Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, avril 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).
+- Chambre des représentants, document parlementaire DOC 56 0500/001, 21 novembre 2024, relatif à la désignation des experts de la Commission de contrôle des dépenses électorales et de la comptabilité des partis politiques, [dekamer.be](https://www.dekamer.be/FLWB/pdf/56/0500/56K0500001.pdf).
+- Chambre des représentants, fiche d'information « Les gouvernements belges », 5 février 2025, [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf).
+- Chambre des représentants, fiche d'information « Élection », version du 1er juin 2024, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_09_00.pdf).
+- Chambre des représentants, proposition de loi 56K1169, déposée le 14 novembre 2025, [dekamer.be](https://www.dekamer.be/FLWB/html/56/F/56K1169.html).
+- Décret wallon du 29 mars 2018 modifiant le Code de la démocratie locale et de la décentralisation en vue de renforcer la gouvernance et la transparence dans l'exécution des mandats publics, [wallex.wallonie.be](https://wallex.wallonie.be/eli/loi-decret/2018/03/29/2018011987/).
+- Gouvernement flamand, « Lokale verkiezingen 2024: wat is er nieuw? », [vlaanderen.be](https://www.vlaanderen.be/vlaanderen-kiest/lokale-verkiezingen-2024-wat-is-er-nieuw).
+- Loi du 16 juillet 1973 garantissant la protection des tendances idéologiques et philosophiques, [gallilex.cfwb.be](https://gallilex.cfwb.be/sites/default/files/imports/24658_000.pdf).
+- Loi du 2 mai 2019 relative aux pétitions adressées à la Chambre des représentants, texte coordonné, [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/publications/reglement/p%C3%A9titions_02_loi_2_mai_2019_vmb20230217.pdf).
+- Loi du 4 juillet 1989 relative à la limitation et au contrôle des dépenses électorales engagées pour les élections des Chambres fédérales, ainsi qu'au financement et à la comptabilité ouverte des partis politiques, texte reproduit par [aceproject.org](https://aceproject.org/ero-en/regions/europe/BE/belgium-expenses-law).
+- Loi fondamentale de la République fédérale d'Allemagne, [gesetze-im-internet.de](https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html).
+- Service public de Wallonie, « Organiser des consultations populaires communales et provinciales », [wallonie.be](https://www.wallonie.be/fr/demarches/organiser-des-consultations-populaires-communales-et-provinciales).
+- Service public de Wallonie, « Être interpellé par un citoyen en tant que collège communal », [wallonie.be](https://www.wallonie.be/fr/demarches/etre-interpelle-par-un-citoyen-en-tant-que-college-communal).
+- Statistiek Vlaanderen, « Vertrouwen in instellingen », enquête de l'automne 2025, [vlaanderen.be](https://www.vlaanderen.be/statistiek-vlaanderen/relatie-overheid-en-burger/vertrouwen-in-instellingen).
+- Sénat de Belgique, note sur le renouvellement du Sénat après les élections du 9 juin 2024, sections 1 et 2, [senate.be](https://senate.be/event/20240422-elections2024/2024-renouvellement-Senat.pdf).
+- Sénat de Belgique, présentation du nouveau Sénat (2014), [senate.be](https://www.senate.be/actueel/homepage/Staatshervorming/20140711_nieuwe_Senaat_FR.pdf).
+- Sénat de Belgique, « Parliamentary election », [senate.be](https://senate.be/english/LegElectionsEN.html).
+
+## Fiches pratiques
+
+- Elegis, *Feuille de route pour la mise en œuvre de la réforme de l'éthique et de la gouvernance dans les structures para et supra-locales wallonnes*, document réalisé pour l'Union des Villes et Communes de Wallonie, 2018, [uvcw.be](https://www.uvcw.be/no_index/files/917-7525-95158999293305152018093927753095052451.pdf).
+- Infor Jeunes, « Élections législatives : vote valable », *Je m'informe*, 2024, [jeminforme.be](https://www.jeminforme.be/elections-legislatives-vote-valable).
+- Union des Villes et Communes de Wallonie, article sur la désignation des délégués communaux aux assemblées générales des intercommunales, 13 décembre 2018, [uvcw.be](https://uvcw.be/intercommunalite/actus/art-2169).
+- Union des Villes et Communes de Wallonie, fiche sur la désignation du bourgmestre (article L1123-4 du Code de la démocratie locale et de la décentralisation), [uvcw.be](https://www.uvcw.be/fonctionnement/focus/art-2436).
+- Union des Villes et Communes de Wallonie, fiche sur le cumul des mandats (mise à jour du 10 octobre 2025), [uvcw.be](https://www.uvcw.be/mandataires/focus/art-2422).
+
+## Organisations internationales et indices
+
+- Conseil de l'Europe, « Conseils supérieurs belge et français », document comparatif, [rm.coe.int](https://rm.coe.int/conseils-superieurs-belge-et-francais-fr-/1680a58d1c).
+- Economist Intelligence Unit, *Democracy Index 2025*, données reprises par [Wikipédia](https://en.wikipedia.org/wiki/Democracy_Index).
+- GRECO (Conseil de l'Europe), cinquième cycle d'évaluation (hautes fonctions de l'exécutif et services répressifs), deuxième rapport de conformité sur la Belgique, GrecoRC5(2024)3, adopté le 22 mars 2024, [rm.coe.int](https://rm.coe.int/grecorc5-2024-3-final-fr-2e-rapport-de-conformite-belgique-conf-2778-2/1680af949e).
+- GRECO (Conseil de l'Europe), quatrième cycle d'évaluation (parlementaires, juges et procureurs), deuxième addendum au deuxième rapport de conformité sur la Belgique, GrecoRC4(2025)5, adopté le 21 novembre 2025 et publié le 12 décembre 2025, [rm.coe.int](https://rm.coe.int/grecorc4-2025-5-final-fra-2e-add-au-2e-rapport-de-conformite-belgique-/48802a13bc).
+- GRECO (Conseil de l'Europe), troisième cycle d'évaluation (transparence du financement des partis politiques), deuxième addendum au deuxième rapport de conformité sur la Belgique, GrecoRC3(2018)12, adopté le 7 décembre 2018, [rm.coe.int](https://rm.coe.int/troisieme-cycle-d-evaluation-deuxieme-addendum-au-deuxieme-rapport-de-/1680908e9e).
+
+## Presse
+
+
+### 2026
+
+- « Où en sont les négociations entre les partenaires de l'Arizona ? Il reste un gros problème », *La Libre Belgique*, 10 décembre 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/12/10/ou-en-sont-les-negociations-entre-les-partenaires-de-larizona-il-reste-un-gros-probleme-DVESVF5CGJCCNOOFNGSDPMNVYY/).
+- « Crise gouvernementale : le conclave budgétaire s'ouvre au Lambermont », *La DH* (Belga), 7 décembre 2026, [dhnet.be](https://www.dhnet.be/dernieres-depeches/2026/12/07/crise-gouvernementale-le-conclave-budgetaire-souvre-au-lambermont-6ZMIRE4PEVDUJDU6JWTC73GBBU/).
+- « Le PS ne votera pas la réforme des provinces du gouvernement wallon “en l'état” », *La DH* (Belga), 5 décembre 2026, [dhnet.be](https://www.dhnet.be/dernieres-depeches/2026/12/05/le-ps-ne-votera-pas-la-reforme-des-provinces-du-gouvernement-wallon-en-letat-LNGYYESDEVCYNHQE2BBZDC64WM/).
+- « Crise gouvernementale : Bart De Wever annonce la tenue d'un conclave au finish », *Paris Match Belgique*, 3 décembre 2026, [parismatch.be](https://www.parismatch.be/actualites/politique/2026/12/03/crise-gouvernementale-bart-de-wever-annonce-la-tenue-dun-conclave-au-finish-CEL6GF6SVFBNVH2XWNUUJ4WV3M/).
+- « Crise gouvernementale : les présidents des quatre partis à nouveau réunis autour du Premier ministre », *La DH* (Belga), 30 novembre 2026, [dhnet.be](https://www.dhnet.be/dernieres-depeches/2026/11/30/crise-gouvernementale-les-presidents-des-quatre-partis-a-nouveau-reunis-autour-du-premier-ministre-O7QHC36KYVFYZM4SJL2DLL2QO4/).
+- « Belgique : le roi refuse la démission du Premier ministre et demande de reprendre les négociations », *Euronews*, 6 novembre 2026, [fr.euronews.com](https://fr.euronews.com/2026/11/06/belgique-le-roi-refuse-la-demission-du-premier-ministre-et-demande-de-reprendre-les-negoci).
+- F. Chardon, « Le Conseil des ministres, une coquille vide ? Les grandes décisions se prennent en kern, où les ministres de “ligue 2” sont rarement conviés », *La Libre Belgique*, 26 août 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/08/26/le-conseil-des-ministres-une-coquille-vide-les-grandes-decisions-se-prennent-en-kern-ou-les-ministres-de-ligue-2-sont-rarement-convies-OHCVWGRJDNBIPFA5FIHYRJRJWQ/).
+- « L'augmentation du nombre d'électeurs a enrichi les partis politiques de dizaines de millions », *La Libre Belgique* (Belga), 28 juillet 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/07/28/laugmentation-du-nombre-delecteurs-a-enrichi-les-partis-politiques-de-dizaines-de-millions-SHC64NTZCFDX5DBXIRS7R3AYJU/).
+- « Political parties receive €3 million more in annual subsidies in 2025 », *The Brussels Times*, 18 juillet 2026, [brusselstimes.com](https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025).
+- « Des fédérations socialistes tentent sans succès d'encadrer les pleins pouvoirs du président du PS », *La Libre Belgique*, 12 juin 2026, [lalibre.be](https://www.lalibre.be/belgique/societe/2026/06/12/des-federations-socialistes-tentent-sans-succes-dencadrer-les-pleins-pouvoirs-du-president-du-ps-37KPT2QHEFFBRM6ZJ33KGFCYOQ/).
+- « Vlaams Belang chairman blames economy and EU sanctions for Orbán defeat », Belga News Agency, avril 2026, [belganewsagency.eu](https://www.belganewsagency.eu/vlaams-belang-chairman-blames-economy-and-eu-sanctions-for-orban-defeat).
+- « Groen a un nouveau président de parti : Aimen Horch a été élu à la majorité absolue », BX1, 21 mars 2026, [bx1.be](https://bx1.be/categories/news/groen-a-un-nouveau-president-de-parti-aimen-horch-a-ete-elu-a-la-majorite-absolue/).
+- « Ecolo a élu sa nouvelle présidence : le duo Leroy-Vanden Burre validé », *La Libre Belgique*, 15 mars 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/03/15/ecolo-a-elu-sa-nouvelle-presidence-le-duo-leroy-vanden-burre-valide-QCXW3ODI3RHALBW7JGXMNKLBRM/).
+- « Le bourgmestre d'Uccle Boris Dilliès nommé ministre-président du gouvernement bruxellois », *L'Avenir* (Belga), 14 février 2026, [lavenir.net](https://www.lavenir.net/actu/2026/02/14/le-bourgmestre-duccle-boris-dillies-nomme-ministre-president-du-gouvernement-bruxellois-OZO32GDYIJAY5LYU3WC3KVRSRU/).
+- « L'Open VLD change de nom et devient Anders », *La Libre Belgique*, 19 janvier 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/01/19/lopen-vld-change-de-nom-et-devient-anders-OI4T6JSZGRE3XMZKGCBHKWYA7I/).
+- « I am here with renewed fighting spirit, proclaims new President of Flemish nationalists », *The Brussels Times*, 11 janvier 2026, [brusselstimes.com](https://www.brusselstimes.com/1913110/i-am-here-with-renewed-fighting-spirit-proclaims-new-president-of-flemish-nationalists).
+
+### 2025
+
+- D. Scagliola, « Réforme des provinces : pourquoi la Wallonie veut supprimer 200 mandats politiques », *21news*, 19 décembre 2025, [21news.be](https://www.21news.be/reforme-des-provinces-pourquoi-la-wallonie-veut-supprimer-200-mandats-politiques).
+- « Brussels liberal Frédéric De Gucht elected new leader of Open VLD », *The Brussels Times*, 17 octobre 2025, [brusselstimes.com](https://www.brusselstimes.com/1800036/brussels-liberal-frederic-de-gucht-elected-new-leader-of-open-vld).
+- « Flemish Christian Democrats re-elect Sammy Mahdi as their leader », *The Brussels Times*, 16 mai 2025, [brusselstimes.com](https://www.brusselstimes.com/1582983/flemish-christian-democrats-re-elect-sammy-mahdi-as-their-leader).
+- « Valerie Van Peel élue présidente de la N-VA avec 96,26 % des voix », *La Libre Belgique*, 26 avril 2025, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2025/04/26/valerie-van-peel-elue-presidente-de-la-n-va-avec-9626-des-voix-YCAS7E6GARHLPELPHQABIFHDMY/).
+- « Yvan Verougstraete elected chairman of Les Engagés », *The Brussels Times*, 13 avril 2025, [brusselstimes.com](https://brusselstimes.com/1533456/yvan-verougstraete-elected-chairman-of-les-engages).
+- « Changing the course: Belgian government to reduce ministerial cabinet expenses by 30% », *The Brussels Times*, 14 février 2025, [brusselstimes.com](https://www.brusselstimes.com/1444064/changing-the-course-belgian-government-to-reduce-ministerial-cabinet-expenses-by-30).
+- « Flemish nationalist Bart De Wever sworn in as Belgian prime minister », *Euronews*, 3 février 2025, [euronews.com](https://www.euronews.com/2025/02/03/flemish-nationalist-bart-de-wever-sworn-in-as-belgian-prime-minister).
+- « Belgian parliaments freeze party funding indexation for 2025 », Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/belgian-parliaments-freeze-party-funding-indexation-for-2025).
+
+### 2024
+
+- « Le nouveau conseil d'administration de la RTBF est en place, présidé par Joëlle Milquet », *La DH*, 11 décembre 2024, [dhnet.be](https://www.dhnet.be/medias/divers/2024/12/11/le-nouveau-conseil-dadministration-de-la-rtbf-est-en-place-preside-par-joelle-milquet-2RCW3RVZ5JBIBJGW2LQ54DD4UY/).
+- « Marc-Jean Ghyssels (PS) retire sa proposition d'ordonnance sur le décumul entre bourgmestre et député », BX1, 12 novembre 2024, [bx1.be](https://bx1.be/categories/news/marc-jean-ghyssels-ps-retire-sa-proposition-dordonnance-sur-le-decumul-entre-bourgmestre-et-depute/).
+- R. Masquelier, « “Lamentable”, “une ordonnance pour les petits copains” : les partis divisés sur les règles du cumul à Bruxelles », *L'Avenir*, 30 octobre 2024, [lavenir.net](https://www.lavenir.net/regions/bruxelles/2024/10/30/lamentable-une-ordonnance-pour-les-petits-copains-les-partis-divises-sur-les-regles-du-cumul-a-bruxelles-X4IHNYEKZJG2HIGPBAVSSV6NWQ/).
+- « Is politics too distant from the people? Belgians want more citizen participation », *The Brussels Times*, 29 octobre 2024 (enquête Indiville pour le G1000), [brusselstimes.com](https://brusselstimes.com/1290472/is-politics-too-distant-from-the-people-belgians-want-more-citizen-participation).
+- L. Ayoub, « Quand et pourquoi le cordon sanitaire a-t-il été instauré ? », RTBF, 20 octobre 2024, [rtbf.be](https://www.rtbf.be/article/quand-et-pourquoi-le-cordon-sanitaire-a-t-il-ete-instaure-11452279).
+- « Seul candidat, Georges-Louis Bouchez est réélu à la tête du MR avec un score stalinien : près de 96 % de votes en sa faveur », *La DH*, 15 juillet 2024, [dhnet.be](https://www.dhnet.be/actu/elections-belges/2024/07/15/seul-candidat-georges-louis-bouchez-est-reelu-a-la-tete-du-mr-avec-un-score-stalinien-pres-de-96-de-votes-en-sa-faveur-ZHECE4UTW5EFJLHALXG6VRWC6Y/).
+- « Présidence de DéFI : Sophie Rohonyi ou Emmanuel De Bock, les militants se prononceront ce soir », BX1, 5 juillet 2024, [bx1.be](https://bx1.be/categories/news/presidence-de-defi-sophie-rohonyi-ou-emmanuel-de-bock-les-militants-se-prononceront-ce-soir/).
+- « First new government: Belgium's German-speaking Community finds agreement », *The Brussels Times*, 13 juin 2024, [brusselstimes.com](https://brusselstimes.com/1092641/belgiums-first-government-is-formed-german-speaking-community-finds-agreement-tbtb).
+
+### 2023
+
+- « Élections 2024 : le Vlaams Belang espère un gouvernement flamand avant toute négociation fédérale », *La Libre Belgique*, 10 décembre 2023, [lalibre.be](https://www.lalibre.be/belgique/elections-belges/elections-regionales/2023/12/10/elections-2024-le-vlaams-belang-espere-un-gouvernement-flamand-avant-toute-negociation-federale-YJOYBQTQY5EMVPSNLXSVLDHFWY/).
+- « Partis politiques : combien de membres ont-ils et comment se passe leur recrutement ? », RTBF, 20 septembre 2023, [rtbf.be](https://www.rtbf.be/article/partis-politiques-combien-de-membres-ont-ils-et-comment-se-passe-leur-recrutement-11258620).
+- P. Walkowiak, « C'est là que toute se décide en Belgique, mais officiellement il n'existe pas : le “kern” », RTBF, 12 juillet 2023, [rtbf.be](https://www.rtbf.be/article/c-est-la-que-toute-se-decide-en-belgique-mais-officiellement-il-n-existe-pas-le-kern-11226680).
+- « Le gouvernement wallon patine sur son projet de réforme électorale », *La Libre Belgique*, 22 mars 2023, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2023/03/22/le-gouvernement-wallon-patine-sur-son-projet-de-reforme-electorale-GDRJ4L6NTVE4JLFBE7MM5PSSLA/).
+- « Le PS a renouvelé ses instances et réélu Paul Magnette à la présidence avec 93,5 % », RTBF, 11 mars 2023, [rtbf.be](https://www.rtbf.be/article/le-ps-a-renouvele-ses-instances-et-reelu-paul-magnette-a-la-presidence-avec-935-11165921).
+- M. Wilquin, « Comment fonctionnent les dotations des partis politiques ? », RTBF, 11 février 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+### 2022
+
+- L. Taylor, « Belgian political parties are richer now than ever, says study », *The Brussels Times*, 27 juillet 2022, d'après *De Standaard*, [brusselstimes.com](https://www.brusselstimes.com/262606/belgian-political-parties-are-richer-now-than-ever-says-study).
+- « Les députés bruxellois ont approuvé le décumul intégral », BX1, 1er juillet 2022, [bx1.be](https://bx1.be/categories/news/les-deputes-bruxellois-ont-approuve-le-decumul-integral/).
+- A. de Marneffe, « En France, quand on dit qu'un ministre a 80 cabinettards, ils hallucinent », *La Libre Belgique*, 30 mai 2022, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2022/05/30/en-france-quand-on-dit-quun-ministre-a-80-cabinettards-ils-hallucinent-WPWVAIDRAFFEHLZ3U6IR6IDVWI/).
+- M. Bechet, « Des élections régionales plus transparentes et sans suppléants », *La DH*, 10 février 2022, [dhnet.be](https://www.dhnet.be/actu/belgique/2022/02/10/des-elections-regionales-plus-transparentes-et-sans-suppleants-2MTJ3T6TBJEJDA7IQNJ5EJ6LZA/).
+
+### 2021
+
+- « Raoul Hedebouw élu à la présidence du PTB à une très large majorité », *La DH*, 5 décembre 2021, [dhnet.be](https://www.dhnet.be/actu/belgique/2021/12/05/raoul-hedebouw-elu-a-la-presidence-du-ptb-a-une-tres-large-majorite-QM5YBKKIHJAD3NRGJJOALX3KUQ/).
+- B. Lambert, article publié par *Business AM* le 19 février 2021 (chiffres du Gerfa, de *Sudpresse* et de la VRT), [fr.businessam.be](https://fr.businessam.be/?p=54472).
+
+### 2019
+
+- J.-C. Matgen, « Édito : la Cour constitutionnelle otage des politiques », *La Libre Belgique*, 6 décembre 2019, [lalibre.be](https://www.lalibre.be/debats/edito/2019/12/06/edito-la-cour-constitutionnelle-otage-des-politiques-7OJGWFDOHBAIFJRRT6SE7OF4AA/).
+- P. Havaux, « Un collier pour les députés », *Le Vif*, n° 25, 20 juin 2019, p. 30-31, copie en ligne sur [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/288624/3/mandatimperatif.pdf).
+- S. Tassin, « Le PTB débarque dans la gestion des organismes publics », *La Libre Belgique*, 4 juin 2019, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2019/06/04/le-ptb-debarque-dans-la-gestion-des-organismes-publics-366Q763VBRH5FOR24NVW6TW6HQ/).
+- « Élections 2019 : Agora gagne un siège au Parlement, en marche vers une démocratie participative ? », *La DH*, 27 mai 2019, [dhnet.be](https://www.dhnet.be/regions/bruxelles/elections-2019-agora-gagne-un-siege-au-parlement-en-marche-vers-une-democratie-participative-5cebc1327b50a6583fc3fad9).
+- « Les germanophones figent les panels citoyens dans un décret : ce qu'il faut en retenir », *La Libre Belgique*, 25 février 2019, [lalibre.be](https://www.lalibre.be/actu/belgique/les-germanophones-figent-les-panels-citoyens-dans-un-decret-ce-qu-il-faut-en-retenir-5c740e1b7b50a60724041417).
+- « Dix ans après sa création, Cumuleo a encore beaucoup de boulot », BX1, 2019, [bx1.be](https://bx1.be/categories/news/les-dossiers-de-la-redaction-dix-ans-apres-sa-creation-cumuleo-a-encore-beaucoup-de-boulot/).
+
+### 2018
+
+- « Chamber approves conclusions of Kazakhgate commission », *The Brussels Times*, 26 avril 2018, [brusselstimes.com](https://www.brusselstimes.com/48031/chamber-approves-conclusions-of-kazakhgate-commission).
+- « Le Parlement bruxellois approuve la suppression de la liste des suppléants aux élections régionales », BX1, 5 mars 2018, [bx1.be](https://bx1.be/news/parlement-bruxellois-approuve-suppression-de-liste-suppleants-aux-elections-regionales/).
+- « Samusocial : la commission demande à Mayeur et Peraïta de rembourser plus de 100 000 euros chacun », RTBF, 21 février 2018, [rtbf.be](https://www.rtbf.be/article/samusocial-la-commission-demande-a-mayeur-et-peraita-de-rembourser-plus-de-100-000-euros-chacun-9846456).
+- « Voici les nouvelles règles du scrutin électoral wallon », *La DH*, 8 février 2018, [dhnet.be](https://www.dhnet.be/actu/belgique/2018/02/08/voici-les-nouvelles-regles-du-scrutin-electoral-wallon-PSLCH6QDWNCWBOL65E4CUOPL5Q/).
+
+### 2017
+
+- « Un an plus tard, voici les huit dates qui ont marqué l'affaire Publifin », *Paris Match Belgique*, 21 décembre 2017, [parismatch.be](https://www.parismatch.be/actualites/politique/2017/12/21/un-an-plus-tard-voici-les-huit-dates-qui-ont-marque-laffaire-publifin-2EDZIUJ5GZBJ3ED7OK3BYZEJWE/).
+- « Benoît Lutgen : “Le PS dans l'opposition, une mesure de bonne gouvernance” », *La Libre Belgique*, 29 juillet 2017, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2017/07/29/benoit-lutgen-le-ps-dans-lopposition-une-mesure-de-bonne-gouvernance-QJTNJ7T6RVCWXMHHNTQWXCS5N4/).
+- « Publifin : quinze indices d'infractions pénales relevés par la commission et transmis à la justice », RTBF, 3 juillet 2017, [rtbf.be](https://www.rtbf.be/article/publifin-quinze-indices-d-infractions-penales-releves-par-la-commission-et-transmis-a-la-justice-9650178).
+- « Le cdH claque la porte : il ne veut plus gouverner avec le PS », *L'Avenir*, 19 juin 2017, [lavenir.net](https://www.lavenir.net/actu/belgique/2017/06/19/le-cdh-claque-la-porte-il-ne-veut-plus-gouverner-avec-le-ps-KJOA47CIMVARPIZRGSOCHZIMXQ/).
+- « Samusocial, un scandale pire que Publifin », *Paris Match Belgique*, 9 juin 2017, [parismatch.be](https://www.parismatch.be/actualites/politique/2017/06/09/samusocial-un-scandale-pire-que-publifin-QILUCCQUEFDFLPVCDITJJ2M6PE/).
+- « Noir Jaune Blues : en 20 ans, la confiance envers les institutions s'est totalement effondrée », RTBF, 9 janvier 2017, [rtbf.be](https://www.rtbf.be/article/noir-jaune-blues-en-20-ans-la-confiance-envers-les-institutions-s-est-totalement-effondree-9497705).
+
+### 2016
+
+- « Les vrais chiffres des adhésions aux partis politiques », *La DH*, 2 mars 2016, d'après le Cevipol (ULB), [dhnet.be](https://www.dhnet.be/actu/belgique/les-vrais-chiffres-des-adhesions-aux-partis-politiques-le-ptb-au-top-le-ps-fait-flop-infographies-56d744253570ebb7a8e7ee04).
+
+### 2015
+
+- C. Borowiak, « Les affaires carolorégiennes : rappel des faits », RTBF, 4 septembre 2015, [rtbf.be](https://www.rtbf.be/article/les-affaires-caroloregiennes-rappel-des-faits-9070086).
+
+### 2009
+
+- « Siéger comme élu ? Non merci », *La Libre Belgique*, 4 juillet 2009, [lalibre.be](https://www.lalibre.be/belgique/2009/07/04/sieger-comme-elu-non-merci-WCCCW4GTAJFENESVYPEPTGPAOM/).
+
+### 1998
+
+- « Belgian court finds Claes, 10 officials and French businessman guilty of corruption », *The Irish Times*, 24 décembre 1998, [irishtimes.com](https://www.irishtimes.com/news/belgian-court-finds-claes-10-officials-and-french-businessman-guilty-of-corruption-1.228702).
+
+### Sans date
+
+- « Comment l'affaire Agusta-Dassault a fait chuter Guy Spitaels et Co », *La Libre Belgique*, [lalibre.be](https://www.lalibre.be/belgique/comment-l-affaire-agusta-dassault-a-fait-chuter-guy-spitaels-et-co-51b8806ce4b0de6db9a9522d).
+- « Frédéric De Gucht named new leader of Open VLD », Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/frederic-de-gucht-named-new-leader-of-open-vld).
+
+## Encyclopédie en ligne
+
+- Article « List of elections in Belgium », Wikipédia en anglais (dates des scrutins), [en.wikipedia.org](https://en.wikipedia.org/wiki/List_of_elections_in_Belgium).
+- Article « Tom Van Grieken », Wikipédia en anglais (élection de 2014 et réélection de novembre 2019), [en.wikipedia.org](https://en.wikipedia.org/wiki/Tom_Van_Grieken).

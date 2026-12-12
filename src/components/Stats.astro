@@ -1,0 +1,32 @@
+---
+// Rangée de chiffres clés. Un chiffre seul n'a pas besoin d'un graphique : il
+// est affiché en grand, avec ce qu'il mesure et sa source juste en dessous.
+interface Stat {
+  value: string;
+  label: string;
+  source?: { label: string; href: string };
+}
+
+interface Props {
+  items: Stat[];
+  label?: string;
+}
+
+const { items, label = 'Chiffres clés' } = Astro.props;
+---
+
+<ul class="stats not-content" aria-label={label} data-count={items.length}>
+  {
+    items.map((s) => (
+      <li class="stat">
+        <span class="stat-value">{s.value}</span>
+        <span class="stat-label">{s.label}</span>
+        {s.source && (
+          <a class="stat-source" href={s.source.href} rel="noopener">
+            {s.source.label}
+          </a>
+        )}
+      </li>
+    ))
+  }
+</ul>

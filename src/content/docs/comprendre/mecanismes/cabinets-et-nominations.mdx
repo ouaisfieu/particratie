@@ -1,0 +1,75 @@
+---
+title: Les cabinets et les nominations
+description: "Des cabinets ministériels pléthoriques, une administration contournée, des conseils d'administration et des juridictions composés selon le poids des partis : comment la particratie s'étend à l'État lui-même."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import { cabinets } from '../../../../data/donnees';
+
+:::note[En bref]
+Chaque ministre belge s'entoure d'un cabinet de collaborateurs choisis par lui et par son parti, deux à trois fois plus nombreux qu'en France selon une politologue de l'ULB. Ces cabinets préparent les décisions à la place de l'administration. Au-delà, de nombreux postes publics (conseils d'administration d'organismes, de la RTBF, juridictions) sont répartis selon le poids des partis. Les tentatives de dépolitisation ont été partielles.
+:::
+
+## Des cabinets sans équivalent en Europe
+
+Un cabinet ministériel est l'équipe de collaborateurs politiques d'un ministre : chef de cabinet, conseillers, porte-parole, secrétariat. En Belgique, ces équipes sont exceptionnellement nombreuses. Selon la politologue Marie Göransson (ULB), un ministre belge compte de 50 à 80 collaborateurs, contre 20 à 30 en France et 4 ou 5 au Danemark[^lalibre-cabinets].
+
+<BarChart {...cabinets} />
+
+Le coût suit : environ 65 millions d'euros par an pour les cabinets fédéraux et 25 millions pour la Wallonie au début des années 2020, selon les chiffres compilés par *Business AM*[^bam], et 23,1 millions pour les 348 collaborateurs des gouvernements bruxellois en 2022[^lalibre-cabinets]. En février 2025, le gouvernement De Wever a annoncé une réduction de 30 % des dépenses de ses cabinets, soit environ 21 millions d'euros par an, et un plafond de 586 équivalents temps plein[^bt-cabinets].
+
+Ces collaborateurs ne sont pas des fonctionnaires neutres : ils sont recrutés par le ministre et son parti, et le chef de cabinet est souvent issu du centre d'études du parti[^dewinter-50]. Les cabinets préparent les dossiers, négocient entre eux et arbitrent avant le Conseil des ministres : « beaucoup se règle à l'avance, en intercabinets », confie un ministre à *La Libre Belgique* en 2026[^lalibre-kern]. Une partie du travail qui revient ailleurs à l'administration est ainsi confiée à des structures partisanes, qui disparaissent avec le ministre.
+
+## La réforme Copernic : une dépolitisation restée inachevée
+
+La réforme Copernic, lancée par le gouvernement Verhofstadt I en 1999, devait mettre fin à ce modèle : mandats de six ans pour les dirigeants de l'administration, sélection par le Selor, fin des nominations politiques, réduction des cabinets et création de conseils stratégiques. Le bilan dressé en 2021 par le Centre Jean Gol, le centre d'études du MR, est sévère : les conseils stratégiques n'ont jamais vu le jour et ont été abolis en 2008, la taille des cabinets n'a pas diminué, les mandats ont été renouvelés presque automatiquement, et d'anciens membres de cabinet ont souvent été nommés à la tête des administrations[^cjg]. Les auteurs de *The Winter of Democracy* intitulent d'ailleurs leur chapitre sur le sujet : « La fin de la politisation partisane de l'administration publique : un mirage ? »[^brans].
+
+L'analyse du Centre Jean Gol en tire une conclusion qui mérite d'être connue : plutôt que de prétendre dépolitiser, il faudrait assumer un **spoil system**, où les plus hautes fonctions changent avec le gouvernement, sous le contrôle d'une approbation parlementaire[^cjg]. C'est une position défendable, que ce site ne partage pas mais qu'il présente dans [Les contre-arguments](/evaluer/contre-arguments/).
+
+## Ce qu'en dit le Conseil de l'Europe
+
+Le Groupe d'États contre la corruption (GRECO) du Conseil de l'Europe a évalué les règles d'intégrité applicables aux ministres et à leurs collaborateurs. Dans son rapport de conformité de 2024, il constate que sur 22 recommandations adressées à la Belgique, 6 ont été mises en œuvre de façon satisfaisante, 9 partiellement et 7 pas du tout. Il note notamment que les conditions de recrutement des membres de cabinet « restent à encadrer plus strictement », qu'aucune règle n'encadre leur passage vers le secteur privé (seuls les anciens ministres sont visés, par une loi de 1931), et que les contacts des ministres avec des lobbyistes sont publiés, mais pas ceux de leurs collaborateurs[^greco5].
+
+## Les nominations : le partage proportionnel des postes
+
+La logique du partage entre partis s'étend bien au-delà des cabinets :
+
+- **Les institutions culturelles.** La loi du 16 juillet 1973 sur le Pacte culturel permet de composer leurs organes de gestion à la proportionnelle des tendances politiques et demande une répartition équilibrée des recrutements entre « tendances »[^pacte-culturel].
+- **Les organismes publics wallons.** Depuis un décret de 2004, les conseils d'administration d'organismes comme l'Awex, le Forem, l'OTW, la SPGE, la Sogepa ou la SWDE reflètent la force des partis au Parlement wallon, selon la clé D'Hondt[^lalibre-dhondt].
+- **La RTBF.** Son conseil d'administration est élu par le Parlement de la Fédération Wallonie-Bruxelles, les sièges étant répartis entre partis selon leur poids. En décembre 2024, ses 13 membres se répartissaient ainsi : MR 5, Les Engagés 3, PS 3, Ecolo 1, PTB 1 ; le vote avait été reporté pour permettre au MR de trouver des administrateurs remplissant les conditions[^dh-rtbf].
+- **Les intercommunales wallonnes.** Chaque commune associée y envoie cinq délégués à l'assemblée générale, désignés à la proportionnelle de la composition du conseil communal, dont au moins trois issus de la majorité[^uvcw-delegues].
+- **La Cour constitutionnelle.** Sur ses douze juges, six sont d'anciens parlementaires. En 2019, le remplacement de deux d'entre eux était bloqué par des vetos entre partis, ce que *La Libre Belgique* dénonçait comme des « calculs ou des ressentiments politiques mesquins » qui « pourraient miner l'existence de la Cour »[^lalibre-cour].
+
+Il existe un contre-modèle. Après l'affaire Dutroux, la révision constitutionnelle de 1998 a créé le **Conseil supérieur de la Justice** : 44 membres, dont 22 magistrats élus par leurs pairs et 22 non-magistrats désignés par le Sénat à la majorité des deux tiers, chargés de proposer les candidats à la magistrature. Auparavant, ces nominations relevaient d'un pouvoir quasi discrétionnaire du ministre, et les présentations par les assemblées étaient jugées politiques et opaques[^csj]. La réforme montre qu'une dépolitisation des nominations est possible quand une crise de confiance l'impose.
+
+## Proportionnalité ou clientélisme ?
+
+Les défenseurs du partage proportionnel y voient une garantie : aucun parti ne peut s'emparer seul d'une institution, et les minorités idéologiques sont protégées. C'était l'objectif explicite du Pacte culturel[^pacte-culturel]. Ses critiques y voient une confiscation : la compétence et l'indépendance passent après l'appartenance, et l'accès aux postes publics suppose de passer par un parti. Les deux constats sont vrais à la fois. Ce site considère que le second l'emporte aujourd'hui, dans un pays où l'appartenance aux piliers ne structure plus la société comme en 1973, mais où le partage des postes continue de suivre les mêmes règles.
+
+[^lalibre-cabinets]: A. de Marneffe, « En France, quand on dit qu'un ministre a 80 cabinettards, ils hallucinent », *La Libre Belgique*, 30 mai 2022, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2022/05/30/en-france-quand-on-dit-quun-ministre-a-80-cabinettards-ils-hallucinent-WPWVAIDRAFFEHLZ3U6IR6IDVWI/).
+
+[^bam]: B. Lambert, article publié par *Business AM* le 19 février 2021 (chiffres du Gerfa, de *Sudpresse* et de la VRT), [fr.businessam.be](https://fr.businessam.be/?p=54472).
+
+[^bt-cabinets]: « Changing the course: Belgian government to reduce ministerial cabinet expenses by 30% », *The Brussels Times*, 14 février 2025, [brusselstimes.com](https://www.brusselstimes.com/1444064/changing-the-course-belgian-government-to-reduce-ministerial-cabinet-expenses-by-30).
+
+[^dewinter-50]: L. De Winter, « Partitocracy (Anatomy and pathologies) », dans P. Baudewyns et al. (dir.), *The Winter of Democracy: Partitocracy in Belgium*, Presses universitaires de Louvain, 2022, p. 50. [Extrait en libre accès](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^lalibre-kern]: F. Chardon, « Le Conseil des ministres, une coquille vide ? Les grandes décisions se prennent en kern, où les ministres de “ligue 2” sont rarement conviés », *La Libre Belgique*, 26 août 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/08/26/le-conseil-des-ministres-une-coquille-vide-les-grandes-decisions-se-prennent-en-kern-ou-les-ministres-de-ligue-2-sont-rarement-convies-OHCVWGRJDNBIPFA5FIHYRJRJWQ/).
+
+[^cjg]: H. Vleminckx, « Le “spoil system” pour renforcer l'efficacité de l'action gouvernementale en Belgique », *Les analyses du CJG*, Centre Jean Gol, 2021, p. 5-6 et 10, [cjg.be](https://www.cjg.be/wp-content/uploads/2022/10/CJG-ANALYSE-Spoil.pdf).
+
+[^brans]: M. Brans, D. Aubin, C. de Visscher, E. Fobé, M. Meert et P. Squevin, « The end of the party politicisation of public administration (A fata morgana?) », dans *The Winter of Democracy*, op. cit., p. 137 et suivantes (traduction du titre par le site).
+
+[^greco5]: GRECO (Conseil de l'Europe), cinquième cycle d'évaluation (hautes fonctions de l'exécutif et services répressifs), deuxième rapport de conformité sur la Belgique, GrecoRC5(2024)3, adopté le 22 mars 2024, [rm.coe.int](https://rm.coe.int/grecorc5-2024-3-final-fr-2e-rapport-de-conformite-belgique-conf-2778-2/1680af949e).
+
+[^pacte-culturel]: Loi du 16 juillet 1973 garantissant la protection des tendances idéologiques et philosophiques, articles 3, 9 et 20, [gallilex.cfwb.be](https://gallilex.cfwb.be/sites/default/files/imports/24658_000.pdf).
+
+[^lalibre-dhondt]: S. Tassin, « Le PTB débarque dans la gestion des organismes publics », *La Libre Belgique*, 4 juin 2019, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2019/06/04/le-ptb-debarque-dans-la-gestion-des-organismes-publics-366Q763VBRH5FOR24NVW6TW6HQ/).
+
+[^dh-rtbf]: « Le nouveau conseil d'administration de la RTBF est en place, présidé par Joëlle Milquet », *La DH*, 11 décembre 2024, [dhnet.be](https://www.dhnet.be/medias/divers/2024/12/11/le-nouveau-conseil-dadministration-de-la-rtbf-est-en-place-preside-par-joelle-milquet-2RCW3RVZ5JBIBJGW2LQ54DD4UY/).
+
+[^uvcw-delegues]: Union des Villes et Communes de Wallonie, article sur la désignation des délégués communaux aux assemblées générales des intercommunales, 13 décembre 2018, [uvcw.be](https://uvcw.be/intercommunalite/actus/art-2169).
+
+[^lalibre-cour]: J.-C. Matgen, « Édito : la Cour constitutionnelle otage des politiques », *La Libre Belgique*, 6 décembre 2019, [lalibre.be](https://www.lalibre.be/debats/edito/2019/12/06/edito-la-cour-constitutionnelle-otage-des-politiques-7OJGWFDOHBAIFJRRT6SE7OF4AA/).
+
+[^csj]: Conseil de l'Europe, « Conseils supérieurs belge et français », document comparatif, [rm.coe.int](https://rm.coe.int/conseils-superieurs-belge-et-francais-fr-/1680a58d1c).

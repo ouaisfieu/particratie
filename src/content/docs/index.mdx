@@ -1,0 +1,108 @@
+---
+title: La particratie en Belgique
+description: Site de référence sur la particratie en Belgique. Comment les partis concentrent le pouvoir à tous les niveaux, ce que cela coûte à la citoyenneté et à la démocratie, et ce qui peut changer.
+template: splash
+hero:
+  title: La particratie en Belgique
+  tagline: Les partis décident en grande partie de qui est élu, de qui gouverne et de ce que vote le Parlement. Ce site explique comment, mesure ce que cela coûte à la citoyenneté et à la démocratie, du fédéral à la commune, et montre ce qui peut changer.
+  image:
+    file: ../../assets/hero.svg
+    alt: Un hémicycle de 150 sièges et, en son centre, cinq présidents de parti.
+  actions:
+    - text: Lire la thèse
+      link: /particratie/evaluer/these/
+      icon: right-arrow
+    - text: Comprendre les mécanismes
+      link: /particratie/comprendre/definition/
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Stats from '../../components/Stats.astro';
+import { lien } from '../../lib/url';
+
+## La réponse courte
+
+« C'est dans ce pays que la partitocratie a peut-être atteint son plus haut niveau d'élaboration. » Le constat n'est pas celui d'un pamphlet : il ouvre un ouvrage collectif publié en 2022 par des politologues de référence, pour la plupart issus des universités belges[^1].
+
+La **particratie** désigne, selon la définition du politologue Lieven De Winter, la domination excessive des partis, qui exercent un pouvoir disproportionné[^2]. Disproportionné par rapport aux institutions où la démocratie représentative situe en principe la décision : les électeurs, le Parlement, le gouvernement, l'administration. En Belgique, ce pouvoir se voit à chaque étape : la composition des listes, l'attribution des sièges, la formation des gouvernements, le travail des parlements, les nominations dans l'administration et le financement de la vie politique.
+
+**Notre conclusion** : la particratie est une entrave réelle à l'exercice de la citoyenneté et au fonctionnement démocratique. Elle réduit le poids du vote individuel, ferme l'accès aux responsabilités à ceux qui ne sont pas passés par l'appareil d'un parti et déplace les décisions hors des lieux où l'on peut les contrôler. Cette entrave est forte aux niveaux fédéral et régional, et plus forte encore dans les structures que le citoyen ne voit pas (intercommunales, organismes publics). Elle est plus faible dans les communes. Elle n'est ni une conspiration ni une fatalité : elle répond à des fonctions réelles, elle a déjà reculé sur plusieurs points et elle peut être réformée. La démonstration complète est dans la partie [Évaluer](/evaluer/these/).
+
+## Quelques chiffres pour situer
+
+<Stats
+  items={[
+    {
+      value: '541 jours',
+      label: 'pour former le gouvernement fédéral après le scrutin de juin 2010, un record souvent cité',
+      source: { label: 'Chambre, liste des gouvernements', href: 'https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf' },
+    },
+    {
+      value: '613 jours',
+      label: 'de négociations pour former le gouvernement bruxellois (2024-2026), la plus longue formation de l’histoire belge',
+      source: { label: 'CRISP, mars 2026', href: 'https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf' },
+    },
+    {
+      value: '4 à 7 %',
+      label: 'seulement des élus régionaux, fédéraux et européens ont devancé l’ordre de la liste fixé par leur parti, de 2009 à 2014',
+      source: { label: 'Rapport universitaire, octobre 2025', href: 'https://unamur.be/media/4886' },
+    },
+    {
+      value: '99 %',
+      label: 'des votes des députés fédéraux conformes à la ligne de leur groupe (législature 1991-1995), l’un des taux les plus élevés connus',
+      source: { label: 'L. De Winter, 2022', href: 'https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download' },
+    },
+    {
+      value: '86,5 M€',
+      label: 'de subsides publics versés aux partis en 2025, contre 83,7 millions en 2024',
+      source: { label: 'The Brussels Times, juillet 2026', href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025' },
+    },
+    {
+      value: '7 %',
+      label: 'des habitants de la Flandre font (très) confiance aux partis, la plus faible de 23 institutions testées',
+      source: { label: 'Statistiek Vlaanderen, 2025', href: 'https://www.vlaanderen.be/statistiek-vlaanderen/relatie-overheid-en-burger/vertrouwen-in-instellingen' },
+    },
+  ]}
+/>
+
+D'autres données, avec leurs graphiques et leurs tableaux, sont réunies dans [Les chiffres](/outils/chiffres/).
+
+## Trois parcours
+
+<CardGrid>
+  <LinkCard
+    title="Comprendre"
+    description="Ce que veut dire « particratie », d’où elle vient, qui sont les acteurs, et les cinq mécanismes par lesquels les partis concentrent le pouvoir."
+    href={lien('/comprendre/definition/')}
+  />
+  <LinkCard
+    title="Évaluer"
+    description="La thèse du site et ses preuves : ce que la particratie fait au citoyen et à la démocratie, niveau de pouvoir par niveau de pouvoir, avec les meilleurs contre-arguments."
+    href={lien('/evaluer/these/')}
+  />
+  <LinkCard
+    title="Agir"
+    description="Les réformes sur la table, ce que la démocratie délibérative peut apporter et ce que chacun peut faire dès maintenant."
+    href={lien('/agir/reformes/')}
+  />
+</CardGrid>
+
+## Outils
+
+<CardGrid>
+  <LinkCard title="Les chiffres" description="Formations, cabinets, argent des partis, confiance, participation." href={lien('/outils/chiffres/')} />
+  <LinkCard title="Les partis" description="Résultats de 2024, présidents et mode de désignation." href={lien('/outils/partis/')} />
+  <LinkCard title="Chronologie" description="De la proportionnelle de 1899 au conclave budgétaire de décembre 2026." href={lien('/outils/chronologie/')} />
+  <LinkCard title="Glossaire" description="Case de tête, effet dévolutif, kern, cordon sanitaire…" href={lien('/outils/glossaire/')} />
+  <LinkCard title="Questions fréquentes" description="Les réponses courtes aux questions qui reviennent." href={lien('/outils/faq/')} />
+  <LinkCard title="Bibliographie" description="Toutes les sources citées sur le site, classées par type." href={lien('/outils/bibliographie/')} />
+</CardGrid>
+
+## Comment ce site est fait
+
+Ce site défend une thèse, mais il la démontre : chaque fait est rattaché à une source vérifiable (ouvrages universitaires, textes légaux, rapports officiels, presse de référence), et les objections les plus solides ont [leur propre page](/evaluer/contre-arguments/). Les sources ont été vérifiées en décembre 2026. Il ne relaie la position d'aucun parti. Méthode, limites et façon de proposer une correction : voir [À propos et méthode](/a-propos/).
+
+[^1]: M. Vandeleene et M. Reuchamps, introduction de *The Winter of Democracy: Partitocracy in Belgium*, sous la direction de P. Baudewyns, M. Brans, M. Reuchamps, B. Rihoux et V. Van Ingelgom, Presses universitaires de Louvain, 2022, p. 21 (traduction du site). [Extrait en libre accès](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^2]: L. De Winter, « Partitocracy (Anatomy and pathologies) », dans *The Winter of Democracy*, op. cit., p. 40-41 : « Partitocracy implies the excessive rule by parties, that exercise disproportionate power ».

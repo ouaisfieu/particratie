@@ -1,0 +1,85 @@
+---
+// Infobulle partagée par tous les graphiques de la page.
+// Le script est regroupé et chargé une seule fois par Astro, même si plusieurs
+// graphiques l'incluent. L'infobulle est purement visuelle (aria-hidden) : chaque
+// élément porte déjà une étiquette accessible complète.
+---
+
+<script>
+  const tip = document.createElement('div');
+  tip.className = 'viz-tip';
+  tip.setAttribute('aria-hidden', 'true');
+  tip.hidden = true;
+  const value = document.createElement('strong');
+  const label = document.createElement('span');
+  label.className = 'viz-tip-label';
+  const note = document.createElement('span');
+  note.className = 'viz-tip-note';
+  tip.append(value, label, note);
+  document.body.append(tip);
+
+  let current: HTMLElement | null = null;
+
+  function fill(el: HTMLElement) {
+    value.textContent = el.dataset.tipValue ?? '';
+    label.textContent = el.dataset.tipLabel ?? '';
+    note.textContent = el.dataset.tipNote ?? '';
+    note.hidden = !note.textContent;
+  }
+
+  function place(x: number, y: number) {
+    const pad = 12;
+    const { innerWidth: vw, innerHeight: vh } = window;
+    const r = tip.getBoundingClientRect();
+    let left = x + pad;
+    let top = y + pad;
+    if (left + r.width > vw - 8) left = Math.max(8, x - r.width - pad);
+    if (top + r.height > vh - 8) top = Math.max(8, y - r.height - pad);
+    tip.style.left = `${left}px`;
+    tip.style.top = `${top}px`;
+  }
+
+  function show(el: HTMLElement, x?: number, y?: number) {
+    current = el;
+    fill(el);
+    tip.hidden = false;
+    if (x === undefined || y === undefined) {
+      const anchor = el.querySelector<HTMLElement>('.viz-bar, .viz-dot--to') ?? el;
+      const r = anchor.getBoundingClientRect();
+      place(r.right, r.top + r.height / 2);
+    } else {
+      place(x, y);
+    }
+  }
+
+  function hide() {
+    current = null;
+    tip.hidden = true;
+  }
+
+  const target = (e: Event) =>
+    (e.target instanceof Element ? e.target.closest<HTMLElement>('[data-viz-tip]') : null);
+
+  document.addEventListener('pointerover', (e) => {
+    const el = target(e);
+    if (el) show(el, e.clientX, e.clientY);
+  });
+  document.addEventListener('pointermove', (e) => {
+    if (current && target(e) === current) place(e.clientX, e.clientY);
+  });
+  document.addEventListener('pointerout', (e) => {
+    const el = target(e);
+    if (el && !el.contains(e.relatedTarget as Node | null)) hide();
+  });
+  document.addEventListener('focusin', (e) => {
+    const el = target(e);
+    if (el) show(el);
+  });
+  document.addEventListener('focusout', (e) => {
+    if (target(e)) hide();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') hide();
+  });
+  window.addEventListener('scroll', () => current && hide(), { passive: true });
+</script>

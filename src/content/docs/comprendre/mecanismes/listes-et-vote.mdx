@@ -1,0 +1,91 @@
+---
+title: Les listes et le vote
+description: "Comment les partis décident de qui est élu : ordre des listes, case de tête, effet dévolutif, suppléants et candidats-locomotives. Ce que pèse vraiment le vote de préférence, et les réformes en cours."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import { votePreference } from '../../../../data/donnees';
+
+:::note[En bref]
+L'électeur belge peut voter pour des candidats, et il le fait de plus en plus. Mais au niveau régional, fédéral et européen, l'ordre de la liste fixé par le parti détermine presque toujours qui est élu : entre 2009 et 2014, seuls 4 à 7 % des élus ont devancé cet ordre. Le système des suppléants permet en outre aux partis de faire entrer au Parlement des personnes que les électeurs n'ont pas choisies en priorité.
+:::
+
+## Comment les sièges sont attribués
+
+Prenons l'élection de la Chambre. Le pays est découpé en onze circonscriptions (les provinces et Bruxelles-Capitale). Dans chacune, seules les listes qui obtiennent au moins 5 % des voix valables participent à la répartition, et les sièges sont attribués entre listes selon la méthode D'Hondt. Le vote est obligatoire[^chambre-fiche].
+
+L'électeur a deux façons de voter valablement pour une liste[^jeminforme] :
+
+- **en case de tête**, il approuve la liste telle que le parti l'a composée, dans l'ordre choisi par le parti ;
+- **en votant pour un ou plusieurs candidats** de cette même liste (effectifs, suppléants, ou les deux), il exprime des votes de préférence.
+
+Un bulletin qui répartit ses votes entre plusieurs listes est nul. Un électeur qui coche à la fois la case de tête et des candidats de la même liste voit son vote de liste ignoré : seuls ses votes de préférence comptent[^jeminforme].
+
+## L'effet dévolutif : quand le vote de liste choisit les élus
+
+Une fois connu le nombre de sièges d'une liste, il faut désigner les candidats élus. Chaque liste a un « chiffre d'éligibilité » : son nombre de voix divisé par le nombre de sièges obtenus plus un. Un candidat est élu s'il atteint ce chiffre. Pour l'atteindre, il compte ses propres votes de préférence, plus une part des votes exprimés en case de tête : **la moitié de ces votes de liste** est distribuée aux candidats **dans l'ordre de la liste**, au premier jusqu'à ce qu'il atteigne le chiffre d'éligibilité, puis au suivant avec le surplus, et ainsi de suite[^chambre-fiche]. C'est ce qu'on appelle l'**effet dévolutif** de la case de tête.
+
+Avant 2000, c'était la totalité des votes de liste qui était ainsi distribuée ; le législateur fédéral a réduit cette part de moitié cette année-là[^rapport-wallon]. Mais l'effet reste massif : les candidats placés en tête par le parti bénéficient d'un réservoir de voix que leurs concurrents placés plus bas n'ont pas.
+
+## Ce que pèse vraiment le vote de préférence
+
+Les électeurs ont pris l'habitude de voter pour des personnes :
+
+<BarChart {...votePreference} max={100} />
+
+Pourtant, ces votes changent rarement le résultat au niveau régional, fédéral et européen. Un rapport réalisé par cinq universités pour la Wallonie a calculé qu'aux élections de 2009 à 2014, seuls **4 à 7 % des candidats élus** l'ont été en devançant l'ordre de la liste. Aux élections communales de 2012 à 2024, la proportion est sans commune mesure : de 42 à 49 % selon les Régions et les scrutins[^rapport-wallon-22].
+
+| Élections | Part des élus qui ont devancé l'ordre de la liste |
+| --- | --- |
+| Régionales, fédérales et européennes (2009-2014) | 4 à 7 % |
+| Communales en Wallonie (2012, 2018, 2024) | 43,2 %, 48,7 %, 49,1 % |
+| Communales en Flandre (2012, 2018, 2024) | 44,3 %, 42,2 %, 45,1 % |
+| Communales à Bruxelles (2012, 2018, 2024) | 42,0 %, 45,3 %, 43,1 % |
+
+*Source : rapport universitaire d'octobre 2025, p. 21-22[^rapport-wallon-22].*
+
+Autrement dit, là où se décident les lois et les budgets, c'est d'abord le parti qui choisit les élus. L'électeur peut corriger ce choix à la marge, il le fait rarement avec succès.
+
+## Les suppléants et les désistements
+
+Pour l'élection de la Chambre comme pour plusieurs parlements régionaux, les listes comportent des candidats effectifs et des candidats suppléants[^jeminforme]. Les suppléants remplacent les élus qui renoncent à leur siège, par exemple parce qu'ils deviennent ministres ou préfèrent un autre mandat. Leur rang dépend, là aussi, des votes de préférence et d'une part des votes de liste distribuée selon l'ordre fixé par le parti : c'est par exemple la règle retenue à Bruxelles en 2018 pour désigner les suppléants parmi les candidats non élus[^bx1-suppleants].
+
+Ce mécanisme ouvre la porte aux **candidatures-locomotives** : des personnalités connues se présentent pour attirer des voix sur la liste, sans intention de siéger. En 2009, *La Libre Belgique* relevait que Joëlle Milquet et Filip Dewinter avaient chacun été élus cinq fois dans des assemblées où ils n'avaient jamais siégé, et que 219 députés différents avaient prêté serment à la Chambre entre 2003 et 2007 pour 150 sièges ; dans certaines assemblées, plus de 30 % des membres étaient des suppléants[^lalibre-2009]. Avant le scrutin de 2024, le CRISP comptait qu'environ un parlementaire ou ministre sortant sur cinq était candidat à un autre niveau que celui où il siégeait, et relevait la présence de candidats-locomotives appelés à se désister, comme Guy Verhofstadt, placé dernier suppléant sur une liste européenne[^crisp-2024].
+
+Le résultat est simple : une partie des parlementaires n'est pas celle que les électeurs ont placée en tête, mais celle que le parti a placée juste derrière.
+
+## Les réformes : ce qui a changé, ce qui bloque
+
+Le système bouge, par niveau de pouvoir et par Région :
+
+- **Communes et provinces wallonnes.** Un décret du 9 mars 2017 a supprimé totalement l'effet dévolutif à partir des élections de 2018. La Communauté germanophone a conservé l'ancien système pour ses neuf communes[^rapport-wallon].
+- **Communes flamandes.** Depuis 2024, le vote de liste n'a plus aucune influence sur la désignation des élus, et le bourgmestre est en principe le candidat qui a obtenu le plus de voix de préférence dans le plus grand groupe de la majorité. L'obligation de vote a été supprimée pour ces élections[^vlaanderen].
+- **Parlement bruxellois.** En mars 2018, la commission compétente a approuvé la suppression des listes distinctes de suppléants pour les élections régionales, mais rejeté les propositions de supprimer l'effet dévolutif[^bx1-suppleants].
+- **Parlement wallon.** La suppression des suppléants, annoncée pour la législature 2019-2024, n'avait toujours pas abouti en 2023. Une réforme électorale régionale exige une majorité des deux tiers. *La Libre Belgique* relevait en 2023 que supprimer les suppléants « enlève aux partis le contrôle de qui obtient un siège »[^dh-2022] [^lalibre-2023].
+- **Chambre.** En novembre 2025, des députés Open Vld ont déposé une proposition de loi pour supprimer l'effet dévolutif de la case de tête aux élections fédérales[^56k1169].
+
+Ces réformes ont leurs critiques. Lorsque la majorité wallonne envisageait en 2018 de supprimer l'effet dévolutif aux élections régionales, le CRISP mettait en garde contre un risque de « starification » : des listes réduites à quelques noms connus, au détriment des candidats moins médiatisés[^dh-2018]. Le débat est présenté en détail dans [Les réformes](/agir/reformes/).
+
+[^chambre-fiche]: Chambre des représentants, fiche d'information « Élection », version du 1er juin 2024, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_09_00.pdf).
+
+[^jeminforme]: Infor Jeunes, « Élections législatives : vote valable », *Je m'informe*, 2024, [jeminforme.be](https://www.jeminforme.be/elections-legislatives-vote-valable).
+
+[^rapport-wallon]: J. Dodeigne et al., *Analyse longitudinale des effets des réformes électorales en Wallonie (2012-2024)*, rapport universitaire n° 2 (UNamur, ULB, UCLouvain, UMons, ULiège), octobre 2025, [unamur.be](https://unamur.be/media/4886).
+
+[^rapport-wallon-22]: J. Dodeigne et al., op. cit., p. 21-22 (tableau 6). Pour les élections régionales, fédérales et européennes, il s'agit des calculs des auteurs à partir des données officielles.
+
+[^bx1-suppleants]: « Le Parlement bruxellois approuve la suppression de la liste des suppléants aux élections régionales », BX1, 5 mars 2018, [bx1.be](https://bx1.be/news/parlement-bruxellois-approuve-suppression-de-liste-suppleants-aux-elections-regionales/).
+
+[^lalibre-2009]: « Siéger comme élu ? Non merci », *La Libre Belgique*, 4 juillet 2009, [lalibre.be](https://www.lalibre.be/belgique/2009/07/04/sieger-comme-elu-non-merci-WCCCW4GTAJFENESVYPEPTGPAOM/).
+
+[^crisp-2024]: C. Istasse, « 9 juin 2024 : à quel scrutin se présentent les parlementaires et ministres sortants ? », *Les @nalyses du CRISP en ligne*, 7 juin 2024, [crisp.be](https://crisp.be/crisp/wp-content/uploads/analyses/AL2024-15.pdf).
+
+[^vlaanderen]: Gouvernement flamand, « Lokale verkiezingen 2024: wat is er nieuw? », [vlaanderen.be](https://www.vlaanderen.be/vlaanderen-kiest/lokale-verkiezingen-2024-wat-is-er-nieuw).
+
+[^dh-2022]: M. Bechet, « Des élections régionales plus transparentes et sans suppléants », *La DH*, 10 février 2022, [dhnet.be](https://www.dhnet.be/actu/belgique/2022/02/10/des-elections-regionales-plus-transparentes-et-sans-suppleants-2MTJ3T6TBJEJDA7IQNJ5EJ6LZA/).
+
+[^lalibre-2023]: « Le gouvernement wallon patine sur son projet de réforme électorale », *La Libre Belgique*, 22 mars 2023, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2023/03/22/le-gouvernement-wallon-patine-sur-son-projet-de-reforme-electorale-GDRJ4L6NTVE4JLFBE7MM5PSSLA/).
+
+[^56k1169]: Chambre des représentants, proposition de loi 56K1169, déposée le 14 novembre 2025, [dekamer.be](https://www.dekamer.be/FLWB/html/56/F/56K1169.html).
+
+[^dh-2018]: « Voici les nouvelles règles du scrutin électoral wallon », *La DH*, 8 février 2018, [dhnet.be](https://www.dhnet.be/actu/belgique/2018/02/08/voici-les-nouvelles-regles-du-scrutin-electoral-wallon-PSLCH6QDWNCWBOL65E4CUOPL5Q/).
