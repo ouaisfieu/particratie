@@ -21,9 +21,9 @@ export function ticks(max: number): number[] {
   return out;
 }
 
-/** Formate un nombre à la belge (« 1 234,5 » en français, « 1.234,5 » en néerlandais). */
-export function fmt(v: number, digits?: number, lang: 'fr' | 'nl' = 'fr'): string {
-  const locale = lang === 'nl' ? 'nl-BE' : 'fr-BE';
+/** Formate un nombre à la belge (« 1 234,5 » en français, « 1.234,5 » en néerlandais et en allemand). */
+export function fmt(v: number, digits?: number, lang: 'fr' | 'nl' | 'de' = 'fr'): string {
+  const locale = lang === 'nl' ? 'nl-BE' : lang === 'de' ? 'de-BE' : 'fr-BE';
   const opts: Intl.NumberFormatOptions =
     digits !== undefined
       ? { minimumFractionDigits: digits, maximumFractionDigits: digits }

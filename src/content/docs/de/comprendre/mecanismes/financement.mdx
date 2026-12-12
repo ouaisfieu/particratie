@@ -1,0 +1,67 @@
+---
+title: Die Parteienfinanzierung
+description: "Die belgischen Parteien leben vor allem von öffentlichem Geld, das sie selbst beschließen und kontrollieren. Beträge, Regeln des Gesetzes von 1989, angehäufte Rücklagen, Kritik des Europarats und Argumente für die öffentliche Finanzierung."
+---
+
+import BarChart from '../../../../../components/BarChart.astro';
+import { fondsPropres2021 } from '../../../../../data/donnees-de';
+
+:::note[In Kürze]
+Seit 1989 werden die belgischen Parteien im Wesentlichen aus öffentlichen Mitteln finanziert: etwa drei Viertel ihrer Einnahmen. Der Grundsatz ist vertretbar, denn er schützt sie vor privatem Geld. Aber die Parteien legen diese Dotationen selbst fest, kontrollieren sie selbst über einen aus Parlamentariern zusammengesetzten Ausschuss und haben beträchtliche Rücklagen angehäuft. Der Europarat hält diese Kontrolle für nicht unabhängig genug.
+:::
+
+## Die Regeln
+
+Den Rahmen bildet das **Gesetz vom 4. Juli 1989**, das seither vielfach geändert wurde. Auf föderaler Ebene erhält jede Partei, die mit mindestens einem Gewählten in der Kammer vertreten ist, eine Dotation, die sich aus einem Pauschalbetrag (125.000 Euro, nach Indexierung zum 1. Januar 2023 also 206.048,72 Euro) und einem Betrag pro erhaltener Stimme (2,50 Euro) zusammensetzt. Spenden von Unternehmen und anderen juristischen Personen sind verboten; Spenden von Privatpersonen sind auf 2.500 Euro pro Jahr begrenzt. Laut der RTBF verwalteten die Parteien Anfang 2023 etwa 93 Millionen Euro pro Jahr, davon 75 Millionen öffentliche Mittel, und die Dotationen machten etwa drei Viertel ihrer Einnahmen aus[^rtbf-dotations].
+
+Auch die Regionalparlamente zahlen den Parteien und ihren Fraktionen Mittel: 2025 hat das Flämische Parlament etwa auf die Indexierung seiner Dotationen verzichtet, was eine Einsparung von 239.000 Euro bedeutete[^belga-index].
+
+## Die Beträge
+
+2025 haben die Parteien 86,5 Millionen Euro an öffentlichen Zuschüssen erhalten, gegenüber 83,7 Millionen im Jahr 2024, laut der von *Het Nieuwsblad* veröffentlichten Analyse ihrer Rechnungsabschlüsse[^bt-2025]. Da ein Teil der Dotation von der Stimmenzahl abhängt, hat allein das Wachstum der Wählerschaft den Parteien seit 2003 etwa 84,3 Millionen Euro zusätzlich eingebracht, also mehr als zwei Drittel ihres kumulierten Eigenkapitals[^lalibre-electeurs].
+
+Die Parteien haben beträchtliche Rücklagen angehäuft: 156,8 Millionen Euro Eigenkapital im Jahr 2021, ein Rekord[^bt-2022]. Noch 2025 haben sie ihren Rücklagen 11,9 Millionen Euro hinzugefügt[^lalibre-electeurs].
+
+<BarChart {...fondsPropres2021} />
+
+Bezogen auf die Einwohnerzahl ist diese direkte Finanzierung fast dreimal so hoch wie in Deutschland und fast achtmal so hoch wie in Frankreich: siehe den Vergleich in [Was die Partikratie kostet](/de/evaluer/cout/).
+
+In den letzten Jahren wurden Einsparungen beschlossen: Kürzung der Dotation der Kammer um 5,3 % Ende 2022, für 2025 verlängert (5,32 %, einstimmig), und ein von der Regierung De Wever beschlossener Indexsprung, der als Einsparung von „mindestens 5 Millionen Euro“ dargestellt wurde[^rtbf-dotations] [^belga-index] [^lalibre-electeurs].
+
+## Die Kontrolle: Die Parteien kontrollieren sich selbst
+
+Die Kontrolle der Wahlausgaben und der Rechnungen der Parteien obliegt einem **Kontrollausschuss** der Kammer, der 17 Abgeordnete und 4 Sachverständige (zwei französischsprachige und zwei niederländischsprachige) umfasst und vom Präsidenten der Kammer geleitet wird[^chambre-commission]. Das Gesetz sieht Sanktionen vor, etwa die zeitweilige Aussetzung der Dotation, und erlaubt es, einer Partei die Dotation zu entziehen, die ihre Feindseligkeit gegenüber den Grundrechten und -freiheiten zeigt[^loi-1989] [^rtbf-dotations]. Aber im Wesentlichen sind es Gewählte von Parteien, die die Rechnungen der Parteien kontrollieren.
+
+Die Staatengruppe gegen Korruption (GRECO) des Europarats hat der Transparenz der Parteienfinanzierung eine ganze Evaluierungsrunde gewidmet. In ihrem letzten Bericht zu diesem Thema (2018) stellt sie fest, dass von elf Empfehlungen drei umgesetzt wurden, sieben teilweise und eine gar nicht. Sie zeigt sich „sehr enttäuscht“, dass „die Frage der Finanzierung der politischen Parteien nicht wirklich behandelt wurde“, und verweist auf „den Mangel an operativer Unabhängigkeit des Kontrollorgans“. Sie bemängelt auch das Fehlen von Kriterien, um die lokalen Strukturen der Parteien in die Rechnungen einzubeziehen, und dass Sponsoring eine indirekte Unterstützung durch Unternehmen ermöglicht, denen Spenden doch verboten sind[^greco3].
+
+## Warum trotz allem öffentliche Finanzierung
+
+Die öffentliche Finanzierung hat ihren Sinn: Die **Agusta-Dassault-Affäre** hat gezeigt, was die Abhängigkeit der Parteien von privatem Geld kostet, mit Provisionen, die bei öffentlichen Aufträgen gezahlt wurden[^agusta]. Eine vom Staat finanzierte Partei muss ihre Entscheidungen nicht verkaufen. Diese Seite schlägt daher nicht vor, die öffentliche Finanzierung aufzugeben.
+
+Das Problem liegt anderswo, in drei Wirkungen des belgischen Systems:
+
+1. **Die Selbstbedienung.** Die Parteien beschließen ihre eigenen Dotationen und bestimmen die Parlamentarier, die ihre Rechnungen kontrollieren.
+2. **Der Bonus für die Etablierten.** Die föderale Dotation ist Parteien vorbehalten, die mindestens einen Gewählten in der Kammer haben[^rtbf-dotations]: Eine neue Partei muss zunächst ohne diese Unterstützung durchbrechen, gegen Konkurrenten, die über Dutzende Millionen an Rücklagen verfügen.
+3. **Die Unabhängigkeit von den Mitgliedern.** Eine Partei, die drei Viertel ihrer Einnahmen vom Staat bezieht, ist zum Leben wenig auf ihre Mitglieder und Wähler angewiesen. Das ist eines der Merkmale dessen, was die Politikwissenschaftler die „Kartellpartei“ nennen[^katz-mair]. Siehe [Die Akteure](/de/comprendre/acteurs/).
+
+Die Reformansätze (unabhängiges Kontrollorgan, Deckelung der Rücklagen, Transparenz der lokalen Strukturen) werden in [Die Reformen](/de/agir/reformes/) dargestellt.
+
+[^rtbf-dotations]: M. Wilquin, „Comment fonctionnent les dotations des partis politiques ?“, RTBF, 11. Februar 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+[^belga-index]: „Belgian parliaments freeze party funding indexation for 2025“, Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/belgian-parliaments-freeze-party-funding-indexation-for-2025).
+
+[^bt-2025]: „Political parties receive €3 million more in annual subsidies in 2025“, *The Brussels Times*, 18. Juli 2026, [brusselstimes.com](https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025).
+
+[^lalibre-electeurs]: „L'augmentation du nombre d'électeurs a enrichi les partis politiques de dizaines de millions“, *La Libre Belgique* (Belga), 28. Juli 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/07/28/laugmentation-du-nombre-delecteurs-a-enrichi-les-partis-politiques-de-dizaines-de-millions-SHC64NTZCFDX5DBXIRS7R3AYJU/).
+
+[^bt-2022]: L. Taylor, „Belgian political parties are richer now than ever, says study“, *The Brussels Times*, 27. Juli 2022, nach *De Standaard*, [brusselstimes.com](https://www.brusselstimes.com/262606/belgian-political-parties-are-richer-now-than-ever-says-study).
+
+[^loi-1989]: Gesetz vom 4. Juli 1989 über die Einschränkung und die Kontrolle der Wahlausgaben für die Wahlen der föderalen Kammern sowie über die Finanzierung und die offene Buchführung der politischen Parteien, Artikel 13 und 15ter, Text wiedergegeben von [aceproject.org](https://aceproject.org/ero-en/regions/europe/BE/belgium-expenses-law).
+
+[^chambre-commission]: Kammer der Volksvertreter, parlamentarisches Dokument DOC 56 0500/001, 21. November 2024, über die Bestimmung der Sachverständigen des Kontrollausschusses für die Wahlausgaben und die Buchführung der politischen Parteien, [dekamer.be](https://www.dekamer.be/FLWB/pdf/56/0500/56K0500001.pdf).
+
+[^greco3]: GRECO (Europarat), dritte Evaluierungsrunde (Transparenz der Parteienfinanzierung), zweites Addendum zum zweiten Umsetzungsbericht über Belgien, GrecoRC3(2018)12, angenommen am 7. Dezember 2018, § 29, [rm.coe.int](https://rm.coe.int/troisieme-cycle-d-evaluation-deuxieme-addendum-au-deuxieme-rapport-de-/1680908e9e).
+
+[^agusta]: „Comment l'affaire Agusta-Dassault a fait chuter Guy Spitaels et Co“, *La Libre Belgique*, [lalibre.be](https://www.lalibre.be/belgique/comment-l-affaire-agusta-dassault-a-fait-chuter-guy-spitaels-et-co-51b8806ce4b0de6db9a9522d).
+
+[^katz-mair]: R. S. Katz und P. Mair, „Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party“, *Party Politics*, Bd. 1, Nr. 1, 1995, S. 5-28, [cadmus.eui.eu](https://cadmus.eui.eu/handle/1814/8513).

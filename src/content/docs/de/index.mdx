@@ -1,0 +1,108 @@
+---
+title: Partikratie in Belgien
+description: Referenzseite über die Partikratie in Belgien. Wie die Parteien auf allen Ebenen die Macht bündeln, was das die Bürgerschaft und die Demokratie kostet und was sich ändern kann.
+template: splash
+hero:
+  title: Partikratie in Belgien
+  tagline: Die Parteien entscheiden weitgehend darüber, wer gewählt wird, wer regiert und was das Parlament beschließt. Diese Seite erklärt, wie, misst, was das die Bürgerschaft und die Demokratie kostet, von der föderalen Ebene bis zur Gemeinde, und zeigt, was sich ändern kann.
+  image:
+    file: ../../../assets/hero.svg
+    alt: Ein Halbrund mit 150 Sitzen und in seiner Mitte fünf Parteivorsitzende.
+  actions:
+    - text: Die These lesen
+      link: /particratie/de/evaluer/these/
+      icon: right-arrow
+    - text: Die Mechanismen verstehen
+      link: /particratie/de/comprendre/definition/
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Stats from '../../../components/Stats.astro';
+import { lien } from '../../../lib/url';
+
+## Die kurze Antwort
+
+„In diesem Land hat die Partitokratie vielleicht ihren höchsten Ausprägungsgrad erreicht.“ Diese Feststellung stammt nicht aus einem Pamphlet: Sie eröffnet einen Sammelband, den 2022 namhafte Politikwissenschaftler veröffentlicht haben, die meisten von ihnen an belgischen Universitäten tätig[^1].
+
+**Partikratie** bezeichnet nach der Definition des Politikwissenschaftlers Lieven De Winter die übermäßige Herrschaft der Parteien, die eine unverhältnismäßige Macht ausüben[^2]. Unverhältnismäßig gegenüber den Institutionen, bei denen die repräsentative Demokratie die Entscheidung grundsätzlich ansiedelt: den Wählern, dem Parlament, der Regierung, der Verwaltung. In Belgien zeigt sich diese Macht auf jeder Stufe: bei der Aufstellung der Listen, der Vergabe der Sitze, der Regierungsbildung, der Arbeit der Parlamente, den Ernennungen in der Verwaltung und der Finanzierung des politischen Lebens.
+
+**Unser Fazit**: Die Partikratie behindert die Ausübung der Bürgerschaft und das Funktionieren der Demokratie tatsächlich. Sie verringert das Gewicht der einzelnen Stimme, versperrt denjenigen den Zugang zu Verantwortung, die nicht den Apparat einer Partei durchlaufen haben, und verlagert Entscheidungen weg von den Orten, an denen man sie kontrollieren kann. Diese Behinderung ist auf föderaler und regionaler Ebene stark und noch stärker in den Strukturen, die der Bürger nicht sieht (Interkommunalen, öffentliche Einrichtungen). In den Gemeinden ist sie schwächer. Sie ist weder eine Verschwörung noch ein Verhängnis: Sie erfüllt reale Funktionen, sie ist in mehreren Punkten bereits zurückgegangen, und sie kann reformiert werden. Die vollständige Beweisführung steht im Teil [Bewerten](/de/evaluer/these/).
+
+## Einige Zahlen zur Einordnung
+
+<Stats
+  items={[
+    {
+      value: '541 Tage',
+      label: 'bis zur Bildung der Föderalregierung nach der Wahl vom Juni 2010, ein oft zitierter Rekord',
+      source: { label: 'Kammer, Liste der Regierungen', href: 'https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf' },
+    },
+    {
+      value: '613 Tage',
+      label: 'Verhandlungen zur Bildung der Brüsseler Regierung (2024-2026), die längste Regierungsbildung der belgischen Geschichte',
+      source: { label: 'CRISP, März 2026', href: 'https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf' },
+    },
+    {
+      value: '4 bis 7 %',
+      label: 'der regionalen, föderalen und europäischen Mandatare haben von 2009 bis 2014 die von ihrer Partei festgelegte Listenreihenfolge übersprungen, mehr nicht',
+      source: { label: 'Universitätsbericht, Oktober 2025', href: 'https://unamur.be/media/4886' },
+    },
+    {
+      value: '99 %',
+      label: 'der Abstimmungen der föderalen Abgeordneten entsprachen der Linie ihrer Fraktion (Legislaturperiode 1991-1995), einer der höchsten bekannten Werte',
+      source: { label: 'L. De Winter, 2022', href: 'https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download' },
+    },
+    {
+      value: '86,5 Mio. €',
+      label: 'öffentliche Zuschüsse an die Parteien im Jahr 2025, gegenüber 83,7 Millionen im Jahr 2024',
+      source: { label: 'The Brussels Times, Juli 2026', href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025' },
+    },
+    {
+      value: '7 %',
+      label: 'der Einwohner Flanderns haben (sehr) großes Vertrauen in die Parteien, der niedrigste Wert von 23 untersuchten Institutionen',
+      source: { label: 'Statistiek Vlaanderen, 2025', href: 'https://www.vlaanderen.be/statistiek-vlaanderen/relatie-overheid-en-burger/vertrouwen-in-instellingen' },
+    },
+  ]}
+/>
+
+Weitere Daten mit ihren Diagrammen und Tabellen sind unter [Die Zahlen](/de/outils/chiffres/) zusammengestellt.
+
+## Drei Wege
+
+<CardGrid>
+  <LinkCard
+    title="Verstehen"
+    description="Was „Partikratie“ bedeutet, woher sie kommt, wer die Akteure sind und die fünf Mechanismen, über die die Parteien die Macht bündeln."
+    href={lien('/de/comprendre/definition/')}
+  />
+  <LinkCard
+    title="Bewerten"
+    description="Die These der Seite und ihre Belege: was die Partikratie mit dem Bürger und der Demokratie macht, was sie kostet, Machtebene für Machtebene, mit den besten Gegenargumenten."
+    href={lien('/de/evaluer/these/')}
+  />
+  <LinkCard
+    title="Handeln"
+    description="Die Reformen, die auf dem Tisch liegen, was die deliberative Demokratie leisten kann und was jeder schon jetzt tun kann."
+    href={lien('/de/agir/reformes/')}
+  />
+</CardGrid>
+
+## Werkzeuge
+
+<CardGrid>
+  <LinkCard title="Die Zahlen" description="Regierungsbildungen, Kabinette, Parteigeld, Vertrauen, Wahlbeteiligung." href={lien('/de/outils/chiffres/')} />
+  <LinkCard title="Die Parteien" description="Ergebnisse von 2024, Vorsitzende und wie sie bestimmt werden." href={lien('/de/outils/partis/')} />
+  <LinkCard title="Chronologie" description="Vom Verhältniswahlrecht von 1899 bis zum Haushaltskonklave vom Dezember 2026." href={lien('/de/outils/chronologie/')} />
+  <LinkCard title="Glossar" description="Listenstimme, Devolutivwirkung, Kern, Cordon sanitaire…" href={lien('/de/outils/glossaire/')} />
+  <LinkCard title="Häufige Fragen" description="Kurze Antworten auf die immer wiederkehrenden Fragen." href={lien('/de/outils/faq/')} />
+  <LinkCard title="Bibliografie" description="Alle auf der Seite zitierten Quellen, nach Art geordnet." href={lien('/de/outils/bibliographie/')} />
+</CardGrid>
+
+## Wie diese Seite gemacht ist
+
+Diese Seite vertritt eine These, aber sie belegt sie: Jede Tatsache ist mit einer überprüfbaren Quelle verknüpft (wissenschaftliche Werke, Gesetzestexte, amtliche Berichte, Qualitätspresse), und die stärksten Einwände haben [eine eigene Seite](/de/evaluer/contre-arguments/). Die Quellen wurden im Dezember 2026 überprüft. Die Seite gibt die Position keiner Partei wieder. Methode, Grenzen und wie man eine Korrektur vorschlägt: siehe [Über uns und Methode](/de/a-propos/).
+
+[^1]: M. Vandeleene und M. Reuchamps, Einleitung zu *The Winter of Democracy: Partitocracy in Belgium*, hrsg. von P. Baudewyns, M. Brans, M. Reuchamps, B. Rihoux und V. Van Ingelgom, Presses universitaires de Louvain, 2022, S. 21 (Übersetzung der Seite). [Auszug frei zugänglich](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^2]: L. De Winter, „Partitocracy (Anatomy and pathologies)“, in *The Winter of Democracy*, a. a. O., S. 40-41: „Partitocracy implies the excessive rule by parties, that exercise disproportionate power“.

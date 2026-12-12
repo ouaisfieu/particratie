@@ -1,0 +1,84 @@
+---
+title: Die Zahlen
+description: "Die wichtigsten Daten der belgischen Partikratie in Diagrammen und Tabellen, mit ihren Quellen: Regierungsbildungen, Kabinette, Parteigeld, Kosten pro Einwohner im Vergleich mit den Nachbarländern, interne Wahlen, Mitglieder, Vertrauen und Wahlbeteiligung."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import DumbbellChart from '../../../../components/DumbbellChart.astro';
+import {
+  formations,
+  cabinets,
+  fondsPropres2021,
+  adherents,
+  confianceFlandre,
+  participationFlandre,
+  presidents,
+  eiu2025,
+  votePreference,
+  parlementsParHabitant,
+  partisParHabitant,
+} from '../../../../data/donnees-de';
+
+Jedes Diagramm lässt sich mit der Maus oder über die Tastatur (Tabulatortaste) lesen, und seine Daten stehen direkt darunter als Tabelle zur Verfügung. Die Quellen sind unter jeder Abbildung angegeben. Die Zahlen sind in einer einzigen Datei des Quellcodes zusammengefasst, `src/data/donnees.ts` (die deutschen Texte stehen in `src/data/donnees-de.ts`), damit sie leicht überprüft und aktualisiert werden können.
+
+## Eine Regierung bilden
+
+Nach jeder Föderalwahl handeln die Parteivorsitzenden die Koalition, das Programm und die Verteilung der Posten aus. Die Dauer dieser Verhandlungen sagt etwas über das Gewicht der Parteien aus: In dieser Zeit wird das Land von einer Exekutive regiert, die nur die laufenden Geschäfte erledigt, und das gewählte Parlament wartet. Siehe [Die Regierungsbildung](/de/comprendre/mecanismes/formation-des-gouvernements/).
+
+<BarChart {...formations} />
+
+Auf regionaler Ebene dauerte die Bildung der Brüsseler Regierung nach der Wahl vom Juni 2024 613 Tage, die längste der belgischen Geschichte[^1].
+
+## Die Gewählten bestimmen
+
+Die Wähler stimmen immer häufiger für Kandidaten statt für eine ganze Liste. Aber das System der Sitzvergabe (Listenreihenfolge, Devolutivwirkung der Listenstimme, Ersatzkandidaten) schränkt die Wirkung dieser Stimmen auf regionaler und föderaler Ebene stark ein. Siehe [Die Listen und die Stimmabgabe](/de/comprendre/mecanismes/listes-et-vote/).
+
+<BarChart {...votePreference} max={100} />
+
+## Das Geld der Parteien
+
+Die Parteien leben im Wesentlichen von öffentlichem Geld: Etwa drei Viertel ihrer Einnahmen stammen aus den Dotationen[^2]. Sie haben beträchtliche Rücklagen angehäuft. Siehe [Die Parteienfinanzierung](/de/comprendre/mecanismes/financement/).
+
+<BarChart {...fondsPropres2021} />
+
+## Die Ministerkabinette
+
+Jeder Minister umgibt sich mit einem Kabinett von Mitarbeitern, die er und seine Partei auswählen, oft zahlreicher als anderswo in Europa. Siehe [Die Kabinette und die Ernennungen](/de/comprendre/mecanismes/cabinets-et-nominations/).
+
+<BarChart {...cabinets} />
+
+## Was die politische Maschine kostet
+
+Bezogen auf die Einwohnerzahl kosten die belgischen Parlamente und die öffentliche Parteienfinanzierung deutlich mehr als bei unseren Nachbarn. Die Abgrenzungen unterscheiden sich von Land zu Land: Sie sind unter jedem Diagramm angegeben. Methode, Schätzung des vermeidbaren Anteils und versteckte Kosten: siehe [Was die Partikratie kostet](/de/evaluer/cout/).
+
+<BarChart {...parlementsParHabitant} />
+
+<BarChart {...partisParHabitant} />
+
+## Die Demokratie innerhalb der Parteien
+
+Der Parteivorsitzende ist die zentrale Figur des Systems. Doch seine Wahl durch die Mitglieder nimmt oft die Form eines Plebiszits ohne Gegenkandidaten an. Siehe [Die Akteure](/de/comprendre/acteurs/).
+
+<BarChart {...presidents} max={100} />
+
+<DumbbellChart {...adherents} />
+
+## Vertrauen und Wahlbeteiligung
+
+<BarChart {...confianceFlandre} max={100} />
+
+In Flandern hat das Ende der Wahlpflicht bei den Lokalwahlen 2024 die Beteiligung auf 63,5 % fallen lassen[^3]. Die Unterschiede zwischen gesellschaftlichen Gruppen zeigen, wer sich am stärksten von den Urnen entfernt, wenn die Wahl freiwillig wird.
+
+<BarChart {...participationFlandre} max={100} />
+
+## Belgien in den internationalen Ranglisten
+
+<BarChart {...eiu2025} max={10} />
+
+Belgien erhält eine nahezu perfekte Note für die Ordnungsmäßigkeit seiner Wahlen, aber eine mittelmäßige Note für die politische Beteiligung der Bürger. Das ist genau die Diagnose dieser Seite: Das Problem ist nicht die Wahl, sondern das, was zwischen zwei Wahlen geschieht. Siehe [Die These](/de/evaluer/these/).
+
+[^1]: J.-P. Nassaux, „Un gouvernement bruxellois après 613 jours ? Non, peut-être !“, *Les @nalyses du CRISP en ligne*, 6. März 2026, [crisp.be](https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf).
+
+[^2]: M. Wilquin, „Comment fonctionnent les dotations des partis politiques ?“, RTBF, 11. Februar 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+[^3]: Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, April 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).

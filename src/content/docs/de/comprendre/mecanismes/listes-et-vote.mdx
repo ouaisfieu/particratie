@@ -1,0 +1,91 @@
+---
+title: Die Listen und die Stimmabgabe
+description: "Wie die Parteien entscheiden, wer gewählt wird: Listenreihenfolge, Listenstimme, Devolutivwirkung, Ersatzkandidaten und Zugpferd-Kandidaturen. Was die Vorzugsstimme wirklich wiegt, und die laufenden Reformen."
+---
+
+import BarChart from '../../../../../components/BarChart.astro';
+import { votePreference } from '../../../../../data/donnees-de';
+
+:::note[In Kürze]
+Der belgische Wähler kann für Kandidaten stimmen, und er tut es immer häufiger. Aber auf regionaler, föderaler und europäischer Ebene bestimmt die von der Partei festgelegte Listenreihenfolge fast immer, wer gewählt wird: Zwischen 2009 und 2014 haben nur 4 bis 7 % der Gewählten diese Reihenfolge übersprungen. Das System der Ersatzkandidaten ermöglicht es den Parteien zudem, Personen ins Parlament zu bringen, die die Wähler nicht vorrangig gewählt haben.
+:::
+
+## Wie die Sitze vergeben werden
+
+Nehmen wir die Wahl der Kammer. Das Land ist in elf Wahlkreise eingeteilt (die Provinzen und Brüssel-Hauptstadt). In jedem nehmen nur die Listen an der Verteilung teil, die mindestens 5 % der gültigen Stimmen erhalten, und die Sitze werden nach dem D'Hondt-Verfahren auf die Listen verteilt. Es besteht Wahlpflicht[^chambre-fiche].
+
+Der Wähler hat zwei Möglichkeiten, gültig für eine Liste zu stimmen[^jeminforme]:
+
+- **mit der Listenstimme** (im Kästchen oben auf der Liste) billigt er die Liste so, wie die Partei sie zusammengestellt hat, in der von der Partei gewählten Reihenfolge;
+- **mit der Stimme für einen oder mehrere Kandidaten** derselben Liste (ordentliche Kandidaten, Ersatzkandidaten oder beide) gibt er Vorzugsstimmen ab.
+
+Ein Stimmzettel, der seine Stimmen auf mehrere Listen verteilt, ist ungültig. Bei einem Wähler, der sowohl die Listenstimme als auch Kandidaten derselben Liste ankreuzt, wird die Listenstimme nicht berücksichtigt: Nur seine Vorzugsstimmen zählen[^jeminforme].
+
+## Die Devolutivwirkung: wenn die Listenstimme die Gewählten bestimmt
+
+Sobald die Zahl der Sitze einer Liste feststeht, müssen die gewählten Kandidaten bestimmt werden. Jede Liste hat eine „Wählbarkeitsziffer“: ihre Stimmenzahl geteilt durch die Zahl der erhaltenen Sitze plus eins. Ein Kandidat ist gewählt, wenn er diese Ziffer erreicht. Dafür zählen seine eigenen Vorzugsstimmen plus ein Teil der Listenstimmen: **Die Hälfte dieser Listenstimmen** wird den Kandidaten **in der Reihenfolge der Liste** zugeteilt, dem ersten, bis er die Wählbarkeitsziffer erreicht, dann dem nächsten mit dem Überschuss und so weiter[^chambre-fiche]. Das nennt man die **Devolutivwirkung** der Listenstimme.
+
+Vor 2000 wurde die Gesamtheit der Listenstimmen auf diese Weise verteilt; der föderale Gesetzgeber hat diesen Anteil in jenem Jahr halbiert[^rapport-wallon]. Doch die Wirkung bleibt gewaltig: Die von der Partei an die Spitze gesetzten Kandidaten profitieren von einem Stimmenreservoir, das ihre weiter unten platzierten Konkurrenten nicht haben.
+
+## Was die Vorzugsstimme wirklich wiegt
+
+Die Wähler haben sich angewöhnt, für Personen zu stimmen:
+
+<BarChart {...votePreference} max={100} />
+
+Dennoch ändern diese Stimmen auf regionaler, föderaler und europäischer Ebene selten das Ergebnis. Ein von fünf Universitäten für die Wallonie erstellter Bericht hat errechnet, dass bei den Wahlen von 2009 bis 2014 nur **4 bis 7 % der gewählten Kandidaten** unter Überspringen der Listenreihenfolge gewählt wurden. Bei den Gemeinderatswahlen von 2012 bis 2024 liegt der Anteil in einer ganz anderen Größenordnung: 42 bis 49 % je nach Region und Wahl[^rapport-wallon-22].
+
+| Wahlen | Anteil der Gewählten, die die Listenreihenfolge übersprungen haben |
+| --- | --- |
+| Regional-, Föderal- und Europawahlen (2009-2014) | 4 bis 7 % |
+| Gemeinderatswahlen in der Wallonie (2012, 2018, 2024) | 43,2 %, 48,7 %, 49,1 % |
+| Gemeinderatswahlen in Flandern (2012, 2018, 2024) | 44,3 %, 42,2 %, 45,1 % |
+| Gemeinderatswahlen in Brüssel (2012, 2018, 2024) | 42,0 %, 45,3 %, 43,1 % |
+
+*Quelle: Universitätsbericht vom Oktober 2025, S. 21-22[^rapport-wallon-22].*
+
+Mit anderen Worten: Dort, wo über Gesetze und Haushalte entschieden wird, wählt zuerst die Partei die Gewählten aus. Der Wähler kann diese Wahl am Rande korrigieren, er tut es selten mit Erfolg.
+
+## Die Ersatzkandidaten und die Verzichte
+
+Bei der Wahl der Kammer wie bei mehreren Regionalparlamenten umfassen die Listen ordentliche Kandidaten und Ersatzkandidaten[^jeminforme]. Die Ersatzkandidaten ersetzen Gewählte, die auf ihren Sitz verzichten, etwa weil sie Minister werden oder ein anderes Mandat vorziehen. Ihr Rang hängt auch hier von den Vorzugsstimmen und einem Teil der Listenstimmen ab, die nach der von der Partei festgelegten Reihenfolge verteilt werden: Das ist zum Beispiel die Regel, die 2018 in Brüssel für die Bestimmung der Ersatzleute unter den nicht gewählten Kandidaten gewählt wurde[^bx1-suppleants].
+
+Dieser Mechanismus öffnet die Tür für **Zugpferd-Kandidaturen**: Bekannte Persönlichkeiten treten an, um Stimmen auf die Liste zu ziehen, ohne die Absicht, den Sitz einzunehmen. 2009 stellte *La Libre Belgique* fest, dass Joëlle Milquet und Filip Dewinter jeweils fünfmal in Versammlungen gewählt worden waren, in denen sie nie gesessen hatten, und dass zwischen 2003 und 2007 219 verschiedene Abgeordnete für 150 Sitze in der Kammer den Eid abgelegt hatten; in manchen Versammlungen waren mehr als 30 % der Mitglieder Ersatzleute[^lalibre-2009]. Vor der Wahl von 2024 zählte das CRISP, dass etwa jeder fünfte scheidende Parlamentarier oder Minister auf einer anderen Ebene kandidierte als der, auf der er saß, und verwies auf Zugpferd-Kandidaten, die verzichten sollten, wie Guy Verhofstadt, der als letzter Ersatzkandidat auf eine Europaliste gesetzt wurde[^crisp-2024].
+
+Das Ergebnis ist einfach: Ein Teil der Parlamentarier ist nicht derjenige, den die Wähler an die Spitze gesetzt haben, sondern derjenige, den die Partei direkt dahinter gesetzt hat.
+
+## Die Reformen: was sich geändert hat, was blockiert
+
+Das System bewegt sich, je nach Machtebene und Region:
+
+- **Wallonische Gemeinden und Provinzen.** Ein Dekret vom 9. März 2017 hat die Devolutivwirkung ab den Wahlen von 2018 vollständig abgeschafft. Die Deutschsprachige Gemeinschaft hat für ihre neun Gemeinden das alte System beibehalten[^rapport-wallon].
+- **Flämische Gemeinden.** Seit 2024 hat die Listenstimme keinerlei Einfluss mehr auf die Bestimmung der Gewählten, und Bürgermeister wird grundsätzlich der Kandidat, der in der größten Mehrheitsfraktion die meisten Vorzugsstimmen erhalten hat. Die Wahlpflicht wurde für diese Wahlen abgeschafft[^vlaanderen].
+- **Brüsseler Parlament.** Im März 2018 hat der zuständige Ausschuss die Abschaffung der getrennten Ersatzkandidatenlisten für die Regionalwahlen gebilligt, aber die Vorschläge zur Abschaffung der Devolutivwirkung abgelehnt[^bx1-suppleants].
+- **Wallonisches Parlament.** Die für die Legislaturperiode 2019-2024 angekündigte Abschaffung der Ersatzkandidaten war 2023 immer noch nicht umgesetzt. Eine regionale Wahlrechtsreform erfordert eine Zweidrittelmehrheit. *La Libre Belgique* stellte 2023 fest, dass die Abschaffung der Ersatzkandidaten „den Parteien die Kontrolle darüber nimmt, wer einen Sitz erhält“[^dh-2022] [^lalibre-2023].
+- **Kammer.** Im November 2025 haben Abgeordnete der Open Vld einen Gesetzesvorschlag zur Abschaffung der Devolutivwirkung der Listenstimme bei den Föderalwahlen eingereicht[^56k1169].
+
+Diese Reformen haben ihre Kritiker. Als die wallonische Mehrheit 2018 erwog, die Devolutivwirkung bei den Regionalwahlen abzuschaffen, warnte das CRISP vor der Gefahr einer „Starifizierung“: Listen, die auf einige bekannte Namen reduziert werden, zulasten der weniger medienpräsenten Kandidaten[^dh-2018]. Die Debatte wird in [Die Reformen](/de/agir/reformes/) ausführlich dargestellt.
+
+[^chambre-fiche]: Kammer der Volksvertreter, Infoblatt „Élection“, Fassung vom 1. Juni 2024, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_09_00.pdf).
+
+[^jeminforme]: Infor Jeunes, „Élections législatives : vote valable“, *Je m'informe*, 2024, [jeminforme.be](https://www.jeminforme.be/elections-legislatives-vote-valable).
+
+[^rapport-wallon]: J. Dodeigne u. a., *Analyse longitudinale des effets des réformes électorales en Wallonie (2012-2024)*, Universitätsbericht Nr. 2 (UNamur, ULB, UCLouvain, UMons, ULiège), Oktober 2025, [unamur.be](https://unamur.be/media/4886).
+
+[^rapport-wallon-22]: J. Dodeigne u. a., a. a. O., S. 21-22 (Tabelle 6). Für die Regional-, Föderal- und Europawahlen handelt es sich um Berechnungen der Autoren auf Grundlage der amtlichen Daten.
+
+[^bx1-suppleants]: „Le Parlement bruxellois approuve la suppression de la liste des suppléants aux élections régionales“, BX1, 5. März 2018, [bx1.be](https://bx1.be/news/parlement-bruxellois-approuve-suppression-de-liste-suppleants-aux-elections-regionales/).
+
+[^lalibre-2009]: „Siéger comme élu ? Non merci“, *La Libre Belgique*, 4. Juli 2009, [lalibre.be](https://www.lalibre.be/belgique/2009/07/04/sieger-comme-elu-non-merci-WCCCW4GTAJFENESVYPEPTGPAOM/).
+
+[^crisp-2024]: C. Istasse, „9 juin 2024 : à quel scrutin se présentent les parlementaires et ministres sortants ?“, *Les @nalyses du CRISP en ligne*, 7. Juni 2024, [crisp.be](https://crisp.be/crisp/wp-content/uploads/analyses/AL2024-15.pdf).
+
+[^vlaanderen]: Flämische Regierung, „Lokale verkiezingen 2024: wat is er nieuw?“, [vlaanderen.be](https://www.vlaanderen.be/vlaanderen-kiest/lokale-verkiezingen-2024-wat-is-er-nieuw).
+
+[^dh-2022]: M. Bechet, „Des élections régionales plus transparentes et sans suppléants“, *La DH*, 10. Februar 2022, [dhnet.be](https://www.dhnet.be/actu/belgique/2022/02/10/des-elections-regionales-plus-transparentes-et-sans-suppleants-2MTJ3T6TBJEJDA7IQNJ5EJ6LZA/).
+
+[^lalibre-2023]: „Le gouvernement wallon patine sur son projet de réforme électorale“, *La Libre Belgique*, 22. März 2023, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2023/03/22/le-gouvernement-wallon-patine-sur-son-projet-de-reforme-electorale-GDRJ4L6NTVE4JLFBE7MM5PSSLA/).
+
+[^56k1169]: Kammer der Volksvertreter, Gesetzesvorschlag 56K1169, eingereicht am 14. November 2025, [dekamer.be](https://www.dekamer.be/FLWB/html/56/F/56K1169.html).
+
+[^dh-2018]: „Voici les nouvelles règles du scrutin électoral wallon“, *La DH*, 8. Februar 2018, [dhnet.be](https://www.dhnet.be/actu/belgique/2018/02/08/voici-les-nouvelles-regles-du-scrutin-electoral-wallon-PSLCH6QDWNCWBOL65E4CUOPL5Q/).

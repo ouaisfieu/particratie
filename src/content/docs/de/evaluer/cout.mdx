@@ -1,0 +1,232 @@
+---
+title: Was die Partikratie kostet
+description: "Parlamente, Ministerkabinette, Parteienfinanzierung: was die belgische politische Maschine jeden Einwohner kostet, der Vergleich mit den Niederlanden, Deutschland und Frankreich, unsere Schätzung des vermeidbaren Anteils und die versteckten Kosten, die sich nicht beziffern lassen."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import Stats from '../../../../components/Stats.astro';
+import { parlementsParHabitant, partisParHabitant } from '../../../../data/donnees-de';
+
+:::note[In Kürze]
+Die Parlamente und die Ministerkabinette kosten zusammen etwa 885 Millionen Euro pro Jahr, also etwa 75 Euro pro Einwohner. Nicht alles ist der Partikratie zuzurechnen: Eine föderale Demokratie hat ihren Preis. Aber drei Posten tragen ihren Stempel: Kabinette, die die Verwaltung verdoppeln, eine öffentliche Parteienfinanzierung, die pro Einwohner drei- bis achtmal so hoch ist wie bei unseren Nachbarn, und parlamentarische Mitarbeiter, die in den Dienst der Parteien gestellt werden. Nach unserer Schätzung liegt der vermeidbare Anteil zwischen 12 und 27 Euro pro Einwohner und Jahr. Die schwersten Kosten lassen sich nicht beziffern: ein Parlament, das für Beratung bezahlt wird und vor allem absegnet, Monate ohne Regierung, öffentliche Posten, die nach Zugehörigkeit vergeben werden.
+:::
+
+## Was diese Seite misst
+
+Diese Seite unterscheidet drei Dinge, die oft verwechselt werden:
+
+1. **Die sichtbare Rechnung**: was die Parlamente, die Ministerkabinette und die Parteienfinanzierung jedes Jahr kosten. Das sind veröffentlichte Beträge.
+2. **Der vermeidbare Anteil**: was in dieser Rechnung auf die Partikratie zurückgeht statt auf das bloße Funktionieren einer Demokratie. Das ist eine **Schätzung der Seite**, und wir geben jedes Mal die Annahme und die Berechnung an.
+3. **Die versteckten Kosten**: was die Partikratie an Verlusten verursacht, ohne in einem Haushalt aufzutauchen. Wir dokumentieren sie, ohne ihnen einen Preis zu geben.
+
+Alle Beträge pro Einwohner sind Berechnungen der Seite: der Jahresbetrag geteilt durch die Bevölkerung. Für Belgien legen wir laut Statbel 11.867.634 Einwohner zum 1. Januar 2026 zugrunde[^statbel]. Die Zahlen sind gerundet und beziehen sich auf nahe, aber nicht identische Jahre (2024 bis 2026): Sie geben Größenordnungen an, keine Buchhaltung auf den Cent genau.
+
+## 1. Die sichtbare Rechnung: etwa 75 Euro pro Einwohner und Jahr
+
+<Stats
+  label="Die sichtbare Rechnung"
+  items={[
+    {
+      value: '584,6 Mio. €',
+      label: 'für die Parlamente im Jahr 2026, also etwa 49 € pro Einwohner',
+      source: { label: 'La Libre, März 2026', href: 'https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/' },
+    },
+    {
+      value: '300 Mio. €',
+      label: 'und mehr für die Ministerkabinette im Jahr 2024, also mehr als 25 € pro Einwohner',
+      source: { label: 'UCLouvain, Juni 2024', href: 'https://ideas.repec.org/p/cor/louvco/2024020.html' },
+    },
+    {
+      value: '86,5 Mio. €',
+      label: 'öffentliche Zuschüsse an die Parteien im Jahr 2025, also etwa 7 € pro Einwohner',
+      source: { label: 'The Brussels Times, Juli 2026', href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025' },
+    },
+  ]}
+/>
+
+Zusammengerechnet machen die Parlamente und die Kabinette etwa 885 Millionen Euro pro Jahr aus, also etwa 75 Euro pro Einwohner oder 373 Euro pro Einwohner über eine Legislaturperiode von fünf Jahren. Die Parteienfinanzierung wird zu dieser Summe nicht addiert, da ein großer Teil bereits über den Haushalt der Parlamente läuft (siehe unten).
+
+### Die Parlamente: 584,6 Millionen Euro
+
+2026 erreichen die Dotationen der belgischen Versammlungen 584,6 Millionen Euro, laut der von *La Libre Belgique* veröffentlichten Aufstellung[^lalibre-parlements]:
+
+| Versammlung (Zahl der Mitglieder) | Haushalt 2026 | Pro Einwohner |
+| --- | --- | --- |
+| Föderales Parlament: Kammer (150), Senat (60), Parteiendotation | 271,9 Mio. € | 23 € pro Belgier |
+| Flämisches Parlament (124) | 117,9 Mio. € | 17 € pro Flame |
+| Wallonisches Parlament (75) | 73,4 Mio. € | 19,8 € pro Wallone |
+| Brüsseler Parlament (89), COCOF und VGC | 62 Mio. € | 49,2 € pro Brüsseler |
+| Parlament der Föderation Wallonie-Brüssel (94) | 49,7 Mio. € | nicht berechnet |
+| Parlament der Deutschsprachigen Gemeinschaft (25) | 9,7 Mio. € | 121,6 € pro Einwohner der Deutschsprachigen Gemeinschaft |
+
+Die Beträge pro Einwohner sind die der Quelle, gerundet; sie beziehen sich auf die von der jeweiligen Versammlung betroffenen Einwohner.
+
+Der föderale Haushalt umfasst die Kammer (179,7 Millionen), den Senat (41,75 Millionen) und die föderale Parteiendotation, die bis 2029 auf 37,6 Millionen Euro eingefroren ist[^lalibre-parlements]. Mehrere Versammlungen haben ihren Haushalt 2026 gekürzt: 9,1 Millionen Euro weniger im Wallonischen Parlament, 5,3 Millionen in der Kammer, 2,85 Millionen im Senat, 2,4 Millionen im Flämischen Parlament[^lalibre-parlements]. Diese Einsparungen, beschlossen, ohne dass die parlamentarische Arbeit stillstand, zeigen, dass es Spielraum gab.
+
+Die Kosten eines Sitzes sind nicht übertrieben. 2019 schätzte Professor Herman Matthijs, dass ein belgischer Abgeordneter den Staat etwa 850.000 Euro kostete, gegenüber 890.000 Euro für ein Mitglied der niederländischen Zweiten Kammer, 982.000 Euro für einen französischen Abgeordneten und 1,6 Millionen für ein Mitglied des Bundestages[^vrt-matthijs]. Was Belgien auszeichnet, ist die **Zahl** der Versammlungen und Sitze: 592 Parlamentarier laut der Studie von Jean Hindriks und Alexandre Lamfalussy (UCLouvain), also 51 pro Million Einwohner, die dritthöchste Dichte Europas nach Luxemburg und Portugal[^belga-hindriks]. Ein Teil dieses Unterschieds ist der Preis des Föderalismus, den diese Seite nicht bestreitet. Was zur Partikratie gehört, ist der Gebrauch, der von diesen Versammlungen gemacht wird: siehe unten, „Ein Parlament, das für Beratung bezahlt wird“.
+
+### Die Ministerkabinette: mehr als 300 Millionen Euro
+
+Laut derselben Studie zählten die sechs Regierungen des Landes 2024 54 Minister und Staatssekretäre, umgeben von etwa 2.000 Kabinettsmitgliedern, bei tatsächlichen Kosten von mehr als 300 Millionen Euro pro Jahr[^hindriks] [^bt-hindriks] [^lalibre-hindriks]. Die durchschnittliche Größe eines Kabinetts schwankt stark: etwa 50,5 Vollzeitäquivalente in der Wallonie, 32,6 auf föderaler Ebene und 30,3 in Flandern[^lalibre-hindriks].
+
+Im Februar 2025 hat die Regierung De Wever eine Senkung der Ausgaben ihrer Kabinette um 30 % angekündigt, also etwa 21 Millionen Euro pro Jahr, mit einer Obergrenze von 586 Vollzeitäquivalenten[^bt-cabinets]. Die Zahl von 300 Millionen stammt aus dem Jahr 2024: Sie berücksichtigt weder diese Einsparung noch jene, die die Regional- und Gemeinschaftsregierungen seither beschlossen haben mögen.
+
+Dieser Posten ist am unmittelbarsten mit der Partikratie verbunden. Die Kabinettsmitglieder werden vom Minister und seiner Partei eingestellt und bereiten die Entscheidungen anstelle der Verwaltung vor (siehe [Die Kabinette und die Ernennungen](/de/comprendre/mecanismes/cabinets-et-nominations/)).
+
+### Die Parteienfinanzierung: 86,5 Millionen Euro, und 84 Millionen hinter den Kulissen
+
+2025 haben die Parteien 86,5 Millionen Euro an öffentlichen Zuschüssen erhalten, laut der von *Het Nieuwsblad* veröffentlichten Analyse ihrer Rechnungsabschlüsse[^bt-2025]. Die föderale Dotation (37,6 Millionen) ist im Haushalt des föderalen Parlaments veranschlagt[^lalibre-parlements], und auch die Regionalparlamente zahlen aus ihrem eigenen Haushalt Dotationen an die Parteien[^belga-index]: Deshalb addieren wir sie nicht zu den 584,6 Millionen der Parlamente.
+
+Zu diesem Betrag kommt eine weniger sichtbare Finanzierung hinzu. 2022 haben die Politikwissenschaftler Bart Maddens, Gunther Vanden Eynde und Jef Smulders (KU Leuven) gezeigt, dass die Parteien zunehmend die von den Versammlungen bezahlten parlamentarischen Mitarbeiter nutzen, um ihre eigene Organisation am Laufen zu halten. Die betreffenden Gehälter erreichen 84 Millionen Euro. Die Forscher fordern, sie in die öffentliche Parteienfinanzierung einzurechnen, die sich dadurch verdoppeln würde. Sie stellen zum Beispiel 221 Mitarbeiter für 75 Sitze im Wallonischen Parlament fest und 120 für 89 Sitze im Brüsseler Parlament[^bt-staff].
+
+Schließlich wird ein Teil dieses öffentlichen Geldes nicht ausgegeben, sondern gespart: Die Parteien verfügten 2021 über 156,8 Millionen Euro Eigenkapital, ein Rekord[^bt-2022], und sie haben 2025 noch einmal 11,9 Millionen Euro ihren Rücklagen hinzugefügt[^lalibre-electeurs]. Siehe [Die Parteienfinanzierung](/de/comprendre/mecanismes/financement/).
+
+## 2. Der Vergleich mit unseren Nachbarn
+
+Wir vergleichen Belgien mit den Niederlanden (Nachbarland ähnlicher Größe, parlamentarisches Regierungssystem und Koalitionsregierungen), mit Deutschland (Bundesstaat) und mit Frankreich (Nachbarland). Die Abgrenzungen sind nie ganz identisch: Wir weisen unter jedem Diagramm darauf hin.
+
+### Die Parlamente
+
+<BarChart {...parlementsParHabitant} />
+
+Das belgische föderale Parlament allein kostet pro Einwohner mehr (23 Euro) als das gesamte niederländische Parlament (16 Euro)[^lalibre-parlements] [^nl-sg]. Die Regional- und Gemeinschaftsversammlungen fügen etwa 26 Euro hinzu. Der Vergleich mit Deutschland ist unvollständig: Der Bundestag kostet 2026 1,28 Milliarden Euro[^bundestag], aber die sechzehn Landesparlamente, die wir nicht beziffert haben, kommen hinzu. In Frankreich verfügen die Nationalversammlung und der Senat 2026 über 961 Millionen Euro, also etwa 14 Euro pro Einwohner[^senat-pp]. Bevölkerung: Niederlande, 18.130.208 Einwohner zum 1. Januar 2026[^cbs]; Frankreich, 69,1 Millionen[^insee]; Deutschland, 83,6 Millionen zum 1. Januar 2025[^eurostat].
+
+### Die Parteienfinanzierung
+
+<BarChart {...partisParHabitant} />
+
+Bei strikter Abgrenzung, also dem an die Parteien selbst gezahlten Geld, ist Belgien mit Abstand das großzügigste der vier Länder: etwa 7,3 Euro pro Einwohner, gegenüber höchstens 2,7 Euro in Deutschland (gesetzliche absolute Obergrenze von 225,4 Millionen Euro für 2025, die die Zahlungen nicht überschreiten dürfen)[^de-partis], 1,8 Euro in den Niederlanden (etwa 32 Millionen Euro verfügbar im Jahr 2024)[^nl-partis] und 0,9 Euro in Frankreich (64,1 Millionen Euro staatliche Hilfe im Jahr 2025)[^fr-partis].
+
+Dieser Vergleich hat eine Grenze, auf die wir hinweisen möchten. Deutschland finanziert gesondert parteinahe politische Stiftungen, mit etwa 697 Millionen Euro im Jahr 2023[^de-fondations]. Rechnet man sie mit, läge Deutschland mit etwa 11 Euro pro Einwohner vor Belgien. Umgekehrt berücksichtigt die belgische Zahl nicht die 84 Millionen Euro an parlamentarischen Mitarbeitern, die in den Dienst der Parteien gestellt werden. Die Rangfolge hängt also von der gewählten Abgrenzung ab; der Befund einer außergewöhnlich hohen direkten Finanzierung dagegen nicht.
+
+### Die Regierungen und ihre Kabinette
+
+| Land | Minister | Team pro Minister |
+| --- | --- | --- |
+| Belgien | 54, in sechs Regierungen (2024) | 50 bis 80 (ULB), 30 bis 50 VZÄ (UCLouvain) |
+| Niederlande | 29, davon 9 Staatssekretäre | 1 oder 2 politische Assistenten |
+| Dänemark | 23 (Frederiksen II) | 4 oder 5 |
+| Frankreich | nicht verglichen | 20 bis 30 |
+
+Minister: Minister und Staatssekretäre. Team: politische Mitarbeiter des Ministers; VZÄ: Vollzeitäquivalente pro Kabinett. Quellen: Zahl der Minister nach der Studie der UCLouvain[^bt-hindriks]; Größe der Kabinette in Belgien, Frankreich und Dänemark laut der Politikwissenschaftlerin Marie Göransson (ULB)[^lalibre-cabinets]; Vollzeitäquivalente laut der UCLouvain[^lalibre-hindriks]; niederländische politische Assistenten laut *Binnenlands Bestuur*[^bb-pa]. Die Definitionen unterscheiden sich von Land zu Land (nur politisches Personal oder mit Sekretariat): Diese Tabelle gibt Größenordnungen an. Selbst bei der niedrigsten Schätzung, etwa 30 Vollzeitäquivalente pro Kabinett, verfügt ein belgischer Minister über sechsmal so viele Mitarbeiter wie ein dänischer Minister.
+
+## 3. Der vermeidbare Anteil: unsere Schätzung
+
+Welcher Teil dieser Rechnung geht auf die Partikratie zurück? Wir berücksichtigen zwei Posten, deren Verbindung zu ihr direkt und messbar ist, und jeweils zwei Annahmen.
+
+| Posten | Niedrige Annahme | Hohe Annahme |
+| --- | --- | --- |
+| Ministerkabinette | 90 Mio. € | 260 Mio. € |
+| Direkte Parteienfinanzierung | 54 Mio. € | 65 Mio. € |
+| **Insgesamt** | **144 Mio. €** | **325 Mio. €** |
+| **Pro Einwohner und Jahr** | **12 €** | **27 €** |
+| **Pro Einwohner, über fünf Jahre** | **61 €** | **137 €** |
+
+Die Berechnungen:
+
+- **Kabinette, niedrige Annahme**: Alle Regierungen unternehmen die 2025 von der föderalen Ebene angekündigte Anstrengung, also 30 % der 300 Millionen Euro.
+- **Kabinette, hohe Annahme**: Jeder Minister behält 5 politische Mitarbeiter, wie in Dänemark. Das ergibt 54 × 5 = 270 Personen; bei den derzeitigen Durchschnittskosten von etwa 150.000 Euro pro Mitglied (300 Millionen für 2.000 Personen) würden die Ausgaben auf 40 Millionen statt 300 fallen.
+- **Parteienfinanzierung**: die Ausgaben pro Einwohner auf das deutsche Niveau (2,7 Euro, also 32 Millionen statt 86,5) oder das niederländische Niveau (1,8 Euro, also 21 Millionen) zurückführen.
+- **Pro Einwohner**: Gesamtbetrag geteilt durch 11.867.634 Einwohner; über fünf Jahre, die Dauer einer Legislaturperiode.
+
+Drei Anmerkungen zu dieser Berechnung:
+
+- **Die hohe Annahme ist eine Bruttoeinsparung.** Würden die Kabinette schrumpfen, fiele ein Teil ihrer Arbeit an die Verwaltung zurück, die man verstärken müsste. Die Nettoeinsparung wäre geringer.
+- **Wir lassen mehrere strittige Posten beiseite**: die 84 Millionen Euro für parlamentarische Mitarbeiter, die von den Parteien genutzt werden (die Forscher fordern, sie sichtbar zu machen, nicht sie abzuschaffen), den Senat, dessen Mitglieder sämtlich nicht direkt gewählt sind und dessen Abschaffung die föderale Mehrheit für 2029 plant (41,75 Millionen Euro im Jahr 2026)[^lalibre-parlements], und die Zahl der Versammlungen, die zum Föderalismus gehört.
+- **Der Betrag ist real, aber er ruiniert das Land nicht.** Mit 12 bis 27 Euro pro Einwohner und Jahr bleiben die haushaltsmäßigen Mehrkosten der Partikratie begrenzt. Eine Kritik, die sich auf die Euros beschränkte, würde das Wesentliche verfehlen: Ihre Hauptkosten liegen darin, was das öffentliche Geld kauft oder eben nicht kauft.
+
+## 4. Die versteckten Kosten, die sich nicht beziffern lassen
+
+Die folgenden Kosten tauchen in keinem Haushalt auf, und wir geben ihnen keinen Preis. Dabei sind sie die schwersten, weil sie das betreffen, was das öffentliche Geld zu erreichen erlaubt.
+
+### Ein Parlament, das für Beratung bezahlt wird
+
+Jeder Einwohner zahlt etwa 49 Euro pro Jahr für Versammlungen, deren Mitglieder fast immer wie ihre Fraktion abstimmen: in 99,06 % der Fälle während der Legislaturperiode 1991-1995, laut Lieven De Winter, was die belgischen Abgeordneten zu ungefähr den diszipliniertesten bekannten machte[^dewinter-49]. Das Programm der Legislaturperiode wird durch das zwischen den Parteivorsitzenden ausgehandelte Regierungsabkommen festgelegt, und entschieden wird im Kern oder im Konklave (siehe [Was die Partikratie mit der Demokratie macht](/de/evaluer/democratie/)).
+
+Das Bild des Abgeordneten als „Stimmvieh“ wird einem Teil seiner Arbeit allerdings nicht gerecht. In der Sitzungsperiode 2024-2025 haben die föderalen Abgeordneten 6.381 schriftliche Fragen, 4.328 mündliche Fragen im Ausschuss und 926 in der Plenarsitzung gestellt; die Kammer hat 41 von der Regierung eingebrachte Gesetzentwürfe angenommen, aber auch 27 von Abgeordneten eingebrachte Gesetzesvorschläge[^chambre-stats]. Die Kontrolle ist real. Was der Bürger bezahlt, ohne es zu bekommen, ist die Beratung: eine Abstimmung, bei der die in der Sitzung ausgetauschten Argumente das Ergebnis ändern könnten. Das sind die wichtigsten versteckten Kosten der Partikratie, und sie stehen in keinem Haushalt.
+
+### Eine durch die Kabinette verdoppelte Verwaltung
+
+Der Staat bezahlt die Vorbereitung der Entscheidungen zweimal: einmal durch die Verwaltung, ein zweites Mal durch die Kabinette, die einen Teil der Arbeit an ihrer Stelle erledigen und mit ihrem Minister verschwinden. Die Copernicus-Reform sollte dieser Verdoppelung 1999 ein Ende setzen; das Centre Jean Gol stellt 2021 fest, dass die Größe der Kabinette nicht abgenommen hat und dass ehemalige Kabinettsmitglieder oft an die Spitze der Verwaltungen ernannt wurden[^cjg]. Der Schaden geht über die Rechnung hinaus: Das in den Kabinetten aufgebaute Fachwissen geht bei jedem Regierungswechsel verloren, und die Verwaltung, der die wichtigsten Akten entzogen werden, zieht die besten Kräfte weniger an. Diese zweite Wirkung ist plausibel, wurde aber unseres Wissens in Belgien nicht gemessen.
+
+### Monate ohne Regierung
+
+Die Regierungsbildungen spielen sich zwischen Parteien ab, und sie dauern: 541 Tage auf föderaler Ebene 2010-2011, 494 in den Jahren 2019-2020, 239 in den Jahren 2024-2025[^chambre-gouvernements] (siehe [Die Regierungsbildung](/de/comprendre/mecanismes/formation-des-gouvernements/)). In dieser Zeit kann eine Regierung, die nur die laufenden Geschäfte erledigt, weder eine Reform in Angriff nehmen noch einen vollständigen Haushalt verabschieden.
+
+Die Region Brüssel-Hauptstadt liefert das teuerste Beispiel. Ende Januar 2026 hatte sie 600 Tage ohne vollwertige Regierung und ohne Haushalt verbracht. Ihre konsolidierte Schuld hatte sich zwischen 2016 und 2024 mehr als verdreifacht, auf 15,65 Milliarden Euro, und sie stieg weiter um etwa 100 Millionen Euro pro Monat. Ihre Zinslasten waren von 91 Millionen Euro im Jahr 2016 auf 399 Millionen im Jahr 2024 gestiegen, und Standard & Poor's hatte ihre Note im Juni 2025 von A+ auf A herabgesetzt[^lalibre-bxl]. In *La Libre Belgique* wurde dieses Fehlen einer Regierung als „äußerst problematisch für die Haushaltsführung der Region“ bezeichnet[^lalibre-note]. Umgekehrt wurden, als S&P die Note im März 2026 bestätigte, die Regierungsbildung und ihr Pfad zurück zum Haushaltsausgleich von der Agentur „sehr positiv aufgenommen“, so die Region[^be-brussels]. Die Brüsseler Schuld stammt nicht aus der politischen Krise, denn sie geht ihr voraus. Aber zwanzig Monate lang konnte keine vollwertige Regierung ihre Korrektur in Angriff nehmen.
+
+### Nach Zugehörigkeit vergebene Posten
+
+Die Studie der UCLouvain zählt 9.580 Verwaltungsratsmitglieder von Interkommunalen[^belga-hindriks]. Ein großer Teil der Mandate in diesen Strukturen wird zwischen Parteien verteilt: In der Wallonie zum Beispiel werden die Delegierten der Gemeinden in den Generalversammlungen der Interkommunalen nach dem Verhältnis der Zusammensetzung der Gemeinderäte bestimmt[^uvcw-delegues]. Die Kosten dieser Verteilung lassen sich nicht nur in Gehältern messen: Sie messen sich an verdrängter Kompetenz und geschwächter Kontrolle. Die Publifin-Affäre hat das auf extreme Weise gezeigt. Ende 2016 erfuhr man, dass Sektorausschüsse der Lütticher Interkommunale, die laut *Le Vif* dazu dienten, „Gewählte zu vergüten, die ihrer Partei Dienste leisten oder geleistet haben“, an 24 lokale Mandatare Vergütungen gezahlt hatten, die bei manchen 100.000 Euro überstiegen; einer von ihnen hatte 67.198 Euro erhalten, obwohl er nur an einer einzigen Sitzung teilgenommen hatte[^lalibre-publifin]. Siehe [Fallstudien](/de/evaluer/etudes-de-cas/).
+
+## Was man festhalten sollte
+
+Die Partikratie hat messbare Haushaltskosten in der Größenordnung von 12 bis 27 Euro pro Einwohner und Jahr, konzentriert auf die Ministerkabinette und die Parteienfinanzierung. Das ist nicht der Kern des Problems. Der belgische Bürger bezahlt zahlreiche Parlamente, die kontrollieren, aber wenig beraten, eine durch parteigebundene Teams verdoppelte Verwaltung und Zeiten ohne Regierung, deren Rechnung später kommt. Die Reformen, die diese Kosten senken würden, sind bekannt: gedeckelte und öffentliche Kabinette, eine an die Nachbarländer angeglichene und von einem unabhängigen Organ kontrollierte Parteienfinanzierung, parlamentarische Mitarbeiter, die in die Parteienfinanzierung eingerechnet werden. Siehe [Die möglichen Reformen](/de/agir/reformes/).
+
+[^statbel]: „Belgium's population tops 11.8 million, driven by migration“, Belga News Agency, Zahlen von Statbel zum 1. Januar 2026, [belganewsagency.eu](https://www.belganewsagency.eu/belgiums-population-tops-118-million-driven-by-migration).
+
+[^lalibre-parlements]: A. Clevers, S. Tassin, J. Hermans und A. de Marneffe, „Le coût des parlements en Belgique dépasse le demi-milliard d'euros en 2026“, *La Libre Belgique*, 12. März 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/).
+
+[^vrt-matthijs]: VRT NWS, Artikel vom 22. Mai 2019 über die Kosten der belgischen Demokratie, Zahlen von Professor Herman Matthijs (UGent und VUB), [vrt.be](https://www.vrt.be/vrtnws/fr/2019/05/22/combien-coute-notre-democratie-est-ce-beaucoup-ou-peu-par-rapp/).
+
+[^hindriks]: J. Hindriks und A. Lamfalussy, „Fédéralisme belge en chiffres. Partie 1 : la densité politique“, LIDAM Discussion Paper CORE 2024/20, UCLouvain, 2024, [ideas.repec.org](https://ideas.repec.org/p/cor/louvco/2024020.html).
+
+[^bt-hindriks]: L. Walker, „'Political headache': Belgium has excessive number of MPs, study shows“, *The Brussels Times*, 16. Juni 2024, [brusselstimes.com](https://www.brusselstimes.com/politics/1095108/political-headache-belgium-has-excessive-number-of-mps-study-shows/).
+
+[^belga-hindriks]: „Far more political staff in French-speaking Belgium than in Flanders“, Belga News Agency, Juni 2024, [belganewsagency.eu](https://www.belganewsagency.eu/far-more-political-staff-in-french-speaking-belgium-than-in-flanders).
+
+[^lalibre-hindriks]: B. d'Otreppe, Artikel über die Studie von J. Hindriks und A. Lamfalussy („Plus de ministres, de parlementaires, de cabinettards et de dépenses en Wallonie : la machinerie politique est bien plus lourde qu'en Flandre“), *La Libre Belgique*, 14. Juni 2024, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2024/06/14/plus-de-ministres-de-parlementaires-de-cabinettards-et-de-depenses-en-wallonie-la-machinerie-politique-est-bien-plus-lourde-quen-flandre-CLC55EF5IVBZLD6GGAQJZFYJKU/).
+
+[^bt-cabinets]: „Changing the course: Belgian government to reduce ministerial cabinet expenses by 30%“, *The Brussels Times*, 14. Februar 2025, [brusselstimes.com](https://www.brusselstimes.com/1444064/changing-the-course-belgian-government-to-reduce-ministerial-cabinet-expenses-by-30).
+
+[^bt-2025]: „Political parties receive €3 million more in annual subsidies in 2025“, *The Brussels Times*, 18. Juli 2026, [brusselstimes.com](https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025).
+
+[^belga-index]: „Belgian parliaments freeze party funding indexation for 2025“, Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/belgian-parliaments-freeze-party-funding-indexation-for-2025).
+
+[^bt-staff]: L. Taylor, „Belgian parties using parliamentary staff to increase public funding by €84 million“, *The Brussels Times*, 27. Oktober 2022, nach einer von *Knack* veröffentlichten Studie von B. Maddens, G. Vanden Eynde und J. Smulders (KU Leuven), [brusselstimes.com](https://brusselstimes.com/312711/belgian-parties-using-parliamentary-staff-to-increase-public-funding-by-e84-million).
+
+[^bt-2022]: L. Taylor, „Belgian political parties are richer now than ever, says study“, *The Brussels Times*, 27. Juli 2022, nach *De Standaard*, [brusselstimes.com](https://www.brusselstimes.com/262606/belgian-political-parties-are-richer-now-than-ever-says-study).
+
+[^lalibre-electeurs]: „L'augmentation du nombre d'électeurs a enrichi les partis politiques de dizaines de millions“, *La Libre Belgique* (Belga), 28. Juli 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/07/28/laugmentation-du-nombre-delecteurs-a-enrichi-les-partis-politiques-de-dizaines-de-millions-SHC64NTZCFDX5DBXIRS7R3AYJU/).
+
+[^nl-sg]: Rijksoverheid, Begründung zum Haushalt 2026 der Generalstaaten (Kapitel IIA, Staten-Generaal), Gesamtausgaben von 288.241.000 Euro, [rijksfinancien.nl](https://www.rijksfinancien.nl/index%2Ephp/memorie-van-toelichting/2026/OWB/IIA).
+
+[^bundestag]: „Haushalt 2026: Etat des Deutschen Bundestages beschlossen“, *Bundestagsnachrichten* (hib 610/2025), 12. November 2025, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1126500).
+
+[^senat-pp]: Senat (Frankreich), Rechtsausschuss, „L'essentiel sur… le projet de loi de finances pour 2026, mission Pouvoirs publics“, 19. November 2025: Dotationen von 607,65 Millionen Euro für die Nationalversammlung und 353,47 Millionen für den Senat, [senat.fr](https://www.senat.fr/rap/a25-145-10/a25-145-10-syn.pdf).
+
+[^cbs]: Centraal Bureau voor de Statistiek, Tabelle „Bevolking; kerncijfers“, [cbs.nl](https://www.cbs.nl/nl-nl/cijfers/detail/85496NED).
+
+[^insee]: H. Thélot, „Bilan démographique 2025“, *Insee Première*, Nr. 2087, Januar 2026, [insee.fr](https://www.insee.fr/fr/statistiques/fichier/8719824/ip2087.pdf).
+
+[^eurostat]: Eurostat, „EU population increases for the 4th consecutive year“, 11. Juli 2025, [ec.europa.eu](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250711-1).
+
+[^de-partis]: „2,8 Prozent mehr für die staatliche Parteienfinanzierung“, *Bundestagsnachrichten* (hib 184/2025), 28. Mai 2025: absolute Obergrenze von 225.383.763 Euro für 2025, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1077396).
+
+[^nl-partis]: Rijksoverheid, „Giften en subsidies politieke partijen“, [rijksoverheid.nl](https://www.rijksoverheid.nl/onderwerpen/democratie/rol-politieke-partijen/giften-en-subsidies-politieke-partijen).
+
+[^fr-partis]: Dekret Nr. 2025-893 vom 4. September 2025 zur Anwendung der Artikel 8, 9 und 9-1 des Gesetzes Nr. 88-227 vom 11. März 1988: staatliche Hilfe von 64.146.631,10 Euro für 2025, Beträge aufgelistet von É. Landot, Blog Landot & associés, 8. September 2025, [blog.landot-avocats.net](https://blog.landot-avocats.net/2025/09/08/financement-des-partis-et-groupements-politiques-voici-les-montants-2025-64-me-et-la-ventilation-correspondante/).
+
+[^de-fondations]: *Bundestagsnachrichten* (hib 732/2023), 11. Oktober 2023, zum Gesetzentwurf über die Finanzierung politischer Stiftungen: Bundesfinanzierung von etwa 697 Millionen Euro im Jahr 2023, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-970990).
+
+[^lalibre-cabinets]: A. de Marneffe, „En France, quand on dit qu'un ministre a 80 cabinettards, ils hallucinent“, *La Libre Belgique*, 30. Mai 2022, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2022/05/30/en-france-quand-on-dit-quun-ministre-a-80-cabinettards-ils-hallucinent-WPWVAIDRAFFEHLZ3U6IR6IDVWI/).
+
+[^bb-pa]: W. Boonstra, „De hulpjes van de minister“, *Binnenlands Bestuur*, 8. Dezember 2023, [binnenlandsbestuur.nl](https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/de-hulpjes-van-de-minister).
+
+[^dewinter-49]: L. De Winter, „Partitocracy (Anatomy and pathologies)“, in P. Baudewyns u. a. (Hrsg.), *The Winter of Democracy: Partitocracy in Belgium*, Presses universitaires de Louvain, 2022, S. 49. [Auszug frei zugänglich](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^chambre-stats]: Kammer der Volksvertreter, „Chiffres 2025“, Statistik der Sitzungsperiode vom 8. Oktober 2024 bis 13. Oktober 2025, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/publications/annualreport/chiffres2025_fr.pdf).
+
+[^cjg]: H. Vleminckx, „Le ‚spoil system‘ pour renforcer l'efficacité de l'action gouvernementale en Belgique“, *Les analyses du CJG*, Centre Jean Gol, 2021, S. 5-6 und 10, [cjg.be](https://www.cjg.be/wp-content/uploads/2022/10/CJG-ANALYSE-Spoil.pdf).
+
+[^chambre-gouvernements]: Kammer der Volksvertreter, Infoblatt „Les gouvernements belges“ (2025), [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf), und Berechnungen der Seite anhand der Wahldaten.
+
+[^lalibre-bxl]: A. de Marneffe, „Les 10 chiffres qui montrent l'état préoccupant de la Région bruxelloise“, *La Libre Belgique*, 22. Januar 2026, [lalibre.be](https://www.lalibre.be/belgique/societe/2026/01/22/bruxelles-en-crise-les-10-chiffres-qui-devraient-pousser-les-partis-bruxellois-a-enfin-former-un-gouvernement-WNWPCTCYSBGIPJCCTFR2OLVJ5U/).
+
+[^lalibre-note]: M. Bordier, „Il y a un risque d'économies plus aveugles et de hausse d'impôts à Bruxelles“, *La Libre Belgique*, 13. Juni 2025, [lalibre.be](https://www.lalibre.be/economie/conjoncture/2025/06/13/comment-la-note-de-la-region-bruxelloise-peut-elle-impacter-les-bruxellois-il-y-a-un-risque-deconomies-plus-aveugles-et-de-hausse-dimpots-OOFONMZD35DO5KYVWHZIR6B7AY/).
+
+[^be-brussels]: Region Brüssel-Hauptstadt, „Notation financière de la Région de Bruxelles-Capitale“, [be.brussels](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/notation-financiere-de-la-region-de-bruxelles-capitale).
+
+[^uvcw-delegues]: Union des Villes et Communes de Wallonie, Artikel über die Bestimmung der Gemeindedelegierten in den Generalversammlungen der Interkommunalen, 13. Dezember 2018, [uvcw.be](https://uvcw.be/intercommunalite/actus/art-2169).
+
+[^lalibre-publifin]: „Découvrez les folles rémunérations touchées par les mandataires de Publifin“, *La Libre Belgique* (mit Belga), 22. Dezember 2016, nach *Le Vif*, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/decouvrez-les-folles-remunerations-touchees-par-les-mandataires-de-publifin-585bb9fbcd7014981b3f8512).

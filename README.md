@@ -22,8 +22,8 @@ src/content/docs/   pages du site (Markdown et MDX)
 src/data/           données des graphiques, avec leurs sources
 src/components/     graphiques (barres, haltères), chiffres clés, info-bulles
 src/styles/         styles du site et des graphiques
-src/plugins/        typographie française (espaces insécables), notes en néerlandais et liens
-src/lib/            liens et langue de la page (fr/nl)
+src/plugins/        typographie française (espaces insécables), notes en néerlandais et en allemand, liens
+src/lib/            liens et langue de la page (fr/nl/de)
 scripts/            vérification des liens, bibliographie, images
 public/             favicon et image de partage
 ```
@@ -63,6 +63,16 @@ Le site existe aussi en néerlandais, sous `/nl/` (sélecteur de langue et balis
 - Les références des notes gardent leur titre d'origine ; les citations françaises sont traduites dans le texte.
 - La bibliographie néerlandaise (`nl/outils/bibliographie.md`) n'est pas générée par le script : après l'ajout d'une source, reportez-la à la main.
 - Le menu latéral est traduit dans `astro.config.mjs` (`translations`).
+
+## Version allemande
+
+Le site existe aussi en allemand, sous `/de/`, sur le même modèle que la version néerlandaise.
+
+- Les pages allemandes sont dans `src/content/docs/de/`, avec les mêmes noms de fichiers que les pages françaises.
+- Les liens internes allemands commencent par `/de/` : `/de/evaluer/these/`.
+- Les textes des graphiques sont dans `src/data/donnees-de.ts`, qui reprend lui aussi les chiffres de `src/data/donnees.ts`.
+- La terminologie suit l'usage de la Communauté germanophone quand il existe (Kammer, Parlament der DG, Bürgerdialog).
+- La bibliographie allemande (`de/outils/bibliographie.md`) n'est pas générée par le script : après l'ajout d'une source, reportez-la à la main, comme pour le néerlandais.
 
 ## Déploiement
 

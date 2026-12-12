@@ -34,7 +34,7 @@ MOIS = {m:i for i,m in enumerate(['janvier','février','mars','avril','mai','jui
 
 refs = collections.OrderedDict()
 for f in sorted(glob.glob(ROOT + '/src/content/docs/**/*.md*', recursive=True)):
-    if 'bibliographie' in f or '/docs/nl/' in f: continue  # pages françaises seulement
+    if 'bibliographie' in f or '/docs/nl/' in f or '/docs/de/' in f: continue  # pages françaises seulement
     for line in open(f, encoding='utf-8'):
         m = re.match(r'^\[\^([^\]]+)\]:\s*(.*)$', line.rstrip('\n'))
         if not m: continue
