@@ -1,0 +1,91 @@
+---
+title: Lists and voting
+description: "How parties decide who gets elected: list order, the list vote, the transfer effect, substitutes and ‘locomotive’ candidates. What preference votes really count for, and the reforms under way."
+---
+
+import BarChart from '../../../../../components/BarChart.astro';
+import { votePreference } from '../../../../../data/donnees-en';
+
+:::note[In brief]
+Belgian voters can vote for individual candidates, and they do so more and more. But at regional, federal and European level, the list order set by the party almost always decides who is elected: between 2009 and 2014, only 4 to 7% of those elected got ahead of that order. The system of substitutes also lets parties bring into Parliament people whom voters did not put first.
+:::
+
+## How seats are allocated
+
+Take the election of the Chamber of Representatives. The country is divided into eleven constituencies (the provinces and Brussels-Capital). In each, only lists that win at least 5% of the valid votes take part in the allocation, and seats are shared between lists using the D’Hondt method. Voting is compulsory[^chambre-fiche].
+
+Voters have two ways of casting a valid vote for a list[^jeminforme]:
+
+- **a list vote** (*vote en case de tête*, literally “in the box at the top”): they endorse the list as the party drew it up, in the order the party chose;
+- **a vote for one or more candidates** on that same list (full candidates, substitutes, or both): they cast preference votes.
+
+A ballot that spreads its votes across several lists is void. A voter who ticks both the list box and candidates on the same list has the list vote ignored: only the preference votes count[^jeminforme].
+
+## The transfer effect: when the list vote chooses who is elected
+
+Once the number of seats won by a list is known, the elected candidates must be designated. Each list has an “eligibility quota” (*chiffre d’éligibilité*): its number of votes divided by the number of seats won plus one. A candidate is elected on reaching this quota. To reach it, candidates count their own preference votes plus a share of the list votes: **half of these list votes** is distributed to candidates **in list order**, to the first until they reach the quota, then the surplus to the next, and so on[^chambre-fiche]. This is called the **transfer effect** (*effet dévolutif*) of the list vote.
+
+Before 2000, all list votes were distributed in this way; that year the federal legislature halved the share[^rapport-wallon]. But the effect remains massive: candidates placed at the top by the party benefit from a reservoir of votes that their rivals lower down do not have.
+
+## What preference votes really count for
+
+Voters have got into the habit of voting for individuals:
+
+<BarChart {...votePreference} max={100} />
+
+Yet at regional, federal and European level these votes rarely change the outcome. A report produced by five universities for Wallonia calculated that in the elections from 2009 to 2014, only **4 to 7% of elected candidates** won their seat by getting ahead of the list order. In the municipal elections from 2012 to 2024, the proportion was in another league: 42 to 49%, depending on the Region and the election[^rapport-wallon-22].
+
+| Elections | Share of those elected who got ahead of the list order |
+| --- | --- |
+| Regional, federal and European (2009-2014) | 4 to 7% |
+| Municipal, Wallonia (2012, 2018, 2024) | 43.2%, 48.7%, 49.1% |
+| Municipal, Flanders (2012, 2018, 2024) | 44.3%, 42.2%, 45.1% |
+| Municipal, Brussels (2012, 2018, 2024) | 42.0%, 45.3%, 43.1% |
+
+*Source: university report of October 2025, pp. 21-22[^rapport-wallon-22].*
+
+In other words, where laws and budgets are decided, it is first and foremost the party that chooses who is elected. Voters can correct that choice at the margins; they rarely do so successfully.
+
+## Substitutes and stepping down
+
+For the election of the Chamber, as for several regional parliaments, the lists include full candidates and substitute candidates (*suppléants*)[^jeminforme]. Substitutes replace elected members who give up their seat, for instance because they become ministers or prefer another office. Their ranking, too, depends on preference votes and on a share of list votes distributed according to the order set by the party: this was, for example, the rule adopted in Brussels in 2018 to designate substitutes from among the candidates not elected[^bx1-suppleants].
+
+This mechanism opens the door to **“locomotive” candidacies**: well-known figures stand to pull votes towards the list, with no intention of taking up their seat. In 2009, *La Libre Belgique* noted that Joëlle Milquet and Filip Dewinter had each been elected five times to assemblies in which they had never sat, and that 219 different members had been sworn in to the Chamber between 2003 and 2007 for 150 seats; in some assemblies, more than 30% of the members were substitutes[^lalibre-2009]. Before the 2024 election, the research centre CRISP counted that about one outgoing MP or minister in five was standing at a different level from the one where they sat, and noted the presence of locomotive candidates expected to step down, such as Guy Verhofstadt, placed as the last substitute on a European list[^crisp-2024].
+
+The result is simple: some MPs are not the ones voters put first, but the ones the party placed just behind.
+
+## Reforms: what has changed and what is blocked
+
+The system is moving, level by level and Region by Region:
+
+- **Walloon municipalities and provinces.** A decree of 9 March 2017 abolished the transfer effect entirely from the 2018 elections onwards. The German-speaking Community kept the old system for its nine municipalities[^rapport-wallon].
+- **Flemish municipalities.** Since 2024, the list vote no longer has any influence on who is elected, and the mayor is in principle the candidate with the most preference votes in the largest group of the majority. Compulsory voting was abolished for these elections[^vlaanderen].
+- **Brussels Parliament.** In March 2018, the relevant committee approved the abolition of separate lists of substitutes for regional elections, but rejected proposals to abolish the transfer effect[^bx1-suppleants].
+- **Walloon Parliament.** The abolition of substitutes, announced for the 2019-2024 parliament, had still not happened in 2023. A regional electoral reform requires a two-thirds majority. *La Libre Belgique* noted in 2023 that abolishing substitutes “takes away from the parties control over who gets a seat”[^dh-2022] [^lalibre-2023].
+- **Chamber.** In November 2025, Open Vld MPs tabled a bill to abolish the transfer effect of the list vote in federal elections[^56k1169].
+
+These reforms have their critics. When the Walloon majority was considering abolishing the transfer effect in regional elections in 2018, CRISP warned of a risk of “starification”: lists reduced to a few well-known names, at the expense of less high-profile candidates[^dh-2018]. The debate is presented in detail in [Reforms](/en/agir/reformes/).
+
+[^chambre-fiche]: Chamber of Representatives, fact sheet “Élection”, version of 1 June 2024, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_09_00.pdf).
+
+[^jeminforme]: Infor Jeunes, “Élections législatives : vote valable”, *Je m’informe*, 2024, [jeminforme.be](https://www.jeminforme.be/elections-legislatives-vote-valable).
+
+[^rapport-wallon]: J. Dodeigne et al., *Analyse longitudinale des effets des réformes électorales en Wallonie (2012-2024)*, university report no. 2 (UNamur, ULB, UCLouvain, UMons, ULiège), October 2025, [unamur.be](https://unamur.be/media/4886).
+
+[^rapport-wallon-22]: J. Dodeigne et al., op. cit., pp. 21-22 (table 6). For regional, federal and European elections, these are the authors’ calculations from official data.
+
+[^bx1-suppleants]: “Le Parlement bruxellois approuve la suppression de la liste des suppléants aux élections régionales”, BX1, 5 March 2018, [bx1.be](https://bx1.be/news/parlement-bruxellois-approuve-suppression-de-liste-suppleants-aux-elections-regionales/).
+
+[^lalibre-2009]: “Siéger comme élu ? Non merci”, *La Libre Belgique*, 4 July 2009, [lalibre.be](https://www.lalibre.be/belgique/2009/07/04/sieger-comme-elu-non-merci-WCCCW4GTAJFENESVYPEPTGPAOM/).
+
+[^crisp-2024]: C. Istasse, “9 juin 2024 : à quel scrutin se présentent les parlementaires et ministres sortants ?”, *Les @nalyses du CRISP en ligne*, 7 June 2024, [crisp.be](https://crisp.be/crisp/wp-content/uploads/analyses/AL2024-15.pdf).
+
+[^vlaanderen]: Flemish government, “Lokale verkiezingen 2024: wat is er nieuw?”, [vlaanderen.be](https://www.vlaanderen.be/vlaanderen-kiest/lokale-verkiezingen-2024-wat-is-er-nieuw).
+
+[^dh-2022]: M. Bechet, “Des élections régionales plus transparentes et sans suppléants”, *La DH*, 10 February 2022, [dhnet.be](https://www.dhnet.be/actu/belgique/2022/02/10/des-elections-regionales-plus-transparentes-et-sans-suppleants-2MTJ3T6TBJEJDA7IQNJ5EJ6LZA/).
+
+[^lalibre-2023]: “Le gouvernement wallon patine sur son projet de réforme électorale”, *La Libre Belgique*, 22 March 2023, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2023/03/22/le-gouvernement-wallon-patine-sur-son-projet-de-reforme-electorale-GDRJ4L6NTVE4JLFBE7MM5PSSLA/). Quotation translated from the French.
+
+[^56k1169]: Chamber of Representatives, bill 56K1169, tabled on 14 November 2025, [dekamer.be](https://www.dekamer.be/FLWB/html/56/F/56K1169.html).
+
+[^dh-2018]: “Voici les nouvelles règles du scrutin électoral wallon”, *La DH*, 8 February 2018, [dhnet.be](https://www.dhnet.be/actu/belgique/2018/02/08/voici-les-nouvelles-regles-du-scrutin-electoral-wallon-PSLCH6QDWNCWBOL65E4CUOPL5Q/).
