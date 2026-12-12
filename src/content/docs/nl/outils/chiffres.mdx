@@ -1,0 +1,85 @@
+---
+title: De cijfers
+description: "De kerngegevens van de Belgische particratie in grafieken en tabellen, met hun bronnen: regeringsvormingen, kabinetten, partijgeld, kostprijs per inwoner in vergelijking met de buurlanden, interne verkiezingen, leden, vertrouwen en opkomst."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import DumbbellChart from '../../../../components/DumbbellChart.astro';
+import {
+  formations,
+  cabinets,
+  fondsPropres2021,
+  adherents,
+  confianceFlandre,
+  participationFlandre,
+  presidents,
+  eiu2025,
+  votePreference,
+  parlementsParHabitant,
+  partisParHabitant,
+} from '../../../../data/donnees-nl';
+
+Elke grafiek kan worden gelezen door met de muis over de balken te gaan of met het toetsenbord (Tab-toets), en de gegevens zijn net eronder als tabel beschikbaar. De bronnen staan onder elke figuur. De cijfers zijn verzameld in één bestand van de broncode, `src/data/donnees.ts` (de Nederlandse teksten staan in `src/data/donnees-nl.ts`), zodat ze gemakkelijk gecontroleerd en bijgewerkt kunnen worden.
+
+## Een regering vormen
+
+Na elke federale verkiezing zijn het de partijvoorzitters die over de coalitie, het programma en de verdeling van de posten onderhandelen. De duur van die onderhandelingen zegt iets over het gewicht van de partijen: intussen wordt het land bestuurd door een regering in lopende zaken en wacht het verkozen parlement. Zie [De regeringsvorming](/nl/comprendre/mecanismes/formation-des-gouvernements/).
+
+<BarChart {...formations} />
+
+Op regionaal niveau duurde de vorming van de Brusselse regering na de verkiezingen van juni 2024 613 dagen, de langste uit de Belgische geschiedenis[^1].
+
+## De verkozenen kiezen
+
+De kiezers stemmen steeds vaker op kandidaten in plaats van op een volledige lijst. Maar het systeem van zetelverdeling (lijstvolgorde, devolutieve kracht van de lijststem, opvolgers) beperkt het effect van die stemmen op regionaal en federaal niveau sterk. Zie [De lijsten en de stemming](/nl/comprendre/mecanismes/listes-et-vote/).
+
+<BarChart {...votePreference} max={100} />
+
+## Het geld van de partijen
+
+De partijen leven grotendeels van overheidsgeld: ongeveer drie vierde van hun inkomsten komt uit de dotaties[^2]. Ze hebben aanzienlijke reserves opgebouwd. Zie [De partijfinanciering](/nl/comprendre/mecanismes/financement/).
+
+<BarChart {...fondsPropres2021} />
+
+## De ministeriële kabinetten
+
+Elke minister omringt zich met een kabinet van medewerkers die hij en zijn partij kiezen, vaak talrijker dan elders in Europa. Zie [De kabinetten en de benoemingen](/nl/comprendre/mecanismes/cabinets-et-nominations/).
+
+<BarChart {...cabinets} />
+
+## Wat de politieke machine kost
+
+Per inwoner kosten de Belgische parlementen en de overheidsfinanciering van de partijen duidelijk meer dan bij onze buren. De afbakening verschilt van land tot land: ze wordt onder elke grafiek gepreciseerd. Methode, raming van het vermijdbare deel en verborgen kosten: zie [Wat de particratie kost](/nl/evaluer/cout/).
+
+<BarChart {...parlementsParHabitant} />
+
+<BarChart {...partisParHabitant} />
+
+## De democratie binnen de partijen
+
+De partijvoorzitter is de centrale figuur van het systeem. Toch neemt zijn verkiezing door de leden vaak de vorm aan van een plebisciet zonder tegenkandidaat. Zie [De spelers](/nl/comprendre/acteurs/).
+
+<BarChart {...presidents} max={100} />
+
+<DumbbellChart {...adherents} />
+
+## Vertrouwen en opkomst
+
+<BarChart {...confianceFlandre} max={100} />
+
+In Vlaanderen deed het einde van de opkomstplicht bij de lokale verkiezingen van 2024 de opkomst dalen tot 63,5%[^3]. De verschillen tussen sociale groepen tonen wie het meest van de stembus wegblijft wanneer stemmen facultatief wordt.
+
+<BarChart {...participationFlandre} max={100} />
+
+## België in de internationale rangschikkingen
+
+<BarChart {...eiu2025} max={10} />
+
+België krijgt een bijna perfecte score voor de regelmatigheid van zijn verkiezingen, maar een middelmatige score voor de politieke participatie van de burgers. Dat is precies de diagnose van deze site: het probleem is niet de verkiezing, maar wat er tussen twee verkiezingen gebeurt. Zie [De stelling](/nl/evaluer/these/).
+
+[^1]: J.-P. Nassaux, “Un gouvernement bruxellois après 613 jours ? Non, peut-être !”, *Les @nalyses du CRISP en ligne*, 6 maart 2026, [crisp.be](https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf).
+
+[^2]: M. Wilquin, “Comment fonctionnent les dotations des partis politiques ?”, RTBF, 11 februari 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+[^3]: Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, april 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).
+
