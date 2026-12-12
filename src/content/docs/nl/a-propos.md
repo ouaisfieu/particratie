@@ -56,7 +56,7 @@ Deze site werd geschreven met de hulp van een artificiële-intelligentietool (Cl
 
 De code en de teksten van de site zijn openbaar, op [GitHub](https://github.com/ouaisfieu/particratie).
 
-- **Een fout melden**: onderaan elke pagina staat een link “Pagina bewerken”, die de brontekst opent. U kunt daar een correctie voorstellen, of [een ticket openen](https://github.com/ouaisfieu/particratie/issues) met vermelding van de pagina, de fout en, indien mogelijk, een bron.
+- **Een fout melden**: onderaan elke pagina staat een link “Bewerk pagina”, die de brontekst opent. U kunt daar een correctie voorstellen, of [een ticket openen](https://github.com/ouaisfieu/particratie/issues) met vermelding van de pagina, de fout en, indien mogelijk, een bron.
 - **Een aanvulling voorstellen**: nieuwe bronnen, nieuwe voorbeelden of recentere gegevens zijn welkom, op voorwaarde dat ze met een bron worden gestaafd.
 
 ## Licentie

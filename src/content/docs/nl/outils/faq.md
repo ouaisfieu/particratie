@@ -69,7 +69,7 @@ Nee, en hij zegt het ook. Hij verdedigt een stelling: de particratie is een reë
 
 ## Ik heb een fout gevonden. Hoe meld ik die?
 
-Onderaan elke pagina staat een link “Pagina bewerken”, die de brontekst op GitHub opent. U kunt daar een correctie voorstellen, of een ticket openen met vermelding van de pagina, de fout en, indien mogelijk, een bron. Zie [Over en methode](/nl/a-propos/#corrigeren-en-bijdragen).
+Onderaan elke pagina staat een link “Bewerk pagina”, die de brontekst op GitHub opent. U kunt daar een correctie voorstellen, of een ticket openen met vermelding van de pagina, de fout en, indien mogelijk, een bron. Zie [Over en methode](/nl/a-propos/#corrigeren-en-bijdragen).
 
 [^havaux]: P. Havaux, “Un collier pour les députés”, *Le Vif*, nr. 25, 20 juni 2019, p. 30-31, online kopie op [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/288624/3/mandatimperatif.pdf).
 
