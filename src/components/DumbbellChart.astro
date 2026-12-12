@@ -1,0 +1,147 @@
+---
+// Graphique « haltère » : deux valeurs par élément (avant / après) reliées par un
+// trait. Une seule teinte en deux nuances (claire puis foncée en mode clair,
+// l'inverse en mode sombre), légende explicite, variation en clair à droite,
+// infobulle au survol et au clavier, tableau des données toujours accessible.
+import type { Dumbbell, Source } from '../data/donnees';
+import { fmt, niceCeil, ticks, uid } from './viz-utils';
+import VizTooltip from './VizTooltip.astro';
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  data: Dumbbell[];
+  fromLabel: string;
+  toLabel: string;
+  unit?: string;
+  sources?: Source[];
+  note?: string;
+  max?: number;
+}
+
+const { title, subtitle, data, fromLabel, toLabel, unit = '', sources = [], note, max } =
+  Astro.props;
+const id = uid('haltere');
+const dataMax = Math.max(...data.flatMap((d) => [d.from, d.to]));
+const scaleMax = max ?? niceCeil(dataMax);
+const grid = ticks(scaleMax);
+const pct = (v: number) => `${Math.min(100, (v / scaleMax) * 100).toFixed(3)}%`;
+const change = (d: Dumbbell) => {
+  const c = ((d.to - d.from) / d.from) * 100;
+  return `${c > 0 ? '+' : '−'}${fmt(Math.abs(Math.round(c)))} %`;
+};
+const describe = (d: Dumbbell) =>
+  `${fromLabel} : ${fmt(d.from)}${unit}${d.fromNote ? ` (${d.fromNote})` : ''}. ` +
+  `${toLabel} : ${fmt(d.to)}${unit}${d.toNote ? ` (${d.toNote})` : ''}.`;
+---
+
+<figure class="viz not-content" aria-labelledby={`${id}-titre`}>
+  <figcaption class="viz-head">
+    <p class="viz-title" id={`${id}-titre`}>{title}</p>
+    {subtitle && <p class="viz-sub">{subtitle}</p>}
+  </figcaption>
+
+  <ul class="viz-legend" aria-hidden="true">
+    <li><span class="viz-swatch" style="--c: var(--viz-from)"></span>{fromLabel}</li>
+    <li><span class="viz-swatch" style="--c: var(--viz-to)"></span>{toLabel}</li>
+  </ul>
+
+  <div class="viz-plot viz-plot--db" role="list" aria-label={title}>
+    {
+      data.map((d) => {
+        const lo = Math.min(d.from, d.to);
+        const hi = Math.max(d.from, d.to);
+        return (
+          <div
+            class="viz-row viz-row--db"
+            role="listitem"
+            tabindex="0"
+            aria-label={`${d.label}. ${describe(d)} Variation : ${change(d)}.`}
+            data-viz-tip
+            data-tip-value={`${fmt(d.from)} → ${fmt(d.to)}${unit} (${change(d)})`}
+            data-tip-label={d.label}
+            data-tip-note={describe(d)}
+          >
+            <span class="viz-label" aria-hidden="true">{d.label}</span>
+            <span class="viz-track" aria-hidden="true">
+              {grid.slice(1).map((t) => (
+                <span class="viz-grid" style={`--x:${pct(t)}`} />
+              ))}
+              <span class="viz-db-line" style={`--a:${pct(lo)};--b:${pct(hi)}`} />
+              <span class="viz-dot viz-dot--from" style={`--x:${pct(d.from)}`} />
+              <span class="viz-dot viz-dot--to" style={`--x:${pct(d.to)}`} />
+            </span>
+            <span class="viz-change" aria-hidden="true">{change(d)}</span>
+          </div>
+        );
+      })
+    }
+    <div class="viz-axis viz-row--db" aria-hidden="true">
+      <span class="viz-label" />
+      <span class="viz-track viz-track--axis">
+        {grid.map((t) => (
+          <span class="viz-tick" style={`--x:${pct(t)}`}>
+            {fmt(t)}
+          </span>
+        ))}
+      </span>
+      <span class="viz-change" />
+    </div>
+  </div>
+
+  <details class="viz-table">
+    <summary>Voir les données sous forme de tableau</summary>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Élément</th>
+          <th scope="col">{fromLabel}</th>
+          <th scope="col">{toLabel}</th>
+          <th scope="col">Variation</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          data.map((d) => (
+            <tr>
+              <th scope="row">{d.label}</th>
+              <td class="num">
+                {fmt(d.from)}
+                {unit}
+                {d.fromNote && <span class="viz-cell-note">{d.fromNote}</span>}
+              </td>
+              <td class="num">
+                {fmt(d.to)}
+                {unit}
+                {d.toNote && <span class="viz-cell-note">{d.toNote}</span>}
+              </td>
+              <td class="num">{change(d)}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </details>
+
+  {
+    (sources.length > 0 || note) && (
+      <p class="viz-source">
+        {note && <span>{note} </span>}
+        {sources.length > 0 && (
+          <span>
+            {sources.length > 1 ? 'Sources : ' : 'Source : '}
+            {sources.map((s, i) => (
+              <>
+                <a href={s.href} rel="noopener">
+                  {s.label}
+                </a>
+                {i < sources.length - 1 ? ' ; ' : '.'}
+              </>
+            ))}
+          </span>
+        )}
+      </p>
+    )
+  }
+</figure>
+<VizTooltip />

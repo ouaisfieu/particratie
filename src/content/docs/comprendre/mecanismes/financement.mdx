@@ -1,0 +1,65 @@
+---
+title: Le financement des partis
+description: "Les partis belges vivent surtout d'argent public, voté et contrôlé par eux-mêmes. Montants, règles de la loi de 1989, réserves accumulées, critiques du Conseil de l'Europe et arguments en faveur du financement public."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import { fondsPropres2021 } from '../../../../data/donnees';
+
+:::note[En bref]
+Depuis 1989, les partis belges sont financés pour l'essentiel par l'argent public : environ trois quarts de leurs revenus. Le principe se défend, car il les protège de l'argent privé. Mais les partis fixent eux-mêmes ces dotations, les contrôlent eux-mêmes par l'intermédiaire d'une commission composée de parlementaires, et ont accumulé des réserves importantes. Le Conseil de l'Europe juge ce contrôle insuffisamment indépendant.
+:::
+
+## Les règles
+
+Le cadre est fixé par la **loi du 4 juillet 1989**, modifiée à de nombreuses reprises depuis. Au niveau fédéral, tout parti représenté par au moins un élu à la Chambre reçoit une dotation composée d'un montant forfaitaire (125 000 euros, soit 206 048,72 euros après indexation au 1er janvier 2023) et d'un montant par voix obtenue (2,50 euros). Les dons des entreprises et autres personnes morales sont interdits ; les dons des particuliers sont plafonnés à 2 500 euros par an. Selon la RTBF, les partis géraient début 2023 environ 93 millions d'euros par an, dont 75 millions d'argent public, et les dotations représentaient environ trois quarts de leurs revenus[^rtbf-dotations].
+
+Les parlements régionaux versent eux aussi des moyens aux partis et à leurs groupes : en 2025, le Parlement flamand a ainsi renoncé à indexer ses dotations, pour une économie de 239 000 euros[^belga-index].
+
+## Les montants
+
+En 2025, les partis ont reçu 86,5 millions d'euros de subsides publics, contre 83,7 millions en 2024, selon l'analyse de leurs comptes publiée par *Het Nieuwsblad*[^bt-2025]. Comme une partie de la dotation dépend du nombre de voix, la simple croissance du corps électoral a rapporté aux partis environ 84,3 millions d'euros supplémentaires depuis 2003, soit plus des deux tiers de leurs fonds propres cumulés[^lalibre-electeurs].
+
+Les partis ont accumulé des réserves considérables : 156,8 millions d'euros de fonds propres en 2021, un record[^bt-2022]. En 2025 encore, ils ont ajouté 11,9 millions d'euros à leurs réserves[^lalibre-electeurs].
+
+<BarChart {...fondsPropres2021} />
+
+Des économies ont été décidées ces dernières années : réduction de 5,3 % de la dotation de la Chambre fin 2022, prolongée pour 2025 (5,32 %, à l'unanimité), et saut d'index décidé par le gouvernement De Wever, présenté comme une économie d'« au moins 5 millions d'euros »[^rtbf-dotations] [^belga-index] [^lalibre-electeurs].
+
+## Le contrôle : les partis se contrôlent eux-mêmes
+
+Le contrôle des dépenses électorales et des comptes des partis est confié à une **Commission de contrôle** de la Chambre, qui compte 17 députés et 4 experts (deux francophones et deux néerlandophones) et que préside le président de la Chambre[^chambre-commission]. La loi prévoit des sanctions, comme la suspension temporaire de la dotation, et permet de priver de dotation un parti qui montre son hostilité aux droits et libertés fondamentaux[^loi-1989] [^rtbf-dotations]. Mais ce sont, pour l'essentiel, des élus de partis qui contrôlent les comptes des partis.
+
+Le Groupe d'États contre la corruption (GRECO) du Conseil de l'Europe a consacré un cycle entier d'évaluation à la transparence du financement des partis. Dans son dernier rapport sur ce thème (2018), il constate que sur onze recommandations, trois ont été mises en œuvre, sept partiellement et une pas du tout. Il se dit « fort déçu » que « la question du financement des partis politiques n'a pas été véritablement traitée » et pointe « le manque d'indépendance opérationnelle de l'organe de contrôle ». Il relève aussi l'absence de critères pour inclure dans les comptes les structures locales des partis, et le fait que le parrainage (sponsoring) permet un soutien indirect des entreprises, pourtant interdites de dons[^greco3].
+
+## Pourquoi le financement public, malgré tout
+
+Le financement public a une raison d'être : l'**affaire Agusta-Dassault** a montré ce que coûte la dépendance des partis à l'argent privé, avec des commissions versées à l'occasion de marchés publics[^agusta]. Un parti financé par l'État n'a pas besoin de vendre ses décisions. Ce site ne propose donc pas d'abandonner le financement public.
+
+Le problème est ailleurs, dans trois effets du système belge :
+
+1. **L'autoservice.** Les partis votent leurs propres dotations et désignent les parlementaires qui contrôlent leurs comptes.
+2. **La prime aux sortants.** La dotation fédérale est réservée aux partis qui ont au moins un élu à la Chambre[^rtbf-dotations] : un nouveau parti doit d'abord percer sans ce soutien, face à des concurrents qui disposent de dizaines de millions de réserves.
+3. **L'indépendance vis-à-vis des membres.** Un parti qui tire trois quarts de ses revenus de l'État dépend peu de ses membres et de ses électeurs pour vivre. C'est l'un des traits de ce que les politologues appellent le « parti cartel »[^katz-mair]. Voir [Les acteurs](/comprendre/acteurs/).
+
+Les pistes de réforme (organe de contrôle indépendant, plafonnement des réserves, transparence des structures locales) sont présentées dans [Les réformes](/agir/reformes/).
+
+[^rtbf-dotations]: M. Wilquin, « Comment fonctionnent les dotations des partis politiques ? », RTBF, 11 février 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+[^belga-index]: « Belgian parliaments freeze party funding indexation for 2025 », Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/belgian-parliaments-freeze-party-funding-indexation-for-2025).
+
+[^bt-2025]: « Political parties receive €3 million more in annual subsidies in 2025 », *The Brussels Times*, 18 juillet 2026, [brusselstimes.com](https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025).
+
+[^lalibre-electeurs]: « L'augmentation du nombre d'électeurs a enrichi les partis politiques de dizaines de millions », *La Libre Belgique* (Belga), 28 juillet 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/07/28/laugmentation-du-nombre-delecteurs-a-enrichi-les-partis-politiques-de-dizaines-de-millions-SHC64NTZCFDX5DBXIRS7R3AYJU/).
+
+[^bt-2022]: L. Taylor, « Belgian political parties are richer now than ever, says study », *The Brussels Times*, 27 juillet 2022, d'après *De Standaard*, [brusselstimes.com](https://www.brusselstimes.com/262606/belgian-political-parties-are-richer-now-than-ever-says-study).
+
+[^loi-1989]: Loi du 4 juillet 1989 relative à la limitation et au contrôle des dépenses électorales engagées pour les élections des Chambres fédérales, ainsi qu'au financement et à la comptabilité ouverte des partis politiques, articles 13 et 15ter, texte reproduit par [aceproject.org](https://aceproject.org/ero-en/regions/europe/BE/belgium-expenses-law).
+
+[^chambre-commission]: Chambre des représentants, document parlementaire DOC 56 0500/001, 21 novembre 2024, relatif à la désignation des experts de la Commission de contrôle des dépenses électorales et de la comptabilité des partis politiques, [dekamer.be](https://www.dekamer.be/FLWB/pdf/56/0500/56K0500001.pdf).
+
+[^greco3]: GRECO (Conseil de l'Europe), troisième cycle d'évaluation (transparence du financement des partis politiques), deuxième addendum au deuxième rapport de conformité sur la Belgique, GrecoRC3(2018)12, adopté le 7 décembre 2018, § 29, [rm.coe.int](https://rm.coe.int/troisieme-cycle-d-evaluation-deuxieme-addendum-au-deuxieme-rapport-de-/1680908e9e).
+
+[^agusta]: « Comment l'affaire Agusta-Dassault a fait chuter Guy Spitaels et Co », *La Libre Belgique*, [lalibre.be](https://www.lalibre.be/belgique/comment-l-affaire-agusta-dassault-a-fait-chuter-guy-spitaels-et-co-51b8806ce4b0de6db9a9522d).
+
+[^katz-mair]: R. S. Katz et P. Mair, « Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party », *Party Politics*, vol. 1, n° 1, 1995, p. 5-28, [cadmus.eui.eu](https://cadmus.eui.eu/handle/1814/8513).

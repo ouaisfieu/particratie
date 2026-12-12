@@ -1,0 +1,74 @@
+---
+title: Les chiffres
+description: "Les données clés de la particratie belge en graphiques et en tableaux, avec leurs sources : formations de gouvernement, cabinets, argent des partis, élections internes, adhérents, confiance et participation."
+---
+
+import BarChart from '../../../components/BarChart.astro';
+import DumbbellChart from '../../../components/DumbbellChart.astro';
+import {
+  formations,
+  cabinets,
+  fondsPropres2021,
+  adherents,
+  confianceFlandre,
+  participationFlandre,
+  presidents,
+  eiu2025,
+  votePreference,
+} from '../../../data/donnees';
+
+Chaque graphique peut se lire au survol ou au clavier (touche Tab), et ses données sont disponibles sous forme de tableau juste en dessous. Les sources sont indiquées sous chaque figure. Les chiffres sont regroupés dans un seul fichier du code source, `src/data/donnees.ts`, pour pouvoir être vérifiés et mis à jour facilement.
+
+## Former un gouvernement
+
+Après chaque scrutin fédéral, ce sont les présidents de parti qui négocient la coalition, le programme et la répartition des postes. La durée de ces négociations dit quelque chose du poids des partis : pendant ce temps, le pays est gouverné par un exécutif en affaires courantes et le Parlement élu attend. Voir [La formation des gouvernements](/comprendre/mecanismes/formation-des-gouvernements/).
+
+<BarChart {...formations} />
+
+Au niveau régional, la formation du gouvernement bruxellois après le scrutin de juin 2024 a duré 613 jours, la plus longue de l'histoire belge[^1].
+
+## Choisir les élus
+
+Les électeurs votent de plus en plus pour des candidats plutôt que pour une liste entière. Mais le système d'attribution des sièges (ordre de la liste, effet dévolutif de la case de tête, suppléants) limite fortement l'effet de ces votes au niveau régional et fédéral. Voir [Les listes et le vote](/comprendre/mecanismes/listes-et-vote/).
+
+<BarChart {...votePreference} max={100} />
+
+## L'argent des partis
+
+Les partis vivent pour l'essentiel d'argent public : environ trois quarts de leurs revenus proviennent des dotations[^2]. Ils ont accumulé des réserves importantes. Voir [Le financement des partis](/comprendre/mecanismes/financement/).
+
+<BarChart {...fondsPropres2021} />
+
+## Les cabinets ministériels
+
+Chaque ministre s'entoure d'un cabinet de collaborateurs choisis par lui et son parti, souvent plus nombreux qu'ailleurs en Europe. Voir [Les cabinets et les nominations](/comprendre/mecanismes/cabinets-et-nominations/).
+
+<BarChart {...cabinets} />
+
+## La démocratie à l'intérieur des partis
+
+Le président de parti est le personnage central du système. Or son élection par les membres prend souvent la forme d'un plébiscite sans adversaire. Voir [Les acteurs](/comprendre/acteurs/).
+
+<BarChart {...presidents} max={100} />
+
+<DumbbellChart {...adherents} />
+
+## Confiance et participation
+
+<BarChart {...confianceFlandre} max={100} />
+
+En Flandre, la fin de l'obligation de vote aux élections locales de 2024 a fait tomber la participation à 63,5 %[^3]. Les écarts entre groupes sociaux montrent qui s'éloigne le plus des urnes quand le vote devient facultatif.
+
+<BarChart {...participationFlandre} max={100} />
+
+## La Belgique dans les classements internationaux
+
+<BarChart {...eiu2025} max={10} />
+
+La Belgique obtient une note presque parfaite pour la régularité de ses élections, mais une note médiocre pour la participation politique des citoyens. C'est exactement le diagnostic de ce site : le problème n'est pas l'élection, c'est ce qui se passe entre deux élections. Voir [La thèse](/evaluer/these/).
+
+[^1]: J.-P. Nassaux, « Un gouvernement bruxellois après 613 jours ? Non, peut-être ! », *Les @nalyses du CRISP en ligne*, 6 mars 2026, [crisp.be](https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf).
+
+[^2]: M. Wilquin, « Comment fonctionnent les dotations des partis politiques ? », RTBF, 11 février 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+[^3]: Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, avril 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).
