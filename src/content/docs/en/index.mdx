@@ -1,0 +1,110 @@
+---
+title: Partitocracy in Belgium
+description: The reference site on partitocracy in Belgium. How political parties concentrate power at every level of government, what this costs citizenship and democracy, and what can change.
+template: splash
+hero:
+  title: Partitocracy in Belgium
+  tagline: Parties largely decide who gets elected, who governs and what Parliament votes for. This site explains how, measures what it costs citizenship and democracy, from the federal level down to the municipality, and shows what can change.
+  image:
+    file: ../../../assets/hero.svg
+    alt: A semicircular chamber of 150 seats with, at its centre, five party presidents.
+  actions:
+    - text: Read the argument
+      link: /particratie/en/evaluer/these/
+      icon: right-arrow
+    - text: Understand the mechanisms
+      link: /particratie/en/comprendre/definition/
+      variant: minimal
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Stats from '../../../components/Stats.astro';
+import { lien } from '../../../lib/url';
+
+## The short answer
+
+“It is in this country that partitocracy has perhaps reached its highest level of elaboration.” This is not the verdict of a pamphlet: it opens an edited volume published in 2022 by leading political scientists, most of them based at Belgian universities[^1].
+
+**Partitocracy** (in French, *particratie*; in Dutch, *particratie*) means, in the definition of the political scientist Lieven De Winter, “the excessive rule by parties, that exercise disproportionate power”[^2]. Disproportionate, that is, in relation to the institutions where representative democracy in principle locates decision-making: voters, Parliament, the government, the civil service. In Belgium, this power is visible at every stage: how candidate lists are drawn up, how seats are allocated, how governments are formed, how parliaments work, how appointments are made in the public sector and how political life is financed.
+
+**Our conclusion**: partitocracy is a real obstacle to the exercise of citizenship and to the functioning of democracy. It reduces the weight of the individual vote, closes off positions of responsibility to anyone who has not come up through a party machine, and moves decisions away from the places where they can be scrutinised. The obstacle is strong at federal and regional level, and stronger still in the bodies that citizens do not see (inter-municipal companies, public agencies). It is weaker in the municipalities. It is neither a conspiracy nor an inevitability: it meets real needs, it has already receded on several fronts, and it can be reformed. The full argument is set out in the [Assess](/en/evaluer/these/) section.
+
+## A few figures for context
+
+<Stats
+  items={[
+    {
+      value: '541 days',
+      label: 'to form the federal government after the June 2010 election, an often-cited record',
+      source: { label: 'Chamber, list of governments', href: 'https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf' },
+    },
+    {
+      value: '613 days',
+      label: 'of negotiations to form the Brussels government (2024-2026), the longest government formation in Belgian history',
+      source: { label: 'CRISP, March 2026', href: 'https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf' },
+    },
+    {
+      value: '4 to 7%',
+      label: 'of regional, federal and European representatives elected between 2009 and 2014 got ahead of the list order set by their party',
+      source: { label: 'University report, October 2025', href: 'https://unamur.be/media/4886' },
+    },
+    {
+      value: '99%',
+      label: 'of federal MPs’ votes followed their group’s line (1991-1995 parliament), one of the highest rates on record',
+      source: { label: 'L. De Winter, 2022', href: 'https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download' },
+    },
+    {
+      value: '€86.5m',
+      label: 'in public subsidies paid to parties in 2025, up from €83.7 million in 2024',
+      source: { label: 'The Brussels Times, July 2026', href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025' },
+    },
+    {
+      value: '7%',
+      label: 'of people in Flanders have (very) high trust in parties, the lowest of 23 institutions surveyed',
+      source: { label: 'Statistiek Vlaanderen, 2025', href: 'https://www.vlaanderen.be/statistiek-vlaanderen/relatie-overheid-en-burger/vertrouwen-in-instellingen' },
+    },
+  ]}
+/>
+
+More data, with charts and tables, can be found in [The figures](/en/outils/chiffres/).
+
+## Three paths
+
+<CardGrid>
+  <LinkCard
+    title="Understand"
+    description="What “partitocracy” means, where it comes from, who the actors are, and the five mechanisms through which parties concentrate power."
+    href={lien('/en/comprendre/definition/')}
+  />
+  <LinkCard
+    title="Assess"
+    description="The site’s argument and its evidence: what partitocracy does to citizens and to democracy, what it costs, level of government by level of government, with the strongest counter-arguments."
+    href={lien('/en/evaluer/these/')}
+  />
+  <LinkCard
+    title="Act"
+    description="The reforms on the table, what deliberative democracy can contribute and what everyone can do right now."
+    href={lien('/en/agir/reformes/')}
+  />
+</CardGrid>
+
+## Tools
+
+<CardGrid>
+  <LinkCard title="The figures" description="Government formations, ministerial offices, party money, trust, turnout." href={lien('/en/outils/chiffres/')} />
+  <LinkCard title="The parties" description="2024 results, presidents and how they are chosen." href={lien('/en/outils/partis/')} />
+  <LinkCard title="Timeline" description="From proportional representation in 1899 to the budget conclave of December 2026." href={lien('/en/outils/chronologie/')} />
+  <LinkCard title="Glossary" description="List vote, transfer effect, kern, cordon sanitaire…" href={lien('/en/outils/glossaire/')} />
+  <LinkCard title="Frequently asked questions" description="Short answers to the questions that keep coming up." href={lien('/en/outils/faq/')} />
+  <LinkCard title="Bibliography" description="Every source cited on the site, sorted by type." href={lien('/en/outils/bibliographie/')} />
+</CardGrid>
+
+## How this site is made
+
+This site argues a case, but it backs it up: every fact is tied to a verifiable source (academic works, legal texts, official reports, quality press), and the strongest objections have [a page of their own](/en/evaluer/contre-arguments/). The sources were checked in December 2026. The site does not speak for any party. Method, limitations and how to suggest a correction: see [About and method](/en/a-propos/).
+
+This English version is a translation of the French original, which remains the authoritative text. Belgian terms that have no exact equivalent are explained briefly, with the original term in brackets.
+
+[^1]: M. Vandeleene and M. Reuchamps, introduction to *The Winter of Democracy: Partitocracy in Belgium*, edited by P. Baudewyns, M. Brans, M. Reuchamps, B. Rihoux and V. Van Ingelgom, Presses universitaires de Louvain, 2022, p. 21. [Open-access excerpt](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^2]: L. De Winter, “Partitocracy (Anatomy and pathologies)”, in *The Winter of Democracy*, op. cit., pp. 40-41: “Partitocracy implies the excessive rule by parties, that exercise disproportionate power”.
