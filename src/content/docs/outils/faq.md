@@ -35,6 +35,10 @@ Parce qu'il faut réunir quatre partis ou plus, souvent des deux communautés, e
 
 Oui, principalement. En 2025, les partis ont reçu 86,5 millions d'euros de subsides publics[^bt-2025]. Les dons des entreprises sont interdits et les dons privés plafonnés[^dotations]. Ce financement protège de la dépendance à l'argent privé, mais les partis votent leurs propres dotations, accumulent des réserves et sont contrôlés par une commission composée pour l'essentiel de leurs propres élus[^chambre-commission]. Voir [Le financement](/comprendre/mecanismes/financement/).
 
+## Combien la particratie coûte-t-elle au citoyen ?
+
+Les parlements coûtent 584,6 millions d'euros en 2026[^lalibre-parlements] et les cabinets ministériels plus de 300 millions par an[^bt-hindriks] : environ 75 euros par habitant et par an au total. Tout n'est pas imputable à la particratie, car une démocratie fédérale a un prix. Selon l'estimation du site, la part évitable, surtout dans les cabinets et le financement des partis, se situe entre 12 et 27 euros par habitant et par an. Les coûts les plus lourds ne se chiffrent pas : un Parlement qui délibère peu, une administration doublée par les cabinets, des mois sans gouvernement. Voir [Ce que la particratie coûte](/evaluer/cout/).
+
 ## Les parlementaires peuvent-ils voter librement ?
 
 En droit, oui : selon l'article 42 de la Constitution, les parlementaires « représentent la Nation, et non uniquement ceux qui les ont élus », ce qui exclut tout mandat impératif[^havaux]. En pratique, la discipline de groupe est presque totale : 99,06 % des votes à la Chambre étaient conformes à la ligne du groupe durant la législature 1991-1995[^dewinter-49]. Et comme c'est le parti qui compose les listes, un député qui s'écarte de la ligne peut le payer à l'élection suivante. Voir [Le Parlement](/comprendre/mecanismes/parlement/).
@@ -98,3 +102,7 @@ Chaque page comporte en bas un lien « Modifier cette page », qui ouvre le text
 [^lijphart]: A. Lijphart, *Democracy in Plural Societies: A Comparative Exploration*, Yale University Press, 1977, [yalebooks.yale.edu](https://yalebooks.yale.edu/9780300024944/democracy-in-plural-societies).
 
 [^havaux]: P. Havaux, « Un collier pour les députés », *Le Vif*, n° 25, 20 juin 2019, p. 30-31, copie en ligne sur [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/288624/3/mandatimperatif.pdf).
+
+[^lalibre-parlements]: A. Clevers, S. Tassin, J. Hermans et A. de Marneffe, « Le coût des parlements en Belgique dépasse le demi-milliard d'euros en 2026 », *La Libre Belgique*, 12 mars 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/).
+
+[^bt-hindriks]: L. Walker, « 'Political headache': Belgium has excessive number of MPs, study shows », *The Brussels Times*, 16 juin 2024, d'après l'étude de J. Hindriks et A. Lamfalussy (UCLouvain), [brusselstimes.com](https://www.brusselstimes.com/politics/1095108/political-headache-belgium-has-excessive-number-of-mps-study-shows/).

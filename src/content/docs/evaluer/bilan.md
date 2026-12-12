@@ -48,7 +48,7 @@ Pour savoir si la particratie recule ou progresse, voici ce qu'il faut regarder 
 1. la part des élus régionaux et fédéraux qui devancent l'ordre de leur liste ;
 2. la durée des formations de gouvernement, à tous les niveaux ;
 3. le nombre de crises réglées en conclave de présidents plutôt qu'au Parlement ;
-4. la taille et le coût des cabinets ministériels ;
+4. la taille et le coût des cabinets ministériels (voir [Ce que la particratie coûte](/evaluer/cout/)) ;
 5. l'indépendance de l'organe de contrôle du financement des partis et la mise en œuvre des recommandations du GRECO ;
 6. le nombre d'élections internes disputées pour la présidence des partis ;
 7. la confiance dans les partis et la participation électorale, notamment là où le vote n'est plus obligatoire ;

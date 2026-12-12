@@ -46,9 +46,10 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 
 - Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, avril 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).
 - Chambre des représentants, document parlementaire DOC 56 0500/001, 21 novembre 2024, relatif à la désignation des experts de la Commission de contrôle des dépenses électorales et de la comptabilité des partis politiques, [dekamer.be](https://www.dekamer.be/FLWB/pdf/56/0500/56K0500001.pdf).
-- Chambre des représentants, fiche d'information « Les gouvernements belges », 5 février 2025, [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf).
 - Chambre des représentants, fiche d'information « Élection », version du 1er juin 2024, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/fr_09_00.pdf).
+- Chambre des représentants, fiche « Les gouvernements belges » (2025), [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf).
 - Chambre des représentants, proposition de loi 56K1169, déposée le 14 novembre 2025, [dekamer.be](https://www.dekamer.be/FLWB/html/56/F/56K1169.html).
+- Chambre des représentants, « Chiffres 2025 », statistiques de la session du 8 octobre 2024 au 13 octobre 2025, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/publications/annualreport/chiffres2025_fr.pdf).
 - Décret wallon du 29 mars 2018 modifiant le Code de la démocratie locale et de la décentralisation en vue de renforcer la gouvernance et la transparence dans l'exécution des mandats publics, [wallex.wallonie.be](https://wallex.wallonie.be/eli/loi-decret/2018/03/29/2018011987/).
 - Gouvernement flamand, « Lokale verkiezingen 2024: wat is er nieuw? », [vlaanderen.be](https://www.vlaanderen.be/vlaanderen-kiest/lokale-verkiezingen-2024-wat-is-er-nieuw).
 - Loi du 16 juillet 1973 garantissant la protection des tendances idéologiques et philosophiques, [gallilex.cfwb.be](https://gallilex.cfwb.be/sites/default/files/imports/24658_000.pdf).
@@ -96,14 +97,25 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 - « Vlaams Belang chairman blames economy and EU sanctions for Orbán defeat », Belga News Agency, avril 2026, [belganewsagency.eu](https://www.belganewsagency.eu/vlaams-belang-chairman-blames-economy-and-eu-sanctions-for-orban-defeat).
 - « Groen a un nouveau président de parti : Aimen Horch a été élu à la majorité absolue », BX1, 21 mars 2026, [bx1.be](https://bx1.be/categories/news/groen-a-un-nouveau-president-de-parti-aimen-horch-a-ete-elu-a-la-majorite-absolue/).
 - « Ecolo a élu sa nouvelle présidence : le duo Leroy-Vanden Burre validé », *La Libre Belgique*, 15 mars 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/03/15/ecolo-a-elu-sa-nouvelle-presidence-le-duo-leroy-vanden-burre-valide-QCXW3ODI3RHALBW7JGXMNKLBRM/).
+- A. Clevers, S. Tassin, J. Hermans et A. de Marneffe, « Le coût des parlements en Belgique dépasse le demi-milliard d'euros en 2026 », *La Libre Belgique*, 12 mars 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/).
 - « Le bourgmestre d'Uccle Boris Dilliès nommé ministre-président du gouvernement bruxellois », *L'Avenir* (Belga), 14 février 2026, [lavenir.net](https://www.lavenir.net/actu/2026/02/14/le-bourgmestre-duccle-boris-dillies-nomme-ministre-president-du-gouvernement-bruxellois-OZO32GDYIJAY5LYU3WC3KVRSRU/).
+- A. de Marneffe, « Les 10 chiffres qui montrent l'état préoccupant de la Région bruxelloise », *La Libre Belgique*, 22 janvier 2026, [lalibre.be](https://www.lalibre.be/belgique/societe/2026/01/22/bruxelles-en-crise-les-10-chiffres-qui-devraient-pousser-les-partis-bruxellois-a-enfin-former-un-gouvernement-WNWPCTCYSBGIPJCCTFR2OLVJ5U/).
 - « L'Open VLD change de nom et devient Anders », *La Libre Belgique*, 19 janvier 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/01/19/lopen-vld-change-de-nom-et-devient-anders-OI4T6JSZGRE3XMZKGCBHKWYA7I/).
 - « I am here with renewed fighting spirit, proclaims new President of Flemish nationalists », *The Brussels Times*, 11 janvier 2026, [brusselstimes.com](https://www.brusselstimes.com/1913110/i-am-here-with-renewed-fighting-spirit-proclaims-new-president-of-flemish-nationalists).
+- « Belgium's population tops 11.8 million, driven by migration », Belga News Agency, chiffres de Statbel au 1er janvier 2026, [belganewsagency.eu](https://www.belganewsagency.eu/belgiums-population-tops-118-million-driven-by-migration).
+- H. Thélot, « Bilan démographique 2025 », *Insee Première*, n° 2087, janvier 2026, [insee.fr](https://www.insee.fr/fr/statistiques/fichier/8719824/ip2087.pdf).
+- Rijksoverheid, exposé des motifs du budget 2026 des États généraux (chapitre IIA, Staten-Generaal), dépenses totales de 288 241 000 euros, [rijksfinancien.nl](https://www.rijksfinancien.nl/index%2Ephp/memorie-van-toelichting/2026/OWB/IIA).
 
 ### 2025
 
 - D. Scagliola, « Réforme des provinces : pourquoi la Wallonie veut supprimer 200 mandats politiques », *21news*, 19 décembre 2025, [21news.be](https://www.21news.be/reforme-des-provinces-pourquoi-la-wallonie-veut-supprimer-200-mandats-politiques).
+- Sénat (France), commission des lois, « L'essentiel sur… le projet de loi de finances pour 2026, mission Pouvoirs publics », 19 novembre 2025 : dotations de 607,65 millions d'euros pour l'Assemblée nationale et de 353,47 millions pour le Sénat, [senat.fr](https://www.senat.fr/rap/a25-145-10/a25-145-10-syn.pdf).
+- « Haushalt 2026: Etat des Deutschen Bundestages beschlossen », *Bundestagsnachrichten* (hib 610/2025), 12 novembre 2025, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1126500).
 - « Brussels liberal Frédéric De Gucht elected new leader of Open VLD », *The Brussels Times*, 17 octobre 2025, [brusselstimes.com](https://www.brusselstimes.com/1800036/brussels-liberal-frederic-de-gucht-elected-new-leader-of-open-vld).
+- Décret n° 2025-893 du 4 septembre 2025 pris pour l'application des articles 8, 9 et 9-1 de la loi n° 88-227 du 11 mars 1988 : aide publique de 64 146 631,10 euros pour 2025, montants relevés par É. Landot, blog Landot & associés, 8 septembre 2025, [blog.landot-avocats.net](https://blog.landot-avocats.net/2025/09/08/financement-des-partis-et-groupements-politiques-voici-les-montants-2025-64-me-et-la-ventilation-correspondante/).
+- Eurostat, « EU population increases for the 4th consecutive year », 11 juillet 2025, [ec.europa.eu](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250711-1).
+- M. Bordier, « Il y a un risque d'économies plus aveugles et de hausse d'impôts à Bruxelles », *La Libre Belgique*, 13 juin 2025, [lalibre.be](https://www.lalibre.be/economie/conjoncture/2025/06/13/comment-la-note-de-la-region-bruxelloise-peut-elle-impacter-les-bruxellois-il-y-a-un-risque-deconomies-plus-aveugles-et-de-hausse-dimpots-OOFONMZD35DO5KYVWHZIR6B7AY/).
+- « 2,8 Prozent mehr für die staatliche Parteienfinanzierung », *Bundestagsnachrichten* (hib 184/2025), 28 mai 2025 : plafond absolu de 225 383 763 euros pour 2025, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1077396).
 - « Flemish Christian Democrats re-elect Sammy Mahdi as their leader », *The Brussels Times*, 16 mai 2025, [brusselstimes.com](https://www.brusselstimes.com/1582983/flemish-christian-democrats-re-elect-sammy-mahdi-as-their-leader).
 - « Valerie Van Peel élue présidente de la N-VA avec 96,26 % des voix », *La Libre Belgique*, 26 avril 2025, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2025/04/26/valerie-van-peel-elue-presidente-de-la-n-va-avec-9626-des-voix-YCAS7E6GARHLPELPHQABIFHDMY/).
 - « Yvan Verougstraete elected chairman of Les Engagés », *The Brussels Times*, 13 avril 2025, [brusselstimes.com](https://brusselstimes.com/1533456/yvan-verougstraete-elected-chairman-of-les-engages).
@@ -120,11 +132,17 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 - L. Ayoub, « Quand et pourquoi le cordon sanitaire a-t-il été instauré ? », RTBF, 20 octobre 2024, [rtbf.be](https://www.rtbf.be/article/quand-et-pourquoi-le-cordon-sanitaire-a-t-il-ete-instaure-11452279).
 - « Seul candidat, Georges-Louis Bouchez est réélu à la tête du MR avec un score stalinien : près de 96 % de votes en sa faveur », *La DH*, 15 juillet 2024, [dhnet.be](https://www.dhnet.be/actu/elections-belges/2024/07/15/seul-candidat-georges-louis-bouchez-est-reelu-a-la-tete-du-mr-avec-un-score-stalinien-pres-de-96-de-votes-en-sa-faveur-ZHECE4UTW5EFJLHALXG6VRWC6Y/).
 - « Présidence de DéFI : Sophie Rohonyi ou Emmanuel De Bock, les militants se prononceront ce soir », BX1, 5 juillet 2024, [bx1.be](https://bx1.be/categories/news/presidence-de-defi-sophie-rohonyi-ou-emmanuel-de-bock-les-militants-se-prononceront-ce-soir/).
+- L. Walker, « 'Political headache': Belgium has excessive number of MPs, study shows », *The Brussels Times*, 16 juin 2024, d'après l'étude de J. Hindriks et A. Lamfalussy (UCLouvain), [brusselstimes.com](https://www.brusselstimes.com/politics/1095108/political-headache-belgium-has-excessive-number-of-mps-study-shows/).
+- B. d'Otreppe, article sur l'étude de J. Hindriks et A. Lamfalussy (« Plus de ministres, de parlementaires, de cabinettards et de dépenses en Wallonie : la machinerie politique est bien plus lourde qu'en Flandre »), *La Libre Belgique*, 14 juin 2024, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2024/06/14/plus-de-ministres-de-parlementaires-de-cabinettards-et-de-depenses-en-wallonie-la-machinerie-politique-est-bien-plus-lourde-quen-flandre-CLC55EF5IVBZLD6GGAQJZFYJKU/).
 - « First new government: Belgium's German-speaking Community finds agreement », *The Brussels Times*, 13 juin 2024, [brusselstimes.com](https://brusselstimes.com/1092641/belgiums-first-government-is-formed-german-speaking-community-finds-agreement-tbtb).
+- « Far more political staff in French-speaking Belgium than in Flanders », Belga News Agency, juin 2024, [belganewsagency.eu](https://www.belganewsagency.eu/far-more-political-staff-in-french-speaking-belgium-than-in-flanders).
+- J. Hindriks et A. Lamfalussy, « Fédéralisme belge en chiffres. Partie 1 : la densité politique », LIDAM Discussion Paper CORE 2024/20, UCLouvain, 2024, [ideas.repec.org](https://ideas.repec.org/p/cor/louvco/2024020.html).
 
 ### 2023
 
 - « Élections 2024 : le Vlaams Belang espère un gouvernement flamand avant toute négociation fédérale », *La Libre Belgique*, 10 décembre 2023, [lalibre.be](https://www.lalibre.be/belgique/elections-belges/elections-regionales/2023/12/10/elections-2024-le-vlaams-belang-espere-un-gouvernement-flamand-avant-toute-negociation-federale-YJOYBQTQY5EMVPSNLXSVLDHFWY/).
+- W. Boonstra, « De hulpjes van de minister », *Binnenlands Bestuur*, 8 décembre 2023, [binnenlandsbestuur.nl](https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/de-hulpjes-van-de-minister).
+- *Bundestagsnachrichten* (hib 732/2023), 11 octobre 2023, sur le projet de loi relatif au financement des fondations politiques : financement fédéral d'environ 697 millions d'euros en 2023, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-970990).
 - « Partis politiques : combien de membres ont-ils et comment se passe leur recrutement ? », RTBF, 20 septembre 2023, [rtbf.be](https://www.rtbf.be/article/partis-politiques-combien-de-membres-ont-ils-et-comment-se-passe-leur-recrutement-11258620).
 - P. Walkowiak, « C'est là que toute se décide en Belgique, mais officiellement il n'existe pas : le “kern” », RTBF, 12 juillet 2023, [rtbf.be](https://www.rtbf.be/article/c-est-la-que-toute-se-decide-en-belgique-mais-officiellement-il-n-existe-pas-le-kern-11226680).
 - « Le gouvernement wallon patine sur son projet de réforme électorale », *La Libre Belgique*, 22 mars 2023, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2023/03/22/le-gouvernement-wallon-patine-sur-son-projet-de-reforme-electorale-GDRJ4L6NTVE4JLFBE7MM5PSSLA/).
@@ -133,6 +151,7 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 
 ### 2022
 
+- L. Taylor, « Belgian parties using parliamentary staff to increase public funding by €84 million », *The Brussels Times*, 27 octobre 2022, d'après une étude de B. Maddens, G. Vanden Eynde et J. Smulders (KU Leuven) publiée par *Knack*, [brusselstimes.com](https://brusselstimes.com/312711/belgian-parties-using-parliamentary-staff-to-increase-public-funding-by-e84-million).
 - L. Taylor, « Belgian political parties are richer now than ever, says study », *The Brussels Times*, 27 juillet 2022, d'après *De Standaard*, [brusselstimes.com](https://www.brusselstimes.com/262606/belgian-political-parties-are-richer-now-than-ever-says-study).
 - « Les députés bruxellois ont approuvé le décumul intégral », BX1, 1er juillet 2022, [bx1.be](https://bx1.be/categories/news/les-deputes-bruxellois-ont-approuve-le-decumul-integral/).
 - A. de Marneffe, « En France, quand on dit qu'un ministre a 80 cabinettards, ils hallucinent », *La Libre Belgique*, 30 mai 2022, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2022/05/30/en-france-quand-on-dit-quun-ministre-a-80-cabinettards-ils-hallucinent-WPWVAIDRAFFEHLZ3U6IR6IDVWI/).
@@ -149,6 +168,7 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 - P. Havaux, « Un collier pour les députés », *Le Vif*, n° 25, 20 juin 2019, p. 30-31, copie en ligne sur [dipot.ulb.ac.be](https://dipot.ulb.ac.be/dspace/bitstream/2013/288624/3/mandatimperatif.pdf).
 - S. Tassin, « Le PTB débarque dans la gestion des organismes publics », *La Libre Belgique*, 4 juin 2019, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2019/06/04/le-ptb-debarque-dans-la-gestion-des-organismes-publics-366Q763VBRH5FOR24NVW6TW6HQ/).
 - « Élections 2019 : Agora gagne un siège au Parlement, en marche vers une démocratie participative ? », *La DH*, 27 mai 2019, [dhnet.be](https://www.dhnet.be/regions/bruxelles/elections-2019-agora-gagne-un-siege-au-parlement-en-marche-vers-une-democratie-participative-5cebc1327b50a6583fc3fad9).
+- VRT NWS, article du 22 mai 2019 sur le coût de la démocratie belge, chiffres du professeur Herman Matthijs (UGent et VUB), [vrt.be](https://www.vrt.be/vrtnws/fr/2019/05/22/combien-coute-notre-democratie-est-ce-beaucoup-ou-peu-par-rapp/).
 - « Les germanophones figent les panels citoyens dans un décret : ce qu'il faut en retenir », *La Libre Belgique*, 25 février 2019, [lalibre.be](https://www.lalibre.be/actu/belgique/les-germanophones-figent-les-panels-citoyens-dans-un-decret-ce-qu-il-faut-en-retenir-5c740e1b7b50a60724041417).
 - « Dix ans après sa création, Cumuleo a encore beaucoup de boulot », BX1, 2019, [bx1.be](https://bx1.be/categories/news/les-dossiers-de-la-redaction-dix-ans-apres-sa-creation-cumuleo-a-encore-beaucoup-de-boulot/).
 
@@ -170,6 +190,7 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 
 ### 2016
 
+- « Découvrez les folles rémunérations touchées par les mandataires de Publifin », *La Libre Belgique* (avec Belga), 22 décembre 2016, d'après *Le Vif*, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/decouvrez-les-folles-remunerations-touchees-par-les-mandataires-de-publifin-585bb9fbcd7014981b3f8512).
 - « Les vrais chiffres des adhésions aux partis politiques », *La DH*, 2 mars 2016, d'après le Cevipol (ULB), [dhnet.be](https://www.dhnet.be/actu/belgique/les-vrais-chiffres-des-adhesions-aux-partis-politiques-le-ptb-au-top-le-ps-fait-flop-infographies-56d744253570ebb7a8e7ee04).
 
 ### 2015
@@ -187,6 +208,9 @@ Publié en hommage au politologue Lieven De Winter, cet ouvrage collectif est la
 ### Sans date
 
 - « Comment l'affaire Agusta-Dassault a fait chuter Guy Spitaels et Co », *La Libre Belgique*, [lalibre.be](https://www.lalibre.be/belgique/comment-l-affaire-agusta-dassault-a-fait-chuter-guy-spitaels-et-co-51b8806ce4b0de6db9a9522d).
+- Centraal Bureau voor de Statistiek, tableau « Bevolking; kerncijfers », [cbs.nl](https://www.cbs.nl/nl-nl/cijfers/detail/85496NED).
+- Rijksoverheid, « Giften en subsidies politieke partijen », [rijksoverheid.nl](https://www.rijksoverheid.nl/onderwerpen/democratie/rol-politieke-partijen/giften-en-subsidies-politieke-partijen).
+- Région de Bruxelles-Capitale, « Notation financière de la Région de Bruxelles-Capitale », [be.brussels](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/notation-financiere-de-la-region-de-bruxelles-capitale).
 - « Frédéric De Gucht named new leader of Open VLD », Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/frederic-de-gucht-named-new-leader-of-open-vld).
 
 ## Encyclopédie en ligne

@@ -1,6 +1,6 @@
 ---
 title: Les chiffres
-description: "Les données clés de la particratie belge en graphiques et en tableaux, avec leurs sources : formations de gouvernement, cabinets, argent des partis, élections internes, adhérents, confiance et participation."
+description: "Les données clés de la particratie belge en graphiques et en tableaux, avec leurs sources : formations de gouvernement, cabinets, argent des partis, coût par habitant comparé aux voisins, élections internes, adhérents, confiance et participation."
 ---
 
 import BarChart from '../../../components/BarChart.astro';
@@ -15,6 +15,8 @@ import {
   presidents,
   eiu2025,
   votePreference,
+  parlementsParHabitant,
+  partisParHabitant,
 } from '../../../data/donnees';
 
 Chaque graphique peut se lire au survol ou au clavier (touche Tab), et ses données sont disponibles sous forme de tableau juste en dessous. Les sources sont indiquées sous chaque figure. Les chiffres sont regroupés dans un seul fichier du code source, `src/data/donnees.ts`, pour pouvoir être vérifiés et mis à jour facilement.
@@ -44,6 +46,14 @@ Les partis vivent pour l'essentiel d'argent public : environ trois quarts de leu
 Chaque ministre s'entoure d'un cabinet de collaborateurs choisis par lui et son parti, souvent plus nombreux qu'ailleurs en Europe. Voir [Les cabinets et les nominations](/comprendre/mecanismes/cabinets-et-nominations/).
 
 <BarChart {...cabinets} />
+
+## Ce que coûte la machine politique
+
+Rapportés au nombre d'habitants, les parlements belges et le financement public des partis coûtent nettement plus que chez nos voisins. Les périmètres diffèrent d'un pays à l'autre : ils sont précisés sous chaque graphique. Méthode, estimation de la part évitable et coûts cachés : voir [Ce que la particratie coûte](/evaluer/cout/).
+
+<BarChart {...parlementsParHabitant} />
+
+<BarChart {...partisParHabitant} />
 
 ## La démocratie à l'intérieur des partis
 

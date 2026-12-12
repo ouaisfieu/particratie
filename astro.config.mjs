@@ -73,6 +73,7 @@ export default defineConfig({
             'evaluer/these',
             'evaluer/citoyennete',
             'evaluer/democratie',
+            'evaluer/cout',
             'evaluer/niveaux-de-pouvoir',
             'evaluer/etudes-de-cas',
             'evaluer/contre-arguments',
