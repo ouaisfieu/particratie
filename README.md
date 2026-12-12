@@ -22,8 +22,8 @@ src/content/docs/   pages du site (Markdown et MDX)
 src/data/           données des graphiques, avec leurs sources
 src/components/     graphiques (barres, haltères), chiffres clés, info-bulles
 src/styles/         styles du site et des graphiques
-src/plugins/        typographie française (espaces insécables), notes en néerlandais et en allemand, liens
-src/lib/            liens et langue de la page (fr/nl/de)
+src/plugins/        typographie française (espaces insécables), notes en néerlandais, en allemand et en anglais, liens
+src/lib/            liens et langue de la page (fr/nl/de/en)
 scripts/            vérification des liens, bibliographie, images
 public/             favicon et image de partage
 ```
@@ -73,6 +73,16 @@ Le site existe aussi en allemand, sous `/de/`, sur le même modèle que la versi
 - Les textes des graphiques sont dans `src/data/donnees-de.ts`, qui reprend lui aussi les chiffres de `src/data/donnees.ts`.
 - La terminologie suit l'usage de la Communauté germanophone quand il existe (Kammer, Parlament der DG, Bürgerdialog).
 - La bibliographie allemande (`de/outils/bibliographie.md`) n'est pas générée par le script : après l'ajout d'une source, reportez-la à la main, comme pour le néerlandais.
+
+## Version anglaise
+
+Le site existe aussi en anglais britannique, sous `/en/`, sur le même modèle.
+
+- Les pages anglaises sont dans `src/content/docs/en/`, avec les mêmes noms de fichiers que les pages françaises.
+- Les liens internes anglais commencent par `/en/` : `/en/evaluer/these/`.
+- Les textes des graphiques sont dans `src/data/donnees-en.ts`, qui reprend lui aussi les chiffres de `src/data/donnees.ts`.
+- Le public étant international, les termes propres à la Belgique sont expliqués brièvement à leur première apparition, avec le terme d'origine entre parenthèses (*case de tête*, *effet dévolutif*, *cabinet ministériel*). Les citations d'ouvrages en anglais reprennent le texte original.
+- La bibliographie anglaise (`en/outils/bibliographie.md`) n'est pas générée par le script : après l'ajout d'une source, reportez-la à la main.
 
 ## Déploiement
 

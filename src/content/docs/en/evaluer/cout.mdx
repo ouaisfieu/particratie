@@ -1,0 +1,232 @@
+---
+title: What partitocracy costs
+description: "Parliaments, ministerial private offices, party funding: what the Belgian political machine costs each inhabitant, the comparison with the Netherlands, Germany and France, our estimate of the avoidable share, and the hidden costs that cannot be priced."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import Stats from '../../../../components/Stats.astro';
+import { parlementsParHabitant, partisParHabitant } from '../../../../data/donnees-en';
+
+:::note[In brief]
+Parliaments and ministerial private offices together cost about €885 million a year, or about €75 per inhabitant. Not all of this can be attributed to partitocracy: a federal democracy has a price. But three items bear its mark: private offices that duplicate the civil service, public funding of parties three to eight times higher per inhabitant than in neighbouring countries, and parliamentary staff placed at the parties’ service. By our estimate, the avoidable share lies between €12 and €27 per inhabitant per year. The heaviest costs cannot be priced: a Parliament paid to deliberate that mostly ratifies, months without a government, public posts allocated according to affiliation.
+:::
+
+## What this page measures
+
+This page distinguishes three things that are often confused:
+
+1. **The visible bill**: what parliaments, ministerial private offices and party funding cost each year. These are published amounts.
+2. **The avoidable share**: what, within that bill, is due to partitocracy rather than to the mere functioning of a democracy. This is **the site’s own estimate**, and we give the assumption and the calculation each time.
+3. **The hidden costs**: what partitocracy causes to be lost without appearing in any budget. We document them, without putting a price on them.
+
+All per-inhabitant amounts are the site’s calculations: the annual amount divided by the population. For Belgium, we use 11,867,634 inhabitants on 1 January 2026, according to Statbel (the national statistics office)[^statbel]. The figures are rounded and relate to years that are close but not identical (2024 to 2026): they give orders of magnitude, not accounts accurate to the cent.
+
+## 1. The visible bill: about €75 per inhabitant per year
+
+<Stats
+  label="The visible bill"
+  items={[
+    {
+      value: '€584.6m',
+      label: 'for the parliaments in 2026, or about €49 per inhabitant',
+      source: { label: 'La Libre, March 2026', href: 'https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/' },
+    },
+    {
+      value: '€300m',
+      label: 'and more for ministerial private offices in 2024, or more than €25 per inhabitant',
+      source: { label: 'UCLouvain, June 2024', href: 'https://ideas.repec.org/p/cor/louvco/2024020.html' },
+    },
+    {
+      value: '€86.5m',
+      label: 'in public subsidies to parties in 2025, or about €7 per inhabitant',
+      source: { label: 'The Brussels Times, July 2026', href: 'https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025' },
+    },
+  ]}
+/>
+
+Added together, parliaments and private offices come to about €885 million a year, or about €75 per inhabitant, or €373 per inhabitant over a five-year parliamentary term. Party funding is not added to this total, because a large part of it already goes through the parliaments’ budgets (see below).
+
+### Parliaments: €584.6 million
+
+In 2026, the funding of the Belgian assemblies reached €584.6 million, according to the survey published by *La Libre Belgique*[^lalibre-parlements]:
+
+| Assembly (number of members) | 2026 budget | Per inhabitant |
+| --- | --- | --- |
+| Federal Parliament: Chamber (150), Senate (60), party funding | €271.9m | €23 per Belgian |
+| Flemish Parliament (124) | €117.9m | €17 per Fleming |
+| Walloon Parliament (75) | €73.4m | €19.8 per Walloon |
+| Brussels Parliament (89), Cocof and VGC (the French- and Dutch-speaking community commissions in Brussels) | €62m | €49.2 per Brussels resident |
+| Parliament of the Wallonia-Brussels Federation (94) | €49.7m | not calculated |
+| Parliament of the German-speaking Community (25) | €9.7m | €121.6 per German speaker |
+
+The per-inhabitant amounts are those of the source, rounded; they relate to the inhabitants covered by each assembly.
+
+The federal budget includes the Chamber (€179.7 million), the Senate (€41.75 million) and the federal funding of parties, frozen at €37.6 million until 2029[^lalibre-parlements]. Several assemblies cut their budgets in 2026: €9.1 million less for the Walloon Parliament, €5.3 million for the Chamber, €2.85 million for the Senate, €2.4 million for the Flemish Parliament[^lalibre-parlements]. These savings, made without parliamentary work grinding to a halt, show that there was room for manoeuvre.
+
+The cost of a seat is not exorbitant. In 2019, Professor Herman Matthijs estimated that a Belgian MP cost the state about €850,000, compared with €890,000 for a member of the Dutch lower house, €982,000 for a French deputy and €1.6 million for a member of the Bundestag[^vrt-matthijs]. What sets Belgium apart is the **number** of assemblies and seats: 592 parliamentarians according to the study by Jean Hindriks and Alexandre Lamfalussy (UCLouvain), or 51 per million inhabitants, the third-highest density in Europe after Luxembourg and Portugal[^belga-hindriks]. Part of this gap is the price of federalism, which this site does not dispute. What is down to partitocracy is the use made of these assemblies: see below, “A Parliament paid to deliberate”.
+
+### Ministerial private offices: more than €300 million
+
+According to the same study, the country’s six governments had 54 ministers and secretaries of state in 2024, surrounded by about 2,000 private-office staff, at a real cost of more than €300 million a year[^hindriks] [^bt-hindriks] [^lalibre-hindriks]. The average size of a private office varies widely: about 50.5 full-time equivalents in Wallonia, 32.6 at federal level and 30.3 in Flanders[^lalibre-hindriks].
+
+In February 2025, the De Wever government announced a 30% cut in the spending of its private offices, or about €21 million a year, with a cap of 586 full-time equivalents[^bt-cabinets]. The €300 million figure dates from 2024: it does not take account of this saving, nor of any that the regional and community governments may have decided since.
+
+This item is the one most directly linked to partitocracy. Private-office staff are recruited by the minister and the party, and they prepare decisions in place of the civil service (see [Private offices and appointments](/en/comprendre/mecanismes/cabinets-et-nominations/)).
+
+### Party funding: €86.5 million, plus €84 million behind the scenes
+
+In 2025, parties received €86.5 million in public subsidies, according to the analysis of their accounts published by *Het Nieuwsblad*[^bt-2025]. The federal allocation (€37.6 million) is included in the budget of the federal Parliament[^lalibre-parlements], and the regional parliaments also pay allocations to parties out of their own budgets[^belga-index]: that is why we do not add it to the parliaments’ €584.6 million.
+
+On top of this comes less visible funding. In 2022, the political scientists Bart Maddens, Gunther Vanden Eynde and Jef Smulders (KU Leuven) showed that parties increasingly use parliamentary staff, paid by the assemblies, to run their own organisations. The salaries involved reach €84 million. The researchers call for them to be counted as public funding of parties, which would double it. They note, for example, 221 staff for 75 seats in the Walloon Parliament, and 120 for 89 seats in the Brussels Parliament[^bt-staff].
+
+Finally, part of this public money is not spent but saved: parties held €156.8 million in equity in 2021, a record[^bt-2022], and they added a further €11.9 million to their reserves in 2025[^lalibre-electeurs]. See [How parties are funded](/en/comprendre/mecanismes/financement/).
+
+## 2. The comparison with our neighbours
+
+We compare Belgium with the Netherlands (a neighbouring country of similar size, with a parliamentary system and coalition governments), Germany (a federal state) and France (a neighbouring country). The scopes are never quite identical: we flag this under each chart.
+
+### Parliaments
+
+<BarChart {...parlementsParHabitant} />
+
+The Belgian federal Parliament alone costs more per inhabitant (€23) than the entire Dutch Parliament (€16)[^lalibre-parlements] [^nl-sg]. The regional and community assemblies add about €26. The comparison with Germany is incomplete: the Bundestag costs €1.28 billion in 2026[^bundestag], but the sixteen state parliaments (*Landtage*), which we have not costed, come on top. In France, the National Assembly and the Senate have €961 million in 2026, or about €14 per inhabitant[^senat-pp]. Populations: Netherlands, 18,130,208 inhabitants on 1 January 2026[^cbs]; France, 69.1 million[^insee]; Germany, 83.6 million on 1 January 2025[^eurostat].
+
+### Party funding
+
+<BarChart {...partisParHabitant} />
+
+On a strict basis, that is, money paid to the parties themselves, Belgium is by far the most generous of the four countries: about €7.30 per inhabitant, compared with at most €2.70 in Germany (a legal ceiling of €225.4 million for 2025, which payments cannot exceed)[^de-partis], €1.80 in the Netherlands (about €32 million available in 2024)[^nl-partis] and €0.90 in France (€64.1 million in public aid in 2025)[^fr-partis].
+
+This comparison has a limitation that we want to point out. Germany separately funds political foundations close to the parties, to the tune of about €697 million in 2023[^de-fondations]. Counting them, Germany would overtake Belgium, at about €11 per inhabitant. Conversely, the Belgian figure does not count the €84 million of parliamentary staff placed at the parties’ service. The ranking therefore depends on the scope chosen; the finding of exceptionally high direct funding does not.
+
+### Governments and their private offices
+
+| Country | Ministers | Team per minister |
+| --- | --- | --- |
+| Belgium | 54, in six governments (2024) | 50 to 80 (ULB), 30 to 50 FTE (UCLouvain) |
+| Netherlands | 29, including 9 secretaries of state | 1 or 2 political assistants |
+| Denmark | 23 (Frederiksen II) | 4 or 5 |
+| France | not compared | 20 to 30 |
+
+Ministers: ministers and secretaries of state. Team: the minister’s political staff; FTE: full-time equivalents per private office. Sources: number of ministers from the UCLouvain study[^bt-hindriks]; size of private offices in Belgium, France and Denmark according to the political scientist Marie Göransson (ULB)[^lalibre-cabinets]; full-time equivalents according to UCLouvain[^lalibre-hindriks]; Dutch political assistants according to *Binnenlands Bestuur*[^bb-pa]. Definitions vary from country to country (political staff only, or including the secretariat): this table gives orders of magnitude. Even with the lowest estimate, about 30 full-time equivalents per office, a Belgian minister has six times as many staff as a Danish minister.
+
+## 3. The avoidable share: our estimate
+
+What share of this bill is due to partitocracy? We take two items whose link with it is direct and measurable, and two assumptions for each.
+
+| Item | Low assumption | High assumption |
+| --- | --- | --- |
+| Ministerial private offices | €90m | €260m |
+| Direct funding of parties | €54m | €65m |
+| **Total** | **€144m** | **€325m** |
+| **Per inhabitant per year** | **€12** | **€27** |
+| **Per inhabitant, over five years** | **€61** | **€137** |
+
+The calculations:
+
+- **Private offices, low assumption**: every government makes the effort announced by the federal government in 2025, i.e. 30% of the €300 million.
+- **Private offices, high assumption**: each minister keeps 5 political staff, as in Denmark. That makes 54 × 5 = 270 people; at the current average cost of about €150,000 per staff member (€300 million for 2,000 people), spending would fall to €40 million instead of €300 million.
+- **Party funding**: bring spending per inhabitant down to the German level (€2.70, i.e. €32 million instead of €86.5 million) or the Dutch level (€1.80, i.e. €21 million).
+- **Per inhabitant**: total divided by 11,867,634 inhabitants; over five years, the length of a parliamentary term.
+
+Three points about this calculation:
+
+- **The high assumption is a gross saving.** If the private offices shrank, part of their work would revert to the civil service, which would need strengthening. The net saving would be smaller.
+- **We leave aside several debatable items**: the €84 million of parliamentary staff used by the parties (the researchers ask for it to be made visible, not abolished), the Senate, none of whose members is directly elected and which the federal majority plans to abolish in 2029 (€41.75 million in 2026)[^lalibre-parlements], and the number of assemblies, which is a matter of federalism.
+- **The amount is real, but it does not bankrupt the country.** At between €12 and €27 per inhabitant per year, the budgetary surcharge of partitocracy remains limited. A critique that stuck to euros would miss the point: its main cost lies in what public money buys, or fails to buy.
+
+## 4. The hidden costs, which cannot be priced
+
+The costs that follow appear in no budget, and we do not put a price on them. Yet they are the heaviest, because they concern what public money makes it possible to obtain.
+
+### A Parliament paid to deliberate
+
+Each inhabitant pays about €49 a year for assemblies whose members almost always vote with their group: in 99.06% of cases during the 1991-1995 parliament, according to Lieven De Winter, which made Belgian MPs “about the most disciplined” on record[^dewinter-49]. The programme for the term is set by the coalition agreement, negotiated between party presidents, and trade-offs are made in the kern or in conclave (see [What partitocracy does to democracy](/en/evaluer/democratie/)).
+
+Yet the image of the “button-pushing” MP is unfair to part of their work. During the 2024-2025 session, federal MPs asked 6,381 written questions, 4,328 oral questions in committee and 926 in plenary; the Chamber passed 41 government bills, but also 27 private members’ bills[^chambre-stats]. Scrutiny is real. What citizens pay for without getting is deliberation: a vote in which the arguments exchanged in the chamber could change the outcome. This is the biggest hidden cost of partitocracy, and it appears in no budget.
+
+### A civil service duplicated by the private offices
+
+The state pays twice for the preparation of decisions: once through the civil service, a second time through the private offices, which do part of the work in its place and disappear with their minister. The Copernicus reform was supposed to end this duplication in 1999; the Centre Jean Gol noted in 2021 that the size of the private offices had not decreased and that former private-office members were often appointed to head government departments[^cjg]. The damage goes beyond the bill: the expertise built up in the private offices is lost with every change of government, and the civil service, deprived of the most important files, is less attractive to the best candidates. This second effect is plausible but, to our knowledge, has not been measured in Belgium.
+
+### Months without a government
+
+Government formations are played out between parties, and they take time: 541 days at federal level in 2010-2011, 494 in 2019-2020, 239 in 2024-2025[^chambre-gouvernements] (see [How governments are formed](/en/comprendre/mecanismes/formation-des-gouvernements/)). Meanwhile, a caretaker government cannot launch reforms or pass a full budget.
+
+The Brussels-Capital Region offers the costliest example. At the end of January 2026, it had spent 600 days without a fully empowered government and without a budget. Its consolidated debt had more than tripled between 2016 and 2024, reaching €15.65 billion, and was still rising by about €100 million a month. Its interest charges had risen from €91 million in 2016 to €399 million in 2024, and Standard & Poor’s had downgraded its rating from A+ to A in June 2025[^lalibre-bxl]. In *La Libre Belgique*, this absence of government was described as “extremely problematic for the management of the region’s budget”[^lalibre-note]. Conversely, when S&P maintained its rating in March 2026, the formation of the government and its path back to balance were “very positively received” by the agency, according to the Region[^be-brussels]. The Brussels debt does not stem from the political crisis, since it predates it. But for twenty months, no fully empowered government was able to start correcting it.
+
+### Posts allocated according to affiliation
+
+The UCLouvain study counts 9,580 directors of inter-municipal companies[^belga-hindriks]. A large share of the posts in these bodies is shared out between parties: in Wallonia, for example, municipalities’ delegates to the general meetings of inter-municipal companies are appointed in proportion to the composition of the municipal councils[^uvcw-delegues]. The cost of this share-out is not measured in salaries alone: it is measured in skills passed over and oversight weakened. The Publifin affair showed this in extreme form. At the end of 2016, it emerged that sector committees of the Liège inter-municipal company, which according to *Le Vif* served “to pay elected officials who do or have done favours for their party”, had paid 24 local office-holders sums that, for some, exceeded €100,000; one had received €67,198 for attending a single meeting[^lalibre-publifin]. See [Case studies](/en/evaluer/etudes-de-cas/).
+
+## Key points
+
+Partitocracy has a measurable budgetary cost, of the order of €12 to €27 per inhabitant per year, concentrated in ministerial private offices and party funding. That is not the heart of the problem. Belgian citizens pay for numerous parliaments that scrutinise but deliberate little, a civil service duplicated by partisan teams, and periods without government whose bill arrives later. The reforms that would reduce these costs are well known: capped and public private offices, party funding aligned with that of neighbouring countries and overseen by an independent body, parliamentary staff counted as party funding. See [Possible reforms](/en/agir/reformes/).
+
+[^statbel]: “Belgium’s population tops 11.8 million, driven by migration”, Belga News Agency, Statbel figures at 1 January 2026, [belganewsagency.eu](https://www.belganewsagency.eu/belgiums-population-tops-118-million-driven-by-migration).
+
+[^lalibre-parlements]: A. Clevers, S. Tassin, J. Hermans and A. de Marneffe, “Le coût des parlements en Belgique dépasse le demi-milliard d’euros en 2026”, *La Libre Belgique*, 12 March 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/03/12/le-cout-des-parlements-en-belgique-depasse-le-demi-milliard-deuros-en-2026-64EHQCTMDBEWHEX76BMGVWOH4Q/).
+
+[^vrt-matthijs]: VRT NWS, article of 22 May 2019 on the cost of Belgian democracy, figures from Professor Herman Matthijs (UGent and VUB), [vrt.be](https://www.vrt.be/vrtnws/fr/2019/05/22/combien-coute-notre-democratie-est-ce-beaucoup-ou-peu-par-rapp/).
+
+[^hindriks]: J. Hindriks and A. Lamfalussy, “Fédéralisme belge en chiffres. Partie 1 : la densité politique”, LIDAM Discussion Paper CORE 2024/20, UCLouvain, 2024, [ideas.repec.org](https://ideas.repec.org/p/cor/louvco/2024020.html).
+
+[^bt-hindriks]: L. Walker, “‘Political headache’: Belgium has excessive number of MPs, study shows”, *The Brussels Times*, 16 June 2024, [brusselstimes.com](https://www.brusselstimes.com/politics/1095108/political-headache-belgium-has-excessive-number-of-mps-study-shows/).
+
+[^belga-hindriks]: “Far more political staff in French-speaking Belgium than in Flanders”, Belga News Agency, June 2024, [belganewsagency.eu](https://www.belganewsagency.eu/far-more-political-staff-in-french-speaking-belgium-than-in-flanders).
+
+[^lalibre-hindriks]: B. d’Otreppe, article on the study by J. Hindriks and A. Lamfalussy (“Plus de ministres, de parlementaires, de cabinettards et de dépenses en Wallonie : la machinerie politique est bien plus lourde qu’en Flandre”), *La Libre Belgique*, 14 June 2024, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2024/06/14/plus-de-ministres-de-parlementaires-de-cabinettards-et-de-depenses-en-wallonie-la-machinerie-politique-est-bien-plus-lourde-quen-flandre-CLC55EF5IVBZLD6GGAQJZFYJKU/).
+
+[^bt-cabinets]: “Changing the course: Belgian government to reduce ministerial cabinet expenses by 30%”, *The Brussels Times*, 14 February 2025, [brusselstimes.com](https://www.brusselstimes.com/1444064/changing-the-course-belgian-government-to-reduce-ministerial-cabinet-expenses-by-30).
+
+[^bt-2025]: “Political parties receive €3 million more in annual subsidies in 2025”, *The Brussels Times*, 18 July 2026, [brusselstimes.com](https://www.brusselstimes.com/2236194/political-parties-receive-e3-million-more-annual-subsidies-in-2025).
+
+[^belga-index]: “Belgian parliaments freeze party funding indexation for 2025”, Belga News Agency, [belganewsagency.eu](https://www.belganewsagency.eu/belgian-parliaments-freeze-party-funding-indexation-for-2025).
+
+[^bt-staff]: L. Taylor, “Belgian parties using parliamentary staff to increase public funding by €84 million”, *The Brussels Times*, 27 October 2022, based on a study by B. Maddens, G. Vanden Eynde and J. Smulders (KU Leuven) published by *Knack*, [brusselstimes.com](https://brusselstimes.com/312711/belgian-parties-using-parliamentary-staff-to-increase-public-funding-by-e84-million).
+
+[^bt-2022]: L. Taylor, “Belgian political parties are richer now than ever, says study”, *The Brussels Times*, 27 July 2022, based on *De Standaard*, [brusselstimes.com](https://www.brusselstimes.com/262606/belgian-political-parties-are-richer-now-than-ever-says-study).
+
+[^lalibre-electeurs]: “L’augmentation du nombre d’électeurs a enrichi les partis politiques de dizaines de millions”, *La Libre Belgique* (Belga), 28 July 2026, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2026/07/28/laugmentation-du-nombre-delecteurs-a-enrichi-les-partis-politiques-de-dizaines-de-millions-SHC64NTZCFDX5DBXIRS7R3AYJU/).
+
+[^nl-sg]: Rijksoverheid, explanatory memorandum to the 2026 budget of the States General (chapter IIA, Staten-Generaal), total expenditure of €288,241,000, [rijksfinancien.nl](https://www.rijksfinancien.nl/index%2Ephp/memorie-van-toelichting/2026/OWB/IIA).
+
+[^bundestag]: “Haushalt 2026: Etat des Deutschen Bundestages beschlossen”, *Bundestagsnachrichten* (hib 610/2025), 12 November 2025, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1126500).
+
+[^senat-pp]: French Senate, Law Committee, “L’essentiel sur… le projet de loi de finances pour 2026, mission Pouvoirs publics”, 19 November 2025: allocations of €607.65 million for the National Assembly and €353.47 million for the Senate, [senat.fr](https://www.senat.fr/rap/a25-145-10/a25-145-10-syn.pdf).
+
+[^cbs]: Centraal Bureau voor de Statistiek, table “Bevolking; kerncijfers”, [cbs.nl](https://www.cbs.nl/nl-nl/cijfers/detail/85496NED).
+
+[^insee]: H. Thélot, “Bilan démographique 2025”, *Insee Première*, no. 2087, January 2026, [insee.fr](https://www.insee.fr/fr/statistiques/fichier/8719824/ip2087.pdf).
+
+[^eurostat]: Eurostat, “EU population increases for the 4th consecutive year”, 11 July 2025, [ec.europa.eu](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250711-1).
+
+[^de-partis]: “2,8 Prozent mehr für die staatliche Parteienfinanzierung”, *Bundestagsnachrichten* (hib 184/2025), 28 May 2025: absolute ceiling of €225,383,763 for 2025, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1077396).
+
+[^nl-partis]: Rijksoverheid, “Giften en subsidies politieke partijen”, [rijksoverheid.nl](https://www.rijksoverheid.nl/onderwerpen/democratie/rol-politieke-partijen/giften-en-subsidies-politieke-partijen).
+
+[^fr-partis]: Decree no. 2025-893 of 4 September 2025 implementing articles 8, 9 and 9-1 of law no. 88-227 of 11 March 1988: public aid of €64,146,631.10 for 2025, amounts compiled by É. Landot, Landot & associés blog, 8 September 2025, [blog.landot-avocats.net](https://blog.landot-avocats.net/2025/09/08/financement-des-partis-et-groupements-politiques-voici-les-montants-2025-64-me-et-la-ventilation-correspondante/).
+
+[^de-fondations]: *Bundestagsnachrichten* (hib 732/2023), 11 October 2023, on the bill on the funding of political foundations: federal funding of about €697 million in 2023, [bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-970990).
+
+[^lalibre-cabinets]: A. de Marneffe, “En France, quand on dit qu’un ministre a 80 cabinettards, ils hallucinent”, *La Libre Belgique*, 30 May 2022, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/2022/05/30/en-france-quand-on-dit-quun-ministre-a-80-cabinettards-ils-hallucinent-WPWVAIDRAFFEHLZ3U6IR6IDVWI/).
+
+[^bb-pa]: W. Boonstra, “De hulpjes van de minister”, *Binnenlands Bestuur*, 8 December 2023, [binnenlandsbestuur.nl](https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/de-hulpjes-van-de-minister).
+
+[^dewinter-49]: L. De Winter, “Partitocracy (Anatomy and pathologies)”, in P. Baudewyns et al. (eds), *The Winter of Democracy: Partitocracy in Belgium*, Presses universitaires de Louvain, 2022, p. 49. [Open-access excerpt](https://research.dial.uclouvain.be/bitstreams/4dbee556-ec89-4f49-873d-dece82e13ded/download).
+
+[^chambre-stats]: Chamber of Representatives, “Chiffres 2025”, statistics for the session from 8 October 2024 to 13 October 2025, [dekamer.be](https://www.dekamer.be/kvvcr/pdf_sections/publications/annualreport/chiffres2025_fr.pdf).
+
+[^cjg]: H. Vleminckx, “Le ‘spoil system’ pour renforcer l’efficacité de l’action gouvernementale en Belgique”, *Les analyses du CJG*, Centre Jean Gol, 2021, pp. 5-6 and 10, [cjg.be](https://www.cjg.be/wp-content/uploads/2022/10/CJG-ANALYSE-Spoil.pdf).
+
+[^chambre-gouvernements]: Chamber of Representatives, fact sheet “Les gouvernements belges” (2025), [lachambre.be](https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/fr_17_01.pdf), and the site’s calculations from election dates.
+
+[^lalibre-bxl]: A. de Marneffe, “Les 10 chiffres qui montrent l’état préoccupant de la Région bruxelloise”, *La Libre Belgique*, 22 January 2026, [lalibre.be](https://www.lalibre.be/belgique/societe/2026/01/22/bruxelles-en-crise-les-10-chiffres-qui-devraient-pousser-les-partis-bruxellois-a-enfin-former-un-gouvernement-WNWPCTCYSBGIPJCCTFR2OLVJ5U/).
+
+[^lalibre-note]: M. Bordier, “Il y a un risque d’économies plus aveugles et de hausse d’impôts à Bruxelles”, *La Libre Belgique*, 13 June 2025, [lalibre.be](https://www.lalibre.be/economie/conjoncture/2025/06/13/comment-la-note-de-la-region-bruxelloise-peut-elle-impacter-les-bruxellois-il-y-a-un-risque-deconomies-plus-aveugles-et-de-hausse-dimpots-OOFONMZD35DO5KYVWHZIR6B7AY/). Quotation translated from the French.
+
+[^be-brussels]: Brussels-Capital Region, “Notation financière de la Région de Bruxelles-Capitale”, [be.brussels](https://be.brussels/fr/propos-de-la-region/valeurs-budget-et-strategie/budget-de-la-region-de-bruxelles-capitale/notation-financiere-de-la-region-de-bruxelles-capitale). Quotation translated from the French.
+
+[^uvcw-delegues]: Union des Villes et Communes de Wallonie, article on the appointment of municipal delegates to the general meetings of inter-municipal companies, 13 December 2018, [uvcw.be](https://uvcw.be/intercommunalite/actus/art-2169).
+
+[^lalibre-publifin]: “Découvrez les folles rémunérations touchées par les mandataires de Publifin”, *La Libre Belgique* (with Belga), 22 December 2016, based on *Le Vif*, [lalibre.be](https://www.lalibre.be/belgique/politique-belge/decouvrez-les-folles-remunerations-touchees-par-les-mandataires-de-publifin-585bb9fbcd7014981b3f8512). Quotation translated from the French.

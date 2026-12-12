@@ -2,7 +2,7 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { satteri } from '@astrojs/markdown-satteri';
-import { baseLinks, typoFr, notesNl, notesDe } from './src/plugins/satteri-fr.mjs';
+import { baseLinks, typoFr, notesNl, notesDe, notesEn } from './src/plugins/satteri-fr.mjs';
 
 // Adresse de publication (GitHub Pages). Si le site passe un jour sur un nom de
 // domaine propre, il suffit de changer SITE et BASE ici : les liens internes du
@@ -27,7 +27,7 @@ export default defineConfig({
         },
         smartPunctuation: { quotes: true, dashes: false, ellipses: true },
       },
-      hastPlugins: [baseLinks(BASE), typoFr(), notesNl(), notesDe()],
+      hastPlugins: [baseLinks(BASE), typoFr(), notesNl(), notesDe(), notesEn()],
     }),
   },
   integrations: [
@@ -35,7 +35,7 @@ export default defineConfig({
       title: 'Particratie',
       description:
         'Site de référence sur la particratie en Belgique : comprendre le pouvoir des partis, évaluer ce qu’il fait à la citoyenneté et à la démocratie, et agir.',
-      // Les pages néerlandaises vivent sous /nl/ et les pages allemandes sous /de/, avec les mêmes chemins que les
+      // Les pages néerlandaises vivent sous /nl/, les allemandes sous /de/ et les anglaises sous /en/, avec les mêmes chemins que les
       // pages françaises : Starlight relie ainsi chaque page à sa traduction
       // (sélecteur de langue et balises hreflang).
       logo: { src: './src/assets/logo.svg', alt: 'Particratie' },
@@ -45,6 +45,7 @@ export default defineConfig({
         root: { label: 'Français', lang: 'fr-BE' },
         nl: { label: 'Nederlands', lang: 'nl-BE' },
         de: { label: 'Deutsch', lang: 'de-BE' },
+        en: { label: 'English', lang: 'en-GB' },
       },
       routeMiddleware: './src/route-middleware.ts',
       social: [{ icon: 'github', label: 'Code source sur GitHub', href: REPO }],
@@ -56,17 +57,17 @@ export default defineConfig({
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
       ],
       sidebar: [
-        { label: 'Accueil', translations: { nl: 'Home', de: 'Startseite' }, link: '/' },
+        { label: 'Accueil', translations: { nl: 'Home', de: 'Startseite', en: 'Home' }, link: '/' },
         {
           label: 'Comprendre',
-          translations: { nl: 'Begrijpen', de: 'Verstehen' },
+          translations: { nl: 'Begrijpen', de: 'Verstehen', en: 'Understand' },
           items: [
             'comprendre/definition',
             'comprendre/histoire',
             'comprendre/acteurs',
             {
               label: 'Les mécanismes',
-              translations: { nl: 'De mechanismen', de: 'Die Mechanismen' },
+              translations: { nl: 'De mechanismen', de: 'Die Mechanismen', en: 'The mechanisms' },
               items: [
                 'comprendre/mecanismes/listes-et-vote',
                 'comprendre/mecanismes/formation-des-gouvernements',
@@ -79,7 +80,7 @@ export default defineConfig({
         },
         {
           label: 'Évaluer',
-          translations: { nl: 'Evalueren', de: 'Bewerten' },
+          translations: { nl: 'Evalueren', de: 'Bewerten', en: 'Assess' },
           items: [
             'evaluer/these',
             'evaluer/citoyennete',
@@ -93,12 +94,12 @@ export default defineConfig({
         },
         {
           label: 'Agir',
-          translations: { nl: 'Handelen', de: 'Handeln' },
+          translations: { nl: 'Handelen', de: 'Handeln', en: 'Act' },
           items: ['agir/reformes', 'agir/democratie-deliberative', 'agir/citoyen'],
         },
         {
           label: 'Outils',
-          translations: { nl: 'Hulpmiddelen', de: 'Werkzeuge' },
+          translations: { nl: 'Hulpmiddelen', de: 'Werkzeuge', en: 'Tools' },
           items: [
             'outils/chiffres',
             'outils/partis',
@@ -108,7 +109,7 @@ export default defineConfig({
             'outils/bibliographie',
           ],
         },
-        { label: 'À propos et méthode', translations: { nl: 'Over en methode', de: 'Über uns und Methode' }, link: '/a-propos/' },
+        { label: 'À propos et méthode', translations: { nl: 'Over en methode', de: 'Über uns und Methode', en: 'About and method' }, link: '/a-propos/' },
       ],
     }),
   ],

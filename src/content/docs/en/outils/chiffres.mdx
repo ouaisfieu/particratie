@@ -1,0 +1,84 @@
+---
+title: The figures
+description: "The key data on Belgian partitocracy in charts and tables, with their sources: government formations, ministerial private offices, party money, cost per inhabitant compared with neighbouring countries, internal elections, membership, trust and turnout."
+---
+
+import BarChart from '../../../../components/BarChart.astro';
+import DumbbellChart from '../../../../components/DumbbellChart.astro';
+import {
+  formations,
+  cabinets,
+  fondsPropres2021,
+  adherents,
+  confianceFlandre,
+  participationFlandre,
+  presidents,
+  eiu2025,
+  votePreference,
+  parlementsParHabitant,
+  partisParHabitant,
+} from '../../../../data/donnees-en';
+
+Each chart can be read by hovering or with the keyboard (Tab key), and its data are available as a table just below it. Sources are given under each figure. The figures are gathered in a single file of the source code, `src/data/donnees.ts` (the English texts are in `src/data/donnees-en.ts`), so that they can be checked and updated easily.
+
+## Forming a government
+
+After each federal election, it is the party presidents who negotiate the coalition, the programme and the share-out of posts. The length of these negotiations says something about the weight of the parties: in the meantime, the country is run by a caretaker executive and the newly elected Parliament waits. See [How governments are formed](/en/comprendre/mecanismes/formation-des-gouvernements/).
+
+<BarChart {...formations} />
+
+At regional level, the formation of the Brussels government after the June 2024 election took 613 days, the longest in Belgian history[^1].
+
+## Choosing representatives
+
+Voters vote more and more for candidates rather than for a whole list. But the seat-allocation system (list order, the transfer effect of the list vote, substitutes) severely limits the effect of these votes at regional and federal level. See [Lists and voting](/en/comprendre/mecanismes/listes-et-vote/).
+
+<BarChart {...votePreference} max={100} />
+
+## Party money
+
+Parties live mainly on public money: about three quarters of their income comes from public allocations[^2]. They have built up substantial reserves. See [How parties are funded](/en/comprendre/mecanismes/financement/).
+
+<BarChart {...fondsPropres2021} />
+
+## Ministerial private offices
+
+Every minister surrounds themselves with a private office of staff chosen by the minister and the party, often larger than elsewhere in Europe. See [Private offices and appointments](/en/comprendre/mecanismes/cabinets-et-nominations/).
+
+<BarChart {...cabinets} />
+
+## What the political machine costs
+
+Per inhabitant, the Belgian parliaments and the public funding of parties cost considerably more than in neighbouring countries. The scopes differ from one country to another: they are specified under each chart. Method, estimate of the avoidable share and hidden costs: see [What partitocracy costs](/en/evaluer/cout/).
+
+<BarChart {...parlementsParHabitant} />
+
+<BarChart {...partisParHabitant} />
+
+## Democracy within the parties
+
+The party president is the central figure of the system. Yet the president’s election by the members often takes the form of an unopposed plebiscite. See [Who holds power?](/en/comprendre/acteurs/).
+
+<BarChart {...presidents} max={100} />
+
+<DumbbellChart {...adherents} />
+
+## Trust and turnout
+
+<BarChart {...confianceFlandre} max={100} />
+
+In Flanders, the end of compulsory voting for the 2024 local elections brought turnout down to 63.5%[^3]. The gaps between social groups show who drifts furthest from the ballot box when voting becomes optional.
+
+<BarChart {...participationFlandre} max={100} />
+
+## Belgium in international rankings
+
+<BarChart {...eiu2025} max={10} />
+
+Belgium scores almost perfectly for the integrity of its elections, but poorly for citizens’ political participation. That is exactly this site’s diagnosis: the problem is not the election, it is what happens between elections. See [The argument](/en/evaluer/these/).
+
+[^1]: J.-P. Nassaux, “Un gouvernement bruxellois après 613 jours ? Non, peut-être !”, *Les @nalyses du CRISP en ligne*, 6 March 2026, [crisp.be](https://www.crisp.be/crisp/wp-content/uploads/analyses/AL2026-05.pdf).
+
+[^2]: M. Wilquin, “Comment fonctionnent les dotations des partis politiques ?”, RTBF, 11 February 2023, [rtbf.be](https://www.rtbf.be/article/comment-fonctionnent-les-dotations-des-partis-politiques-11151305).
+
+[^3]: Agentschap Binnenlands Bestuur, *Evaluatierapport afschaffing opkomstplicht lokale en provinciale verkiezingen*, April 2025, [vlaanderen.be](https://publicaties.vlaanderen.be/view-file/74780).

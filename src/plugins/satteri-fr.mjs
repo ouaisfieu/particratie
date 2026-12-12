@@ -4,11 +4,12 @@
 //    portable si le site change d'adresse.
 // 2. typoFr : insère des espaces fines insécables avant « ; : ! ? » et à
 //    l'intérieur des guillemets français, sauf dans le code. Pages françaises
-//    uniquement : le néerlandais et l'allemand ne mettent pas d'espace devant ces signes.
+//    uniquement : le néerlandais, l'allemand et l'anglais ne mettent pas d'espace devant ces signes.
 // 3. notesNl : traduit en néerlandais le titre et les libellés des notes de bas
 //    de page sur les pages néerlandaises (le libellé français est réglé
 //    globalement dans astro.config.mjs).
 // 4. notesDe : même chose en allemand sur les pages allemandes (src/content/docs/de/).
+// 5. notesEn : même chose en anglais sur les pages anglaises (src/content/docs/en/).
 import { defineHastPlugin } from 'satteri';
 
 export function baseLinks(base = '/') {
@@ -46,8 +47,13 @@ function estDe(fileURL) {
   return Boolean(fileURL && /\/content\/docs\/de\//.test(fileURL.pathname));
 }
 
+/** Vrai si le document compilé est une page anglaise (src/content/docs/en/). */
+function estEn(fileURL) {
+  return Boolean(fileURL && /\/content\/docs\/en\//.test(fileURL.pathname));
+}
+
 export function typoFr() {
-  return ({ fileURL }) => (estNl(fileURL) || estDe(fileURL) ? null : typoFrPlugin());
+  return ({ fileURL }) => (estNl(fileURL) || estDe(fileURL) || estEn(fileURL) ? null : typoFrPlugin());
 }
 
 function typoFrPlugin() {
@@ -78,6 +84,10 @@ export function notesNl() {
 export function notesDe() {
   return ({ fileURL }) =>
     estDe(fileURL) ? notesPlugin('de', 'Anmerkungen und Quellen', 'Zurück zu Anmerkung') : null;
+}
+
+export function notesEn() {
+  return ({ fileURL }) => (estEn(fileURL) ? notesPlugin('en', 'Notes and sources', 'Back to note') : null);
 }
 
 function notesPlugin(lang, titre, retour) {
